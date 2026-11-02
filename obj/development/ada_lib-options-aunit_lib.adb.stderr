@@ -1,1 +1,0 @@
-ada_lib-options-aunit_lib.adb:124:22: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"

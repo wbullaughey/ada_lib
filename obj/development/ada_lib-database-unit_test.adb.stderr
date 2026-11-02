@@ -1,2 +1,0 @@
-ada_lib-database-unit_test.adb:101:14: error: "Log_Pre_Post" is undefined
-ada_lib-database-unit_test.adb:289:53: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"

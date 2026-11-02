@@ -1,1 +1,0 @@
-ada_lib-os-tests.adb:209:53: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"

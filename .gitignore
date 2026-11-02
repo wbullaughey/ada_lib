@@ -1,3 +1,7 @@
 *.cswi
 *.save
 *.txt
+*.ali
+*.o
+*.stderr
+obj/

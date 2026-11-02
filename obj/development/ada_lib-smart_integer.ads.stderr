@@ -1,6 +1,0 @@
-ada_lib-smart_integer.ads:18:04: warning: in instantiation at ada_lib-smart_pointer.ads:82 [enabled by default]
-ada_lib-smart_integer.ads:18:04: warning: cannot call "Initialize" before body seen [enabled by default]
-ada_lib-smart_integer.ads:18:04: warning: Program_Error will be raised at run time [enabled by default]
-ada_lib-smart_integer.ads:18:04: warning: in instantiation at ada_lib-smart_pointer.ads:84 [enabled by default]
-ada_lib-smart_integer.ads:18:04: warning: cannot call "Adjust" before body seen [enabled by default]
-ada_lib-smart_integer.ads:18:04: warning: Program_Error will be raised at run time [enabled by default]

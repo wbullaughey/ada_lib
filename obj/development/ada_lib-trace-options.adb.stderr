@@ -1,3 +1,0 @@
-ada_lib-trace-options.adb:2:06: warning: redundant with clause in body [-gnatwr]
-ada_lib-trace-options.ads:1:13: warning: unit "Ada_Lib.Help" is not referenced in spec [-gnatwu]
-ada_lib-trace-options.ads:1:13: warning: with clause might be moved to body [-gnatwu]

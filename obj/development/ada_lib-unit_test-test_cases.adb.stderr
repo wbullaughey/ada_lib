@@ -1,3 +1,0 @@
-ada_lib-unit_test-test_cases.adb:45:47: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"
-ada_lib-unit_test-test_cases.adb:82:47: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"
-ada_lib-unit_test-test_cases.adb:320:17: error: "Log_Pre_Post" is undefined (more references follow)

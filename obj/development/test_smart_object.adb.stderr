@@ -1,1 +1,0 @@
-test_smart_object.adb:1:13: warning: unit "Ada_Lib.Smart_Object_Helper" is not referenced [-gnatwu]
