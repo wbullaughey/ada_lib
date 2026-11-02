@@ -1,0 +1,41 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U debug_options%s	debug_options.ads	2cc95d40 DE NE OO PU PK
+
+D debug_options.ads	20260723102505 2cc95d40 debug_options%s
+D system.ads		20260610194523 8a611ac3 system%s
+G a e
+X 1 debug_options.ads
+1K9*Debug_Options 7l5 7e18
+5b4*Debug_All{boolean}
+

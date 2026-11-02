@@ -1,0 +1,96 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_UNCHECKED_CONVERSION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.mask%b	ada_lib-mask.adb	fddab85d DE NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W hex_io%s		hex_io.adb		hex_io.ali
+
+U ada_lib.mask%s	ada_lib-mask.ads	45cdf8ed BN DE EE NE OO PK
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W interfaces%s		interfac.ads		interfac.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-mask.ads	20260723102505 07a83503 ada_lib.mask%s
+D ada_lib-mask.adb	20260723102505 d4a3890f ada_lib.mask%b
+D hex_io.ads		20261102001348 204a233e hex_io%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+G a e
+X 1 ada.ads
+18K9*Ada 22e8 6|1r6 12r35 16r35
+X 3 a-unccon.ads
+20+9 Source 6|13r10 17r10
+21+9 Target 6|14r10 18r10
+23v14*Unchecked_Conversion 6|1w10 12r39 16r39
+X 4 ada_lib.ads
+6K9*Ada_Lib 36e12 5|3r9 34r5 6|4r14 73r5
+X 5 ada_lib-mask.ads
+3K17*Mask 4|6k9 5|34l13 34e17 6|4b22 73l13 73t17
+7+12 Data_Type 12r35 13r35 14r16 17r35 21r35 25r35 26r16 29r35 30r35 6|13r22
+. 18r22 22r35 23r35 24r16 33r35 43r35 53r35 54r16 63r35 64r35
+9k12*Word 7z12 33l8 33e12 6|6b17 72l8 72t12
+11V16*Mask_OR{7+12} 12>10 13>10 6|21b16 29l11 29t18
+12*10 Left{7+12} 6|22b10 28r43
+13*10 Right{7+12} 6|23b10 28r65
+16V16*Coerce{8|92M9} 17>10 6|32b16 39l11 39t17 48s29
+17*10 Value{7+12} 6|33b10 38r30
+20V16*Hex{string} 21>10 6|42b16 49l11 49t14
+21*10 Value{7+12} 6|43b10 48r37
+24V16*Invert{7+12} 25>10 6|52b16 59l11 59t17
+25*10 Value{7+12} 6|53b10 58r47
+28V16*Zero{boolean} 29>10 30>10 6|62b16 70l11 70t15
+29*10 Value{7+12} 6|63b10 69r31
+30*10 Mask{7+12} 6|64b10 69r55
+X 6 ada_lib-mask.adb
+10M15 Word_Type{8|92M9} 14r22 17r22
+12V16 Coerce_Word[3|23]{8|92M9} 28s30 28s52 38s17 58s34 69s18 69s42
+16V16 Coerce_Word[3|23]{5|7+12} 28s17 58s17
+X 7 hex_io.ads
+4K9*Hex_IO 6|2w6 48r17 7|155e11
+99V13*Hex{string} 6|48s24
+X 8 interfac.ads
+47K9*Interfaces 5|1w6 18r16 6|8r16 10r34 34r16 8|247e15
+92M9*Unsigned_32 5|18r27 6|8r27 10r45 34r27
+

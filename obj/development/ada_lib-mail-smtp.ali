@@ -1,0 +1,366 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCHING_CALLS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_FIXED_POINT
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_RELATIVE_DELAY
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U ada_lib.mail.smtp%b	ada_lib-mail-smtp.adb	95a315bf DE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.calendar.delays%s	a-caldel.adb		a-caldel.ali
+W ada.characters%s	a-charac.ads		a-charac.ali
+W ada.characters.latin_1%s  a-chlat1.ads	a-chlat1.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+W ada.streams%s		a-stream.adb		a-stream.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.mail%s	ada_lib-mail.adb	ada_lib-mail.ali
+W ada_lib.socket_io%s	ada_lib-socket_io.adb	ada_lib-socket_io.ali
+W ada_lib.socket_io.stream_io%s  ada_lib-socket_io-stream_io.adb  ada_lib-socket_io-stream_io.ali
+W ada_lib.string_quote%s  ada_lib-string_quote.adb  ada_lib-string_quote.ali
+W ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+W ada_lib.strings.unlimited%s  ada_lib-strings-unlimited.adb  ada_lib-strings-unlimited.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+Z system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+
+U ada_lib.mail.smtp%s	ada_lib-mail-smtp.ads	22abc4a1 DE EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.mail%s	ada_lib-mail.adb	ada_lib-mail.ali
+W ada_lib.mail.gmail%s	ada_lib-mail-gmail.adb	ada_lib-mail-gmail.ali
+W ada_lib.socket_io%s	ada_lib-socket_io.adb	ada_lib-socket_io.ali
+W ada_lib.socket_io.client%s  ada_lib-socket_io-client.adb  ada_lib-socket_io-client.ali
+Z system%s		system.ads		system.ali
+Z system.exception_table%s  s-exctab.adb	s-exctab.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-caldel.ads		20260610194523 9f20b83d ada.calendar.delays%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-reatim.ads		20260610194523 d11673fd ada.real_time%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-taside.ads		20260610194523 c0a7c8d8 ada.task_identification%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-lock.ads	20261102001338 f6459fa0 ada_lib.lock%s
+D ada_lib-lock_interface.ads  20261102001338 34046def ada_lib.lock_interface%s
+D ada_lib-mail.ads	20260723102505 2698f295 ada_lib.mail%s
+D ada_lib-mail-gmail.ads  20260723102505 3f9857e2 ada_lib.mail.gmail%s
+D ada_lib-mail-smtp.ads	20260723102505 9b000de0 ada_lib.mail.smtp%s
+D ada_lib-mail-smtp.adb	20260811154449 8d411529 ada_lib.mail.smtp%b
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-os.ads	20261102001348 5324e59a ada_lib.os%s
+D ada_lib-socket_io.ads	20261102001338 02735b93 ada_lib.socket_io%s
+D ada_lib-socket_io-client.ads  20260723102505 a0ab6c36 ada_lib.socket_io.client%s
+D ada_lib-socket_io-stream_io.ads  20260723102505 a5dea385 ada_lib.socket_io.stream_io%s
+D ada_lib-string_quote.ads  20261102001348 65875485 ada_lib.string_quote%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-os_lib.ads		20260610194523 0db74523 gnat.os_lib%s
+D g-socket.ads		20260610194523 a4cab028 gnat.sockets%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D hex_io.ads		20261102001348 204a233e hex_io%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20260610194523 33f85f3e system.concat_4%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-os_lib.ads		20260610194523 66ffd2a3 system.os_lib%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-putaim.ads		20260610194523 0aad9583 system.put_task_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taprop.ads		20260610194523 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-taprob.ads		20260610194523 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260610194523 60ad3dae system.tasking.protected_objects.entries%s
+D s-tassta.ads		20260610194523 cca55c94 system.tasking.stages%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c Z s b [close ada_lib__mail__smtp 15 14 none]
+G c Z s b [initialize ada_lib__mail__smtp 19 14 none]
+G c Z s b [send ada_lib__mail__smtp 26 14 none]
+G c Z s b [send_file ada_lib__mail__smtp 34 14 none]
+G c Z s b [finalize ada_lib__mail__smtp 54 14 none]
+G c Z s s [smtp_credentials_typeDF ada_lib__mail__smtp 45 9 none]
+G c Z s s [smtp_credentials_typeDI ada_lib__mail__smtp 45 9 none]
+G c Z s s [smtp_credentials_typeIP ada_lib__mail__smtp 45 9 none]
+G r c none [close ada_lib__mail__smtp 15 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [close ada_lib__mail__smtp 15 14 none] [close ada_lib__socket_io__stream_io 104 14 none]
+G r c none [close ada_lib__mail__smtp 15 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [initialize ada_lib__mail__gmail 13 14 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [connect ada_lib__socket_io__client 26 14 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [in_buffer ada_lib__socket_io__stream_io 153 13 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [read ada_lib__socket_io__stream_io 161 14 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [initialize ada_lib__mail__smtp 19 14 none] [trace_exception ada_lib__trace 269 14 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [write ada_lib__socket_io__stream_io 188 14 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [read ada_lib__socket_io__stream_io 171 14 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [writer_stopped ada_lib__socket_io__stream_io 194 13 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [reader_stopped ada_lib__socket_io__stream_io 178 13 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [log_exception ada_lib__trace 129 14 none]
+G r c none [send ada_lib__mail__smtp 26 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [send_file ada_lib__mail__smtp 34 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [send_file ada_lib__mail__smtp 34 14 none] [quote ada_lib__strings__unlimited 133 13 none]
+G r c none [send_file ada_lib__mail__smtp 34 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [send_file ada_lib__mail__smtp 34 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [finalize ada_lib__mail__smtp 54 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [finalize ada_lib__mail__smtp 54 14 none] [close ada_lib__socket_io__stream_io 104 14 none]
+G r c none [finalize ada_lib__mail__smtp 54 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [smtp_credentials_typeDF ada_lib__mail__smtp 45 9 none] [log_in ada_lib__trace 169 14 none]
+G r c none [smtp_credentials_typeDF ada_lib__mail__smtp 45 9 none] [close ada_lib__socket_io__stream_io 104 14 none]
+G r c none [smtp_credentials_typeDF ada_lib__mail__smtp 45 9 none] [log_out ada_lib__trace 182 14 none]
+G r k client_socket_type [smtp_credentials_typeDF ada_lib__mail__smtp 45 9 none] [client_socket_typeDF ada_lib__socket_io__client 119 9 none]
+G r k gmail_credentials_type [smtp_credentials_typeDF ada_lib__mail__smtp 45 9 none] [gmail_credentials_typeDF ada_lib__mail__gmail 6 9 none]
+G r s gmail_credentials_type [smtp_credentials_typeIP ada_lib__mail__smtp 45 9 none] [gmail_credentials_typeIP ada_lib__mail__gmail 6 9 none]
+G r s client_socket_type [smtp_credentials_typeIP ada_lib__mail__smtp 45 9 none] [client_socket_typeIP ada_lib__socket_io__client 119 9 none]
+G r l client_socket_type [smtp_credentials_typeIP ada_lib__mail__smtp 45 9 none] [client_socket_typeDI ada_lib__socket_io__client 119 9 none]
+G r k client_socket_type [smtp_credentials_typeIP ada_lib__mail__smtp 45 9 none] [client_socket_typeDF ada_lib__socket_io__client 119 9 none]
+G r k gmail_credentials_type [smtp_credentials_typeIP ada_lib__mail__smtp 45 9 none] [gmail_credentials_typeDF ada_lib__mail__gmail 6 9 none]
+X 1 ada.ads
+18K9*Ada 22e8 30|1r6 2r6 4r6 62r42 97r37 98r37 143r16
+X 4 a-charac.ads
+16K13*Characters 18e19 30|1r10 97r41 98r41
+X 5 a-chlat1.ads
+16K24*Latin_1 294e27 30|1w21 97r52 98r52
+33e4*LF{character} 30|98r60
+36e4*CR{character} 30|97r60
+X 7 a-finali.ads
+53U14*Initialize<60|48p14>
+X 10 a-stream.ads
+36K13*Streams 90e16 30|2w10 62r46
+42M9*Stream_Element
+44I9*Stream_Element_Offset<long_long_integer> 30|62r54
+54A9*Stream_Element_Array(42M9)<44I9>
+X 21 a-textio.ads
+58K13*Text_IO 785e16 30|4w10 143r20
+565U14*Put_Line 30|143s28
+X 24 ada_lib.ads
+6K9*Ada_Lib 36e12 29|1r6 2r6 5r9 10r24 11r34 46r24 47r34 49r24 57r5 30|8r6
+. 9r6 9r32 10r6 10r36 12r6 12r25 15r14 54r7 61r36 75r22 124r36 125r36 127r36
+. 128r37 250r5
+X 26 ada_lib-lock_interface.ads
+5h9*Lock_Interface
+X 27 ada_lib-mail.ads
+5K17*Mail 24|6k9 27|50e17 29|1r14 5r17 11r42 47r42 57r13 30|15r22 54r15 250r13
+11r7*From_Address{38|6R9} 30|106r82 113r59 183r21
+12r7*Name{38|6R9} 30|105r48 107r80
+13r7*Password{38|6R9} 30|105r81
+22h9*Protocol_Interface 29|12r25 48r25
+41b4*Debug{boolean} 30|26r15 28r16 38r15 40r16 53r15 69r22 71r22 76r30 79r30
+. 132r18 145r23 150r28 154r19 159r15 167r16 181r15 246r16
+X 28 ada_lib-mail-gmail.ads
+4K22*GMail 40e23 29|1w19 11r47 47r47 30|54r20
+6H9*GMail_Credentials_Type<27|9R9><27|22R9> 10e14 29|11r53 47r53 30|54r26
+9r7*URL{38|6R9} 30|55r45
+13U14*Initialize<27|16p14> 30|54s62
+X 29 ada_lib-mail-smtp.ads
+5K22*SMTP 27|5k17 29|43E4 57l18 57e22 30|15b27 250l18 250t22
+7X4*Failed 30|151r19
+9R9*SMTP_Credentials_Type<28|6R9> 7|53P14 29|10d7 15P14 16r43 19P14 20r43
+. 26P14 27r43 34P14 35r43 45c9 51e14 54P14 55r43 30|22r43 34r43 46r43 88r43
+. 173r43 60|46p14
+10p7*Description{37|16P9} 46r7 50r25
+15U14*Close<27|24p14> 16<7 30|21b14 29l8 29t13
+16r7 Credential{9R9} 30|22b7 27m7 27r7
+19U14*Initialize<28|13p14> 20<7 21>7 22>7 23>7 30|45b14 83l8 83t18
+20r7 Credential{9R9} 30|46b7 54m50 54r50 55m7 55r7 55r34 59r65 68m13 68r13
+21a7 Name{string} 30|47b7 53r37 54r74
+22a7 Password{string} 30|48b7 54r80
+23a7 From_Address{string} 30|49b7 54r90
+26U14*Send<28|20p14> 27=7 28>7 29>7 30>7 31>7 30|87b14 168l8 168t12
+27r7 Credential{9R9} 30|88b7 105r37 105r70 106r71 107r69 113r48 133m10 133r10
+. 135m10 135r10 148r16 149r16
+28a7 To_Address{string} 30|89b7 159r43
+29a7 Message{string} 30|90b7 159r76 165r31
+30a7 Subject{string} 30|91b7 115r51
+31b7 Verbose{boolean} 30|92b7 142r16
+34U14*Send_File<28|28p14> 35=7 36>7 37>7 38>7 39>7 30|172b14 247l8 247t17
+35r7 Credential{9R9} 30|173b7 183r10
+36a7 To_Address{string} 30|174b7 182r31
+37a7 Path{string} 30|175b7 185r26
+38a7 Subject{string} 30|176b7 184r29
+39b7 Verbose{boolean} 30|177b7
+43a4 Description{string}
+49r7 Socket{34|11R9} 30|27m18 39m18 55m18 59r76 68m24 133m21 135m21 148r27
+. 149r27
+54U14 Finalize<7|54p14> 55=7 30|33b14 41l8 41t16
+55r7 Credential{9R9} 30|34b7 39m7 39r7
+X 30 ada_lib-mail-smtp.adb
+59i10 Buffer_Length{natural} 60r49 63r40 67r13
+60a10 Response{string} 64m33 64r33 69r48
+61a10 Buffer{33|16A12} 64m14 64r14 68m37
+75r15 Fault{6|53R9} 76r37
+78r15 Fault{6|53R9} 79r37
+95a7 Character_Set{string} 117r80
+96a7 CR_LF{string} 103r71 104r70 105r62 106r104 107r94 109r64 111r56 112r64
+. 113r81 114r60 115r61 116r59 117r96 117r104 126r65
+102a7 Hello{string} 161r21
+104a7 Login=105:68{string} 162r21
+106a7 From=106:102{string} 163r21
+107a7 Reply_To=107:92{string} 164r21
+108a7 MIME{string} 117r58
+109a7 Quit{string} 166r21
+110a7 Request=117:102{string} 165r21
+120U17 Send_Receive 120b17 121>10 155l11 155t23 161s7 162s7 163s7 164s7 165s7
+. 166s7
+121a10 Request{string} 126r55 128r67 132r43
+124i10 Last{33|18I12} 135m50 138r58
+125a10 Receive_Buffer{33|16A12} 135m34 139m38 139r38
+126a10 Output_Buffer=126:63{string} 129r38
+127a10 Send_Buffer{33|16A12} 129m14 129r14 133r35
+138a13 Response{string} 139m17 139r17 143r38 145r49
+X 33 ada_lib-socket_io.ads
+10K17*Socket_IO 29|2r14 49r32 30|8r14 61r44 75r30 124r44 125r44 127r44 128r45
+. 33|234e22
+16A12*Buffer_Type{10|54A9}<10|44I9> 30|61r54 125r54 127r54
+18I12*Index_Type{10|44I9} 30|124r54 128r55
+61h9*Socket_Interface
+X 34 ada_lib-socket_io-client.ads
+7K27*Client 29|2w24 49r42 34|141e29
+11R9*Client_Socket_Type<35|90R9> 29|49r49 34|127e14
+26U14*Connect<35|108p14> 30|55s25
+X 35 ada_lib-socket_io-stream_io.ads
+13K27*Stream_IO 30|8w24 75r40 35|338e32
+20X4*Timeout 30|75r50
+104U14*Close<33|104p14> 30|27s25 39s25
+153V13*In_Buffer{33|18I12}<33|179p13> 30|59s83
+161U14*Read<33|186p14> 30|68s31
+164o7 Timeout_Length{duration} 30|68r45
+171U14*Read<33|192p14> 30|135s28
+178V13*Reader_Stopped{boolean} 30|148s34
+188U14*Write<33|197p14> 30|133s28
+194V13*Writer_Stopped{boolean} 30|149s34
+X 36 ada_lib-string_quote.ads
+4K17*String_Quote 30|9w14 9r40 36|43e25
+23V13*Quote{string} 30|53s22 69s29 132s25 145s30 159s22 159s57 182s10 184s10
+. 185s10
+X 37 ada_lib-strings.ads
+8K17*Strings 29|10r32 46r32 30|10r14 10r44 37|150e20
+16P9*String_Constant_Access(string) 29|10r40 46r40
+X 38 ada_lib-strings-unlimited.ads
+4K25*Unlimited 30|10w22 10r52 38|210e30
+65V13*Coerce{string} 30|55s49 105s53 105s90 106s95 107s85 113s72
+133V13*Quote{string} 30|183s34
+X 39 ada_lib-trace.ads
+14K17*Trace 30|12w14 12r33 39|381e18
+129U14*Log_Exception 30|150s13
+144U14*Log_Here 30|145s13
+169U14*Log_In 30|26s7 38s7 53s7 132s10 159s7 181s7
+182U14*Log_Out 30|28s7 40s7 69s13 71s13 154s10 167s7 246s7
+269U14*Trace_Exception 30|76s13 79s13
+X 60 s-finroo.ads
+46U14*Adjust
+X 75 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+

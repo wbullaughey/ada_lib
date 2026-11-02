@@ -1,0 +1,67 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_UNCHECKED_CONVERSION
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.address%s	ada_lib-address.ads	5e8c5b8b DE NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.unchecked_conversion%s
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W system%s		system.ads		system.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-address.ads	20260723102505 09025208 ada_lib.address%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+G a e
+G c Z s s [convert ada_lib__address 9 13 none]
+X 1 ada.ads
+18K9*Ada 22e8 5|1r6 9r28
+X 3 a-unccon.ads
+20+9 Source 5|10r7
+21+9 Target 5|11r7
+23v14*Unchecked_Conversion 5|1w10 9r32
+X 4 ada_lib.ads
+6K9*Ada_Lib 36e12 5|4r9 13r5
+X 5 ada_lib-address.ads
+4K17*Address 4|6k9 5|13l13 13e20
+6I9*Address_Type<long_integer> 7r8 11r17
+9V13*Convert[3|23]{6I9}
+X 6 system.ads
+37K9*System 5|2w6 10r17 6|173e11
+67M9*Address 5|10r24
+

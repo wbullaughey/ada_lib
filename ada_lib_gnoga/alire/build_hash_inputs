@@ -1,0 +1,8 @@
+dependency:ada_lib_base=0.1.0-dev=16469063f2d02bd29df28d6e57d2c59470396db0f3d6955b1e2ecb4f950be14f
+dependency:ada_lib_options=0.1.0-dev=59725da0859516fdc4e82deb7a29d06e096444656398666eca122082b5f9d40d
+dependency:aunit=0.1.0-dev=d7d75c7e1c698105e05a182934b08457e8f9e8c6a2b1a1b48ed03fb76c619801
+dependency:gnoga=0.1.0-dev=54cfb3bdcf200a5858adaa342504c76a4993b66a670755f74df699e74275877a
+external:ADA_LIB_GNOGA_LIBRARY_TYPE=default
+external:LIBRARY_TYPE=default
+profile:ada_lib_gnoga=DEVELOPMENT
+switches:ada_lib_gnoga=-Og,-fdata-sections,-ffunction-sections,-g,-gnatVa,-gnatW8,-gnatw.X,-gnatwa,-gnaty-d,-gnaty3,-gnatyA,-gnatyB,-gnatyI,-gnatyO,-gnatyS,-gnatya,-gnatyb,-gnatyc,-gnatye,-gnatyf,-gnatyh,-gnatyi,-gnatyk,-gnatyl,-gnatym,-gnatyn,-gnatyp,-gnatyr,-gnatyt,-gnatyu,-gnatyx

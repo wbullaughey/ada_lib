@@ -1,0 +1,225 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.directory.file_compare%b  ada_lib-directory-file_compare.adb  f72d73fa DE NE OO SU
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+W ada.streams%s		a-stream.adb		a-stream.ali
+W ada.streams.stream_io%s  a-ststio.adb		a-ststio.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.directory%s	ada_lib-directory.adb	ada_lib-directory.ali
+W ada_lib.options%s	ada_lib-options.adb	ada_lib-options.ali
+W ada_lib.string_quote%s  ada_lib-string_quote.adb  ada_lib-string_quote.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.concat_6%s	s-conca6.adb		s-conca6.ali
+Z system.img_lli%s	s-imglli.ads		s-imglli.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+
+U ada_lib.directory.file_compare%s  ada_lib-directory-file_compare.ads  c4b9055f DE EE NE OO SU
+W ada_lib.directory%s	ada_lib-directory.adb	ada_lib-directory.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-direct.ads		20260610194523 467e87a1 ada.directories%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-ststio.ads		20260610194523 13ffc4d2 ada.streams.stream_io%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-directory.ads	20261102001338 482ad0b4 ada_lib.directory%s
+D ada_lib-directory-file_compare.ads  20260723102505 8c93d5eb ada_lib.directory.file_compare%s
+D ada_lib-directory-file_compare.adb  20260723102505 c2140ffb ada_lib.directory.file_compare%b
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-string_quote.ads  20261102001348 65875485 ada_lib.string_quote%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20260610194523 33f85f3e system.concat_4%s
+D s-conca6.ads		20260610194523 8252f108 system.concat_6%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260610194523 11a376a2 system.image_i%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-imglli.ads		20260610194523 29d6e8e4 system.img_lli%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c Z s b [file_compare ada_lib__directory 1 29 none]
+G r c none [file_compare ada_lib__directory 1 29 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [file_compare ada_lib__directory 1 29 none] [log_in ada_lib__trace 169 14 none]
+G r c none [file_compare ada_lib__directory 1 29 none] [trace_exception ada_lib__trace 269 14 none]
+G r c none [file_compare ada_lib__directory 1 29 none] [log_here ada_lib__trace 144 14 none]
+G r c none [file_compare ada_lib__directory 1 29 none] [log_out ada_lib__trace 182 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 26|1r6 5r6 10r13 11r13 12r13 19r43 23r43 24r43 25r43 37r43
+. 41r10 41r44 47r36 54r43 55r43 56r43 60r10 66r16 71r36 72r36 73r36 74r36
+. 75r36 76r36 108r4 109r4
+X 6 a-except.ads
+44K13*Exceptions 309e19 26|1w10 47r40 66r20
+84V13*Exception_Message{string} 26|47s51 66s31
+X 9 a-stream.ads
+36K13*Streams 90e16 26|5r10 10r17 11r17 12r17 19r47 23r47 24r47 25r47 37r47
+. 41r14 41r48 54r47 55r47 56r47 60r14 71r40 72r40 73r40 74r40 75r40 76r40
+. 108r8 109r8
+42M9*Stream_Element 26|12r25
+44I9*Stream_Element_Offset<long_long_integer> 26|11r25 25r55 56r55 73r48
+. 74r48
+54A9*Stream_Element_Array(42M9)<44I9> 26|10r25 24r55 55r55 71r48 72r48
+X 10 a-ststio.ads
+39K21*Stream_IO 225e26 26|5w18 19r55 23r55 37r55 41r22 41r56 54r55 60r22
+. 75r48 76r48 108r16 109r16
+44P9*File_Type 26|19r65 23r65 37r65 54r65 75r58 76r58
+48n23*In_File{48E9} 26|41r66
+75U14*Open 26|41s32
+81U14*Close 26|108s26 109s26
+105U14*Read 26|60s32
+X 23 ada_lib.ads
+6K9*Ada_Lib 36e12 25|1r11 26|2r6 3r6 3r32 4r6 4r25 7r11 118r5
+X 24 ada_lib-directory.ads
+3K17*Directory 39e22 25|1r19 26|7r19 118r13
+5X4*IO_Failed 26|64r19
+6X4*Bad_Path 26|46r19
+7X4*Failed 26|90r16 102r22
+X 25 ada_lib-directory-file_compare.ads
+1U29*File_Compare 24|3k17 25|2>4 2>12 26|7b29 118l23 118t35
+2a4 Path_1{string} 26|8b4 79r44 81r23
+2a12 Path_2{string} 26|8b12 79r72 82r23
+X 26 ada_lib-directory-file_compare.adb
+14K12 IO 27l8 27e10 31b17 69l8 69t10 81r4 82r4 85r7 86r7
+16U17 Open 17>10 18>10 19=10 34b17 49l11 49t15 81s7 82s7
+17a10 Description{string} 35b10 46r60
+18a10 Path{string} 36b10 41r75 46r73
+19p10 File{10|44P9} 37b10 41m38
+21U17 Read 22>10 23>10 24<10 25<10 52b17 67l11 67t15 85s10 86s10
+22a10 Description{string} 53b10 64r58
+23p10 File{10|44P9} 54b10 60r38
+24a10 Buffer{9|54A9} 55b10 60m44
+25i10 Count{9|44I9} 56b10 60m52
+29b4 Debug=29:54{boolean} 45r30 63r30 79r12 88r17 110r13 114r24
+44r15 Fault{6|53R9} 45r37 47r70
+62r15 Fault{6|53R9} 63r37 66r50
+71a4 Buffer_1{9|54A9} 85m34 99r10 100r23 101r16
+72a4 Buffer_2{9|54A9} 86m34 99r22 101r36
+73i4 Count_1{9|44I9} 85m44 88r36 89r10 91r31 95r10 100r41
+74i4 Count_2{9|44I9} 86m44 88r63 89r21 92r31
+75p4 File_1{10|44P9} 81m31 81r31 85r26 108m33 108r33
+76p4 File_2{10|44P9} 82m31 82r31 86r26 109m33 109r33
+84l4 Loop 106e12
+100i14 Index<long_long_integer> 101r26 101r46 102r61
+100l50 loop 104e18
+113r9 Fault{6|53R9} 114r31
+X 27 ada_lib-options.ads
+6K17*Options 26|2w14 29r28 27|536e20
+374K12*Ada_Lib_Directory 26|29r36 27|376e25
+375b7*Debug{boolean} 26|29r54
+X 28 ada_lib-string_quote.ads
+4K17*String_Quote 26|3w14 3r40 28|43e25
+23V13*Quote{string} 26|46s33 79s19 79s54
+X 31 ada_lib-trace.ads
+14K17*Trace 26|4w14 4r33 31|381e18
+144U14*Log_Here 26|88s7
+169U14*Log_In 26|79s4
+182U14*Log_Out 26|110s4
+269U14*Trace_Exception 26|45s13 63s13 114s7
+X 65 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+

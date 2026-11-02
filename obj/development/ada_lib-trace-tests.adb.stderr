@@ -1,0 +1,1 @@
+ada_lib-trace-tests.adb:240:45: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"

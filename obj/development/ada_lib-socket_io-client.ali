@@ -1,0 +1,576 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ACCESS_SUBPROGRAMS
+RV NO_ALLOCATORS
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_FIXED_POINT
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_LOCAL_PROTECTED_OBJECTS
+RV NO_NESTED_FINALIZATION
+RV NO_PROTECTED_TYPE_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_ACCESS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U ada_lib.socket_io.client%b  ada_lib-socket_io-client.adb  7109c056 DE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.socket_io%s	ada_lib-socket_io.adb	ada_lib-socket_io.ali
+W ada_lib.string_quote%s  ada_lib-string_quote.adb  ada_lib-string_quote.ali
+W ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+W gnat%s		gnat.ads		gnat.ali
+W gnat.sockets%s	g-socket.adb		g-socket.ali
+Z interfaces%s		interfac.ads		interfac.ali
+Z system%s		system.ads		system.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.concat_5%s	s-conca5.adb		s-conca5.ali
+Z system.concat_6%s	s-conca6.adb		s-conca6.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.img_fixed_64%s	s-imfi64.ads		s-imfi64.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.img_lli%s	s-imglli.ads		s-imglli.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+
+U ada_lib.socket_io.client%s  ada_lib-socket_io-client.ads  d19dca21 DE EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.lock%s	ada_lib-lock.adb	ada_lib-lock.ali  EA
+W ada_lib.socket_io%s	ada_lib-socket_io.adb	ada_lib-socket_io.ali
+W ada_lib.socket_io.stream_io%s  ada_lib-socket_io-stream_io.adb  ada_lib-socket_io-stream_io.ali
+W ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+W ada_lib.strings.unlimited%s  ada_lib-strings-unlimited.adb  ada_lib-strings-unlimited.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-assert.ads		20260610194523 ba465f5c ada.assertions%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-reatim.ads		20260610194523 d11673fd ada.real_time%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-taside.ads		20260610194523 c0a7c8d8 ada.task_identification%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-lock.ads	20261102001338 f6459fa0 ada_lib.lock%s
+D ada_lib-lock_interface.ads  20261102001338 34046def ada_lib.lock_interface%s
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-os.ads	20261102001348 5324e59a ada_lib.os%s
+D ada_lib-socket_io.ads	20261102001338 02735b93 ada_lib.socket_io%s
+D ada_lib-socket_io-client.ads  20260723102505 a0ab6c36 ada_lib.socket_io.client%s
+D ada_lib-socket_io-client.adb  20260723102505 a4c2ff53 ada_lib.socket_io.client%b
+D ada_lib-socket_io-stream_io.ads  20260723102505 a5dea385 ada_lib.socket_io.stream_io%s
+D ada_lib-string_quote.ads  20261102001348 65875485 ada_lib.string_quote%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-os_lib.ads		20260610194523 0db74523 gnat.os_lib%s
+D g-socket.ads		20260610194523 a4cab028 gnat.sockets%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D hex_io.ads		20261102001348 204a233e hex_io%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-arit64.ads		20260610194523 60e313f7 system.arith_64%s
+D s-assert.ads		20260610194523 9c4520c7 system.assertions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20260610194523 33f85f3e system.concat_4%s
+D s-conca5.ads		20260610194523 4099d1db system.concat_5%s
+D s-conca6.ads		20260610194523 8252f108 system.concat_6%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imagef.ads		20260610194523 08b63c8e system.image_f%s
+D s-imagei.ads		20260610194523 11a376a2 system.image_i%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-imfi64.ads		20260610194523 99ebeefa system.img_fixed_64%s
+D s-imgint.ads		20260610194523 86836590 system.img_int%s
+D s-imglli.ads		20260610194523 29d6e8e4 system.img_lli%s
+D s-memory.ads		20260610194523 18949c1a system.memory%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-os_lib.ads		20260610194523 66ffd2a3 system.os_lib%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-putaim.ads		20260610194523 0aad9583 system.put_task_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260610194523 eb464a47 system.standard_library%b
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stposu.ads		20260610194523 f8e797ef system.storage_pools.subpools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taprop.ads		20260610194523 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-taprob.ads		20260610194523 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260610194523 60ad3dae system.tasking.protected_objects.entries%s
+D s-tassta.ads		20260610194523 cca55c94 system.tasking.stages%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c b b b [b ada_lib__socket_io__client 10 1 none]
+G c Z s b [check_read ada_lib__socket_io__client 21 14 none]
+G c Z s b [connect ada_lib__socket_io__client 26 14 none]
+G c Z s b [connect ada_lib__socket_io__client 39 14 none]
+G c Z s b [connect ada_lib__socket_io__client 52 14 none]
+G c Z s b [has_read_check ada_lib__socket_io__client 64 13 none]
+G c Z s b [set_expected_read_length ada_lib__socket_io__client 86 14 none]
+G c Z s b [unlock ada_lib__socket_io__client 91 14 none]
+G c Z s b [finalize ada_lib__socket_io__client 130 14 none]
+G c Z s b [initialize ada_lib__socket_io__client 138 14 none]
+G c Z s s [client_socket_typeDF ada_lib__socket_io__client 119 9 none]
+G c Z s s [client_socket_typeDI ada_lib__socket_io__client 119 9 none]
+G c Z s s [client_socket_typeIP ada_lib__socket_io__client 119 9 none]
+G c Z s s [read_check_typeDI ada_lib__socket_io__client 110 9 none]
+G c Z s s [read_check_typeDF ada_lib__socket_io__client 110 9 none]
+G c Z s s [read_check_typeIP ada_lib__socket_io__client 110 9 none]
+G r c none [b ada_lib__socket_io__client 10 1 none] [log_here ada_lib__trace 144 14 none]
+G r c none [check_read ada_lib__socket_io__client 21 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [check_read ada_lib__socket_io__client 21 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [check_read ada_lib__socket_io__client 21 14 none] [is_locked ada_lib__lock 26 13 none]
+G r c none [check_read ada_lib__socket_io__client 21 14 none] [lock ada_lib__lock 40 14 none]
+G r c none [check_read ada_lib__socket_io__client 21 14 none] [unlock ada_lib__lock 51 14 none]
+G r c none [check_read ada_lib__socket_io__client 21 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [is_initialized ada_lib__socket_io 130 13 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [image ada_lib__socket_io 121 13 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [create_stream ada_lib__socket_io__stream_io 147 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [set_open ada_lib__socket_io 213 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [log ada_lib__trace 122 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [trace_message_exception ada_lib__trace 280 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [log_exception ada_lib__trace 137 14 none]
+G r c none [connect ada_lib__socket_io__client 26 14 none] [construct ada_lib__strings__unlimited 69 14 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [is_initialized ada_lib__socket_io 130 13 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [image ada_lib__socket_io 209 13 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [image ada_lib__strings 70 13 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [log_in ada_lib__trace 169 14 none]
+G r f stream_socket_type [connect ada_lib__socket_io__client 39 14 none] [initialize ada_lib__socket_io__stream_io 335 14 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [image ada_lib__socket_io 121 13 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [create_stream ada_lib__socket_io__stream_io 147 14 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [set_open ada_lib__socket_io 213 14 none]
+G r s lock_type [connect ada_lib__socket_io__client 39 14 none] [lock_typeIP ada_lib__lock 76 9 none]
+G r l lock_type [connect ada_lib__socket_io__client 39 14 none] [lock_typeDI ada_lib__lock 76 9 none]
+G r k lock_type [connect ada_lib__socket_io__client 39 14 none] [lock_typeDF ada_lib__lock 76 9 none]
+G r c none [connect ada_lib__socket_io__client 39 14 none] [trace_exception ada_lib__trace 269 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [is_initialized ada_lib__socket_io 130 13 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [image ada_lib__strings 70 13 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [log_in ada_lib__trace 169 14 none]
+G r f stream_socket_type [connect ada_lib__socket_io__client 52 14 none] [initialize ada_lib__socket_io__stream_io 335 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [image ada_lib__socket_io 121 13 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [image ada_lib__socket_io 48 13 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [image ada_lib__socket_io 209 13 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [create_stream ada_lib__socket_io__stream_io 147 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [set_open ada_lib__socket_io 213 14 none]
+G r s lock_type [connect ada_lib__socket_io__client 52 14 none] [lock_typeIP ada_lib__lock 76 9 none]
+G r l lock_type [connect ada_lib__socket_io__client 52 14 none] [lock_typeDI ada_lib__lock 76 9 none]
+G r k lock_type [connect ada_lib__socket_io__client 52 14 none] [lock_typeDF ada_lib__lock 76 9 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [trace_exception ada_lib__trace 269 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [log_exception ada_lib__trace 129 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [log ada_lib__trace 122 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [trace_message_exception ada_lib__trace 280 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [log_exception ada_lib__trace 137 14 none]
+G r c none [connect ada_lib__socket_io__client 52 14 none] [construct ada_lib__strings__unlimited 69 14 none]
+G r c none [set_expected_read_length ada_lib__socket_io__client 86 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [set_expected_read_length ada_lib__socket_io__client 86 14 none] [lock ada_lib__lock 40 14 none]
+G r c none [set_expected_read_length ada_lib__socket_io__client 86 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [unlock ada_lib__socket_io__client 91 14 none] [unlock ada_lib__lock 51 14 none]
+G r c none [finalize ada_lib__socket_io__client 130 14 none] [image ada_lib__socket_io 121 13 none]
+G r c none [finalize ada_lib__socket_io__client 130 14 none] [log_in ada_lib__trace 169 14 none]
+G r e stream_socket_type [finalize ada_lib__socket_io__client 130 14 none] [finalize ada_lib__socket_io__stream_io 331 14 none]
+G r c none [finalize ada_lib__socket_io__client 130 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [initialize ada_lib__socket_io__client 138 14 none] [image ada_lib__strings 70 13 none]
+G r c none [initialize ada_lib__socket_io__client 138 14 none] [log_in ada_lib__trace 169 14 none]
+G r f stream_socket_type [initialize ada_lib__socket_io__client 138 14 none] [initialize ada_lib__socket_io__stream_io 335 14 none]
+G r c none [initialize ada_lib__socket_io__client 138 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [client_socket_typeDF ada_lib__socket_io__client 119 9 none] [image ada_lib__socket_io 121 13 none]
+G r c none [client_socket_typeDF ada_lib__socket_io__client 119 9 none] [log_in ada_lib__trace 169 14 none]
+G r e stream_socket_type [client_socket_typeDF ada_lib__socket_io__client 119 9 none] [finalize ada_lib__socket_io__stream_io 331 14 none]
+G r c none [client_socket_typeDF ada_lib__socket_io__client 119 9 none] [log_out ada_lib__trace 182 14 none]
+G r k stream_socket_type [client_socket_typeDF ada_lib__socket_io__client 119 9 none] [stream_socket_typeDF ada_lib__socket_io__stream_io 321 9 none]
+G r k string_type [client_socket_typeDF ada_lib__socket_io__client 119 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r c none [client_socket_typeDI ada_lib__socket_io__client 119 9 none] [image ada_lib__strings 70 13 none]
+G r c none [client_socket_typeDI ada_lib__socket_io__client 119 9 none] [log_in ada_lib__trace 169 14 none]
+G r f stream_socket_type [client_socket_typeDI ada_lib__socket_io__client 119 9 none] [initialize ada_lib__socket_io__stream_io 335 14 none]
+G r c none [client_socket_typeDI ada_lib__socket_io__client 119 9 none] [log_out ada_lib__trace 182 14 none]
+G r s stream_socket_type [client_socket_typeIP ada_lib__socket_io__client 119 9 none] [stream_socket_typeIP ada_lib__socket_io__stream_io 321 9 none]
+G r s string_type [client_socket_typeIP ada_lib__socket_io__client 119 9 none] [string_typeIP ada_lib__strings__unlimited 202 9 none]
+G r l string_type [client_socket_typeIP ada_lib__socket_io__client 119 9 none] [string_typeDI ada_lib__strings__unlimited 202 9 none]
+G r k stream_socket_type [client_socket_typeIP ada_lib__socket_io__client 119 9 none] [stream_socket_typeDF ada_lib__socket_io__stream_io 321 9 none]
+G r k string_type [client_socket_typeIP ada_lib__socket_io__client 119 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r k lock_type [read_check_typeDF ada_lib__socket_io__client 110 9 none] [lock_typeDF ada_lib__lock 76 9 none]
+G r s lock_type [read_check_typeIP ada_lib__socket_io__client 110 9 none] [lock_typeIP ada_lib__lock 76 9 none]
+G r l lock_type [read_check_typeIP ada_lib__socket_io__client 110 9 none] [lock_typeDI ada_lib__lock 76 9 none]
+G r k lock_type [read_check_typeIP ada_lib__socket_io__client 110 9 none] [lock_typeDF ada_lib__lock 76 9 none]
+X 1 ada.ads
+18K9*Ada 22e8 31|1r9 81r43 91r13 168r13 169r16 179r10 180r13 264r34 275r31
+. 321r31
+X 6 a-except.ads
+44K13*Exceptions 309e19 31|1w13 81r47 91r17 168r17 169r20 179r14 180r17 264r38
+. 275r35 321r35
+48P9*Exception_Id<83|82P9>
+53R9*Exception_Occurrence 281e14 31|81r58
+80U14*Raise_Exception 31|168s28 179s25
+84V13*Exception_Message{string} 31|91s28 264s49 275s46 321s46
+92V13*Exception_Identity{48P9} 31|169s31 180s28
+X 10 a-stream.ads
+42M9*Stream_Element
+44I9*Stream_Element_Offset<long_long_integer>
+54A9*Stream_Element_Array(42M9)<44I9>
+X 24 ada_lib.ads
+6K9*Ada_Lib 36e12 30|1r6 2r6 3r6 7r9 12r36 13r46 112r36 120r36 121r46 125r36
+. 141r5 31|3r6 3r32 4r6 6r6 6r24 10r14 12r13 96r40 202r37 207r28 345r7 378r42
+. 379r7 482r5
+X 25 ada_lib-lock.ads
+8K17*Lock 82e17 30|1w14 5r31 112r44
+18R9*Lock_Type<26|5R9> 80e14 30|112r49
+26V13*Is_Locked{boolean}<26|9p13> 31|38s59
+40U14*Lock<26|21p14> 31|39s32 443s30
+51U14*Unlock<26|31p14> 31|40s32 454s33
+X 26 ada_lib-lock_interface.ads
+5h9*Lock_Interface
+X 29 ada_lib-socket_io.ads
+10K17*Socket_IO 24|6k9 29|234e22 30|2r14 7r17 13r54 121r54 141r13 31|10r22
+. 202r45 207r36 345r15 379r15 482r13
+12X4*Failed 31|42r25 47r22 129r22 174r16 248r22 251r22 264r22 275r19 308r19
+. 321r19
+16A12*Buffer_Type{10|54A9}<10|44I9> 30|23r43 31|22r43
+18I12*Index_Type{10|44I9} 30|9r13 88r43 111r36 31|437r43
+19A12*IP_Address_Type{40|513A12}<integer> 30|41r43 31|191r43
+23I12*Port_Type{40|496I9} 30|29r43 42r43 55r43 31|70r43 192r43 284r43
+24O12*Timeout_Type{40|445O12} 30|30r43 31r43 32r43 43r43 44r43 45r43 56r43
+. 57r43 58r43 31|71r43 72r43 73r43 193r43 194r43 195r43 285r43 286r43 287r43
+26n38*IP{26E9} 31|301r15
+26n42*Not_Set{26E9} 31|306r15
+26n51*URL{26E9} 31|310r15
+28R9*Address_Type 43e14 30|54r43 31|283r43
+29e7*Address_Kind{26E9} 31|299r20
+33a13*IP_Address{19A12} 31|302r37
+39r13*URL_Address{35|6R9} 31|311r37
+48V13*Image{string} 31|297R36
+56e4*Reuse_Address=56:54{40|802E9} 31|147r62 224r65
+57b4*Trace=57:63{boolean} 31|26r15 34r23 38r26 62r16 86r25 98r15 157r16 165r38
+. 167r28 206r15 220r20 228r26 237r20 256r23 263r33 267r17 270r16 274r30 296r15
+. 307r28 316r16 320r28 344r15 346r16 378r15 380r16 441r15 444r16 480r14
+59b4*Tracing=59:63{boolean} 31|110r20 121r23 126r23 136r18 141r20
+61h9*Socket_Interface 30|15r37 123r37
+88i7*GNAT_Socket{40|413I9} 31|89r44 122r43 123r49 151r52 229r55 235r46
+90b7*GNAT_Socket_Open{boolean} 31|88m17
+92b7*Open{boolean} 31|87m17 99r28 157r40
+96P9*Socket_Class_Access(84R9) 30|35r43 48r43 61r43 31|76r43 198r43 290r43
+98U14*Bind
+112V13*Get_Description{string}
+116V13*GNAT_Socket{40|413I9}
+121V13*Image{string}<76p13> 31|98s52 126s61 157s58 206s51 296s51 344s29
+126V13*Is_Open{boolean}<80p13>
+130V13*Is_Initialized{boolean} 30|36s25 49s25 62s25
+209V13*Image{string} 31|202s55 207s46
+213U14*Set_Open 31|134s20 245s23 268s14
+217U14*Set_Socket
+X 30 ada_lib-socket_io-client.ads
+7K27*Client 29|10k17 30|110E9 141l23 141e29 31|10b32 482l23 482t29
+11R9*Client_Socket_Type<32|90R9> 29|98p14 112p13 116p13 121P13 126P13 130p13
+. 213p14 217p14 30|12d7 16r44 19r48 21p14 22r43 26P14 27r43 39P14 40r43 52P14
+. 53r43 64p13 65r43 86p14 87r43 91p14 92r43 119c9 127e14 130P14 131r43 138P14
+. 139r43 31|21r43 68r43 190r43 282r43 340r43 351r43 374r43 436r43 449r43
+. 32|99p14 104P14 147P14 153P13 161P14 171P14 178p13 182p13 188P14 194p13
+. 61|46p14
+12p7*Description{34|16P9} 120r7 122r60 31|162r53 175r20 182r20
+16P9*Client_Socket_Access(11R9)
+18P9*Client_Socket_Class_Access(11R9)
+21U14*Check_Read 22>7 23>7 31|20b14 63l8 63t18
+22r7 Socket{11R9} 31|21b7 26r26 29r10 31r60
+23a7 Buffer{29|16A12} 31|22b7 34r48 46r51 47r52
+26U14*Connect<32|108p14> 27=7 28>7 29>7 30>7 31>7 32>7 33>7 34^7 31|67b14
+. 185l8 185t15 311s20
+27r7 Socket{11R9} 36r18 31|68b7 87m10 88m10 89r37 90m10 90r10 98r45 99r21
+. 122r36 123r42 126r54 131m13 131r13 134m13 134r13 142m34 142r34 151r45 157r33
+. 157r51 162r46 175r13 182r13
+28a7 Server_Name{string} 31|69b7 95r55 100r33 108r71
+29i7 Port{29|23I12} 31|70b7 96r62 101r20 117r55
+30o7 Connection_Timeout{29|24O12} 31|71b7 102r24 124r17
+31o7 Default_Read_Timeout{29|24O12} 31|72b7 132r43
+32o7 Default_Write_Timeout{29|24O12} 31|73b7 133r43
+33b7 Reuse{boolean} 31|74b7 104r22 145r10
+34p7 Expected_Read_Callback 31|75b7 140r10 142r10
+35p10 Socket{29|96P9}
+39U14*Connect<32|121p14> 40=7 41>7 42>7 43>7 44>7 45>7 46>7 47^7 31|189b14
+. 277l8 277t15 302s20
+40r7 Socket{11R9} 49r18 31|190b7 204m7 204r7 206r44 229r48 235r39 242m16
+. 242r16 245m16 245r16 257m13 258m37 258r37 268m7 268r7
+41a7 IP_Address{29|19A12} 31|191b7 202r62 207r53 212r49
+42i7 Port{29|23I12} 31|192b7 202r86 216r49
+43o7 Connection_Timeout{29|24O12} 31|193b7 236r14
+44o7 Default_Read_Timeout{29|24O12} 31|194b7 243r46
+45o7 Default_Write_Timeout{29|24O12} 31|195b7 244r46
+46b7 Reuse{boolean} 31|196b7 222r13
+47p7 Expected_Read_Callback 31|197b7 255r13 258r13
+48p10 Socket{29|96P9}
+52U14*Connect<32|134p14> 53=7 54>7 55>7 56>7 57>7 58>7 59>7 60^7 31|281b14
+. 323l8 323t15
+53r7 Socket{11R9} 62r18 31|282b7 294m7 294r7 296r44 302m13 302r13 311m13
+. 311r13
+54c7 Address<29|28R9> 31|283b7 297r28 299r12 302r29 311r29
+55i7 Port{29|23I12} 31|284b7 302r49 311r57
+56o7 Connection_Timeout{29|24O12} 31|285b7 302r55 311r63
+57o7 Default_Read_Timeout{29|24O12} 31|286b7 303r16 312r16
+58o7 Default_Write_Timeout{29|24O12} 31|287b7 303r38 312r38
+59b7 Reuse{boolean} 31|288b7 303r61 312r61
+60p7 Expected_Read_Callback 31|289b7 304r16 313r16
+61p10 Socket{29|96P9}
+64V13*Has_Read_Check{boolean} 65>7 89s18 31|350b13 357l8 357t22
+65r7 Socket{11R9} 31|351b7 356r14
+86U14*Set_Expected_Read_Length 87=7 88>7 31|435b14 445l8 445t32
+87r7 Socket{11R9} 89r34 31|436b7 442m7 442r7 443r7
+88i7 Length{29|18I12} 31|437b7 441r33 442r49
+91U14*Unlock 92=7 31|448b14 456l8 456t14
+92r7 Socket{11R9} 31|449b7 453r10 454r10
+110R9 Read_Check_Type 115e14 117r44 31|31r36 257r38
+111i7*Expected_Read_Length{29|18I12} 31|35r52 37r27 41r30 46r27 49r30 442m25
+112r7*Lock{25|18R9} 31|38r54 39m27 40m27 443m25 454m28
+117P9 Read_Check_Access(110R9) 126r36
+125r7 Exception_Message{35|6R9} 31|90m17
+126p7 Read_Check{117P9} 31|26r33 29r17 31r67 257m20 356r21 442r14 443r14
+. 453r17 454r17
+130U14 Finalize<32|331p14> 131=7 31|339b14 347l8 347t16
+131r7 Socket{11R9} 31|340b7 344r22 345m55 345r55
+138U14 Initialize<32|335p14> 139=7 31|204s14 294s14 373b14 381l8 381t18
+139r7 Socket{11R9} 31|374b7 378m65 378r65 379m55 379r55
+X 31 ada_lib-socket_io-client.adb
+31r13 Read_Check{30|110R9} 35r41 37r16 38r43 39r16 40r16 41r19 46r16 49r19
+76p10 Socket{29|96P9}
+80U17 Failure_Close 80b17 81>10 82>10 92l11 92t24 173s10 178s10
+81r10 Fault{6|53R9} 86r32 91r47
+82a10 Where{string} 86r43
+95a7 Host_Name=95:73{string} 103r32 129r57 174r53 181r38
+107r10 Host_Entry{40|643R9} 113r67
+112r13 Host_Address{40|521R9} 116r55
+114r13 Host_Socket_Address{40|594R9} 123r62
+118e13 Status{40|450E9} 124m43 127r40 128r16 136r52
+147r13 Socket_Option{40|920R9} 150m13 153r31
+160r12 Fault{6|53R9} 165r45 167r35 169r51
+162a13 Message{string} 165r52 169r59
+172r12 Fault{6|53R9} 173r25
+177r12 Fault{6|53R9} 178r25 180r48
+198p10 Socket{29|96P9}
+201a7 Address=202:84{string} 248r61 251r53
+210r10 Ineternet_Address{40|521R9} 215r49
+213r10 Host_Socket_Address{40|594R9} 235r59
+217e10 Status{40|450E9} 236m40 237r39 239r15
+224r16 Socket_Option{40|920R9} 227m16 231r34
+262r15 Fault{6|53R9} 263r40 264r68
+273r12 Fault{6|53R9} 274r37 275r65
+290p10 Socket{29|96P9}
+319r12 Fault{6|53R9} 320r35 321r65
+X 32 ada_lib-socket_io-stream_io.ads
+13K27*Stream_IO 30|2w24 13r64 121r64 31|345r25 379r25 32|338e32
+90R9*Stream_Socket_Type<29|84R9><29|134R9><29|172R9> 30|14r40 122r40 31|345r35
+. 379r35 32|328e14
+99U14*Dump_Input_Buffer
+104U14*Close<29|104p14>
+147U14*Create_Stream<29|174p14> 31|131s20 242s23
+149o7 Default_Read_Timeout{duration} 31|132r16 243r19
+150o7 Default_Write_Timeout{duration} 31|133r16 244r19
+153V13*In_Buffer{29|18I12}<29|179p13>
+161U14*Read<29|186p14>
+171U14*Read<29|192p14>
+178V13*Reader_Stopped{boolean}
+182V13*Socket_ID{string}
+188U14*Write<29|197p14>
+194V13*Writer_Stopped{boolean}
+331U14 Finalize<29|224p14> 31|345s63
+335U14 Initialize<29|228p14> 31|379s63
+X 33 ada_lib-string_quote.ads
+4K17*String_Quote 31|3w14 3r40 33|43e25
+23V13*Quote{string} 31|100s10 103s10
+X 34 ada_lib-strings.ads
+8K17*Strings 30|3r14 12r44 120r44 125r44 31|4w14 12r21 96r48 378r50 34|150e20
+16P9*String_Constant_Access(string) 30|12r52 120r52 31|12r29
+70V13*Image{string} 31|378s58
+132V13*Trim=136:46{string} 31|96s56
+X 35 ada_lib-strings-unlimited.ads
+4K25*Unlimited 30|3w22 125r52 35|210e30
+6R9*String_Type 30|125r62 35|204e14
+65V13*Coerce{string} 31|311s49
+69U14*Construct 31|90s35
+X 36 ada_lib-trace.ads
+14K17*Trace 31|6w14 6r32 36|381e18
+114V13*Here=115:43{string} 31|136s27 173s32 175s47 178s32 182s47 308s62
+117V13*Who=118:43{string} 31|136s33
+122U14*Log 31|136s13
+129U14*Log_Exception 31|307s13
+137U14*Log_Exception 31|86s10 167s13 320s13
+144U14*Log_Here 31|34s13 38s16 110s10 121s13 126s13 141s10 220s10 228s16
+. 237s10 256s13 267s7 480s4
+169U14*Log_In 31|26s7 98s7 206s7 296s7 344s7 378s7 441s7
+182U14*Log_Out 31|62s7 157s7 270s7 316s7 346s7 380s7 444s7
+269U14*Trace_Exception 31|263s16 274s13
+280U14*Trace_Message_Exception 31|165s13
+X 38 gnat.ads
+40K9*GNAT 31|7r6 16r13 89r10 107r48 108r40 112r51 113r43 114r51 115r55 118r42
+. 122r16 123r13 128r26 147r36 151r13 152r31 160r19 172r19 210r45 211r49 213r45
+. 214r49 217r36 224r39 229r16 230r34 235r10 241r18 247r18 250r18 38|63e9
+X 40 g-socket.ads
+56K14*Sockets 31|7w11 16r18 89r15 107r53 108r45 112r56 113r48 114r56 115r60
+. 118r47 122r21 123r18 128r31 147r41 151r18 152r36 160r24 172r24 210r50 211r54
+. 213r50 214r54 217r41 224r44 229r21 230r39 235r15 241r23 247r23 250r23 40|1605e17
+413I9*Socket_Type<integer>
+445O12*Timeval_Duration{duration}
+450E9*Selector_Status 31|16r26 118r55 217r49 40|450e57
+450n29*Completed{450E9} 31|128r39 241r31
+450n40*Expired{450E9} 31|247r31
+450n49*Aborted{450E9} 31|250r31
+457X4*Socket_Error 31|160r32
+462V13*Image{string} 31|122s29
+473n25*Family_Inet{473E9} 31|115r68 211r62 214r62
+496I9*Port_Type<integer>
+505M9*Inet_Addr_Comp_Type
+511A9*Inet_Addr_Bytes(505M9)<integer>
+513A12*Inet_Addr_V4_Type{511A9}<integer>
+521R9*Inet_Addr_Type 31|112r64 210r58 40|530e14
+521e25*Family{479E12} 31|211m37
+524a13*Sin_V4{513A12} 31|212m37
+594R9*Sock_Addr_Type 31|114r64 213r58 40|604e14
+594e25*Family{473E9} 31|115m43 214m37
+599r13*Addr{521R9} 31|116m43 215m37
+600i13*Port{496I9} 31|117m43 216m37
+643R9*Host_Entry_Type 31|107r61 40|1585e14
+660V13*Addresses{521R9} 31|113s56
+665X4*Host_Error 31|172r32
+677V13*Get_Host_By_Name{643R9} 31|108s53
+783n7*Socket_Level{782E9} 31|152r44 230r47
+920R9*Option_Type 31|147r49 224r52 40|995e14
+935b13*Enabled{boolean} 31|150m27 227m30
+1173U14*Close_Socket 31|89s23
+1182U14*Connect_Socket 31|123s26 235s23
+1327U14*Set_Socket_Option 31|151s26 229s29
+1329e7 Level{782E9} 31|152r16 230r19
+1330r7 Option{920R9} 31|153r16 231r19
+X 43 interfac.ads
+68I9*Integer_64<long_long_integer>
+95M9*Unsigned_64
+X 46 system.ads
+67M9*Address
+X 48 s-arit64.ads
+48I12*Int64{43|68I9}
+74V13*Multiply_With_Ovflo_Check64{48I12} 75i<c,__gnat_mulv64>22
+158M12*Uns64{43|95M9}
+180V13*Uns_Multiply_With_Ovflo_Check64{158M12} 181i<c,__gnat_uns_mulv64>22
+X 61 s-finroo.ads
+46U14*Adjust
+X 68 s-memory.ads
+51V13*Alloc{46|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{46|67M9} 103i<c,__gnat_realloc>22
+X 82 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 83 s-stalib.ads
+82P9*Exception_Data_Ptr(81R9)
+X 84 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

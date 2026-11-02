@@ -1,0 +1,1 @@
+ada_lib-database-server-tests.adb:622:59: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"

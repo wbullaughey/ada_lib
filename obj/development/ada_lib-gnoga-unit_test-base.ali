@@ -1,0 +1,507 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ALLOCATORS
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_ACCESS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+RV MAX_ENTRY_QUEUE_LENGTH=1+
+
+U ada_lib.gnoga.unit_test.base%b  ada_lib-gnoga-unit_test-base.adb  6a28435d DE OO PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.gnoga.unit_test%s  ada_lib-gnoga-unit_test.adb  ada_lib-gnoga-unit_test.ali
+W ada_lib.options%s	ada_lib-options.adb	ada_lib-options.ali
+W ada_lib.options.unit_test%s  ada_lib-options-unit_test.adb  ada_lib-options-unit_test.ali
+W ada_lib.string_quote%s  ada_lib-string_quote.adb  ada_lib-string_quote.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+W ada_lib.unit_test%s	ada_lib-unit_test.adb	ada_lib-unit_test.ali
+W aunit%s		aunit.adb		aunit.ali
+W aunit.test_cases%s	aunit-test_cases.adb	aunit-test_cases.ali
+W gnoga%s		gnoga.adb		gnoga.ali
+W gnoga.application%s	gnoga-application.adb	gnoga-application.ali
+W gnoga.application.multi_connect%s  gnoga-application-multi_connect.adb  gnoga-application-multi_connect.ali
+W gnoga.gui%s		gnoga-gui.ads		gnoga-gui.ali
+W gnoga.gui.base%s	gnoga-gui-base.adb	gnoga-gui-base.ali
+W gnoga.gui.window%s	gnoga-gui-window.adb	gnoga-gui-window.ali
+W gnoga_ada_lib%s	gnoga_ada_lib.adb	gnoga_ada_lib.ali
+W gnoga_ada_lib.base%s	gnoga_ada_lib-base.adb	gnoga_ada_lib-base.ali
+Z system%s		system.ads		system.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+
+U ada_lib.gnoga.unit_test.base%s  ada_lib-gnoga-unit_test-base.ads  19fbc0d0 DE EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib.gnoga.unit_test%s  ada_lib-gnoga-unit_test.adb  ada_lib-gnoga-unit_test.ali
+W aunit%s		aunit.adb		aunit.ali
+W aunit.test_suites%s	aunit-test_suites.adb	aunit-test_suites.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-assert.ads		20260610194523 ba465f5c ada.assertions%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-contai.ads		20260610194523 61e5e089 ada.containers%s
+D a-cohata.ads		20260610194523 bea783e3 ada.containers.hash_tables%s
+D a-conhel.ads		20260610194523 46fe1ce3 ada.containers.helpers%s
+D a-cihama.ads		20260610194523 e9fd232a ada.containers.indefinite_hashed_maps%s
+D a-coinve.ads		20260610194523 2d0a9a0e ada.containers.indefinite_vectors%s
+D a-convec.ads		20260610194523 cb0f314a ada.containers.vectors%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-iteint.ads		20260610194523 49a8bee2 ada.iterator_interfaces%s
+D a-numeri.ads		20260610194523 84bea7a3 ada.numerics%s
+D a-nudira.ads		20260610194523 b8afcc59 ada.numerics.discrete_random%s
+D a-reatim.ads		20260610194523 d11673fd ada.real_time%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strhas.ads		20260610194523 e06866e7 ada.strings.hash%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-taside.ads		20260610194523 c0a7c8d8 ada.task_identification%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_containers.ads	20260723102521 11329e00 ada_containers%s
+D ada_containers-aunit_lists.ads  20260723102521 d9ebc89a ada_containers.aunit_lists%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-gnoga.ads	20260723102521 1db7b1c4 ada_lib.gnoga%s
+D ada_lib-gnoga-unit_test.ads  20260723102505 09c4c2c9 ada_lib.gnoga.unit_test%s
+D ada_lib-gnoga-unit_test-base.ads  20260723102505 94dd1f50 ada_lib.gnoga.unit_test.base%s
+D ada_lib-gnoga-unit_test-base.adb  20260830123934 f3d61eff ada_lib.gnoga.unit_test.base%b
+D ada_lib-lock.ads	20261102001338 f6459fa0 ada_lib.lock%s
+D ada_lib-lock_interface.ads  20261102001338 34046def ada_lib.lock_interface%s
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-options-program.ads  20260830123934 ae99a562 ada_lib.options.program%s
+D ada_lib-options-unit_test.ads  20260905134246 a115a91c ada_lib.options.unit_test%s
+D ada_lib-options-verification.ads  20261102001338 f32a6468 ada_lib.options.verification%s
+D ada_lib-socket_io.ads	20261102001338 02735b93 ada_lib.socket_io%s
+D ada_lib-string_quote.ads  20261102001348 65875485 ada_lib.string_quote%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D ada_lib-unit_test.ads	20260723102505 5236c4a1 ada_lib.unit_test%s
+D ada_lib-unit_test-test_cases.ads  20260723102505 6cc7fe13 ada_lib.unit_test.test_cases%s
+D aunit.ads		20260723102521 73235ba5 aunit%s
+D aunit-assertions.ads	20260723102521 3ce6ebb0 aunit.assertions%s
+D aunit-options.ads	20260723102521 6e5a02a6 aunit.options%s
+D aunit-simple_test_cases.ads  20260723102521 4111c32f aunit.simple_test_cases%s
+D aunit-test_cases.ads	20260723102521 6b2f5875 aunit.test_cases%s
+D aunit-test_filters.ads  20260723102521 e8abe84b aunit.test_filters%s
+D aunit-test_filters-ada_lib.ads  20260723102505 2b6a65bb aunit.test_filters.ada_lib%s
+D aunit-test_results.ads  20260723102521 171847c9 aunit.test_results%s
+D aunit-test_suites.ads	20260723102521 84e21d49 aunit.test_suites%s
+D aunit-tests.ads	20260723102521 1da11d49 aunit.tests%s
+D aunit-time_measure.ads  20260723102521 a8b9fbfb aunit.time_measure%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-socket.ads		20260610194523 a4cab028 gnat.sockets%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D gnoga.ads		20260723102521 94d48fab gnoga%s
+D gnoga-application.ads	20260723102521 ba55d0ed gnoga.application%s
+D gnoga-application-multi_connect.ads  20260723102521 230f1cb2 gnoga.application.multi_connect%s
+D gnoga-gui.ads		20260723102521 4fc9271e gnoga.gui%s
+D gnoga-gui-base.ads	20260723102521 8fa2efec gnoga.gui.base%s
+D gnoga-gui-document.ads  20260723102521 32801771 gnoga.gui.document%s
+D gnoga-gui-element.ads	20260723102521 93bd39fa gnoga.gui.element%s
+D gnoga-gui-element-common.ads  20260723102521 5791884c gnoga.gui.element.common%s
+D gnoga-gui-element-form.ads  20260723102521 5ee1108d gnoga.gui.element.form%s
+D gnoga-gui-location.ads  20260723102521 ca5576d7 gnoga.gui.location%s
+D gnoga-gui-view.ads	20260723102521 c5fa7290 gnoga.gui.view%s
+D gnoga-gui-window.ads	20260723102521 9a66dfec gnoga.gui.window%s
+D gnoga-server.ads	20260723102521 d864b7ea gnoga.server%s
+D gnoga-server-connection.ads  20260723102521 f28bbf1f gnoga.server.connection%s
+D gnoga-types.ads	20260723102521 9591e1a8 gnoga.types%s
+D gnoga-types-colors.ads  20260723102521 8e053145 gnoga.types.colors%s
+D gnoga_ada_lib.ads	20260830123934 244c2271 gnoga_ada_lib%s
+D gnoga_ada_lib-base.ads  20260723102521 ba3ff58a gnoga_ada_lib.base%s
+D hex_io.ads		20261102001348 204a233e hex_io%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-assert.ads		20260610194523 9c4520c7 system.assertions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-memory.ads		20260610194523 18949c1a system.memory%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-putaim.ads		20260610194523 0aad9583 system.put_task_images%s
+D s-rannum.ads		20260610194523 95815eca system.random_numbers%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260610194523 eb464a47 system.standard_library%b
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stposu.ads		20260610194523 f8e797ef system.storage_pools.subpools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taprop.ads		20260610194523 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-taprob.ads		20260610194523 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260610194523 60ad3dae system.tasking.protected_objects.entries%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c b b b [b ada_lib__gnoga__unit_test__base 14 1 none]
+G c Z s b [name ada_lib__gnoga__unit_test__base 25 13 none]
+G c Z s b [register_tests ada_lib__gnoga__unit_test__base 28 14 none]
+G c Z s b [suite ada_lib__gnoga__unit_test__base 36 13 none]
+G c Z s b [tear_down ada_lib__gnoga__unit_test__base 39 14 none]
+G c Z s s [Ttest_typeBDF ada_lib__gnoga__unit_test__base 18 4 none]
+G c Z s s [Ttest_typeBDI ada_lib__gnoga__unit_test__base 18 4 none]
+G c Z s s [Ttest_typeBIP ada_lib__gnoga__unit_test__base 18 4 none]
+G c Z b b [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none]
+G c Z b b [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none]
+G c Z b b [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none]
+G c Z b b [start_test ada_lib__gnoga__unit_test__base 28 14 none]
+G c Z b b [button_on_exit ada_lib__gnoga__unit_test__base 41 14 none]
+G c Z b b [connect_browser ada_lib__gnoga__unit_test__base 57 14 none]
+G c Z b b [create_main_window ada_lib__gnoga__unit_test__base 87 14 none]
+G c Z b b [main_window_with_exit_button ada_lib__gnoga__unit_test__base 134 14 none]
+G r c none [b ada_lib__gnoga__unit_test__base 14 1 none] [log_here ada_lib__trace 144 14 none]
+G r c none [name ada_lib__gnoga__unit_test__base 25 13 none] [format aunit 43 13 none]
+G r c none [register_tests ada_lib__gnoga__unit_test__base 28 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [register_tests ada_lib__gnoga__unit_test__base 28 14 none] [format aunit 43 13 none]
+G r c none [register_tests ada_lib__gnoga__unit_test__base 28 14 none] [add_routine ada_lib__unit_test__test_cases 89 14 none]
+G r c none [register_tests ada_lib__gnoga__unit_test__base 28 14 none] [log_out ada_lib__trace 182 14 none]
+G r s test_suite [suite ada_lib__gnoga__unit_test__base 36 13 none] [test_suiteIP aunit__test_suites 85 9 none]
+G r s gnoga_tests_type [suite ada_lib__gnoga__unit_test__base 36 13 none] [gnoga_tests_typeIP ada_lib__gnoga__unit_test 15 9 none]
+G r k gnoga_tests_type [suite ada_lib__gnoga__unit_test__base 36 13 none] [gnoga_tests_typeDF ada_lib__gnoga__unit_test 15 9 none]
+G r c none [suite ada_lib__gnoga__unit_test__base 36 13 none] [log_in ada_lib__trace 169 14 none]
+G r c none [suite ada_lib__gnoga__unit_test__base 36 13 none] [suite ada_lib__unit_test 69 16 none]
+G r c none [suite ada_lib__gnoga__unit_test__base 36 13 none] [add_test aunit__test_suites 50 14 none]
+G r c none [suite ada_lib__gnoga__unit_test__base 36 13 none] [log_out ada_lib__trace 182 14 none]
+G r c none [tear_down ada_lib__gnoga__unit_test__base 39 14 none] [verify_tear_down ada_lib__unit_test__test_cases__root_test 54 16 none]
+G r k gnoga_tests_type [Ttest_typeBDF ada_lib__gnoga__unit_test__base 18 4 none] [gnoga_tests_typeDF ada_lib__gnoga__unit_test 15 9 none]
+G r s gnoga_tests_type [Ttest_typeBIP ada_lib__gnoga__unit_test__base 18 4 none] [gnoga_tests_typeIP ada_lib__gnoga__unit_test 15 9 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [document gnoga__gui__window 163 13 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [url gnoga__gui__document 81 13 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [pause_on_flag ada_lib__trace 236 14 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [get_window_connection_data ada_lib__gnoga 122 13 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [set_main_created ada_lib__gnoga 109 14 none]
+G r p none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [completed gnoga_ada_lib__base__message_loop_signal 10 17 none]
+G r c none [connect_browser_handler ada_lib__gnoga__unit_test__base 16 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [get_window_connection_data ada_lib__gnoga 122 13 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [document gnoga__gui__window 163 13 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [url gnoga__gui__document 81 13 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [title gnoga__gui__document 78 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [create gnoga__gui__view 213 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [put_line gnoga__gui__view 79 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [connection_data gnoga__gui__window 215 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [pause_on_flag ada_lib__trace 236 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [set_main_created ada_lib__gnoga 109 14 none]
+G r p none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [completed gnoga_ada_lib__base__message_loop_signal 10 17 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [create_main_window_handler ada_lib__gnoga__unit_test__base 20 14 none] [log_exception ada_lib__trace 137 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [get_window_connection_data ada_lib__gnoga 122 13 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [document gnoga__gui__window 163 13 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [url gnoga__gui__document 81 13 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [title gnoga__gui__document 78 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [connection_data gnoga__gui__window 215 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [create gnoga__gui__view 213 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [create gnoga__gui__element__form 56 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [create gnoga__gui__element__common 89 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [on_click_handler gnoga__gui__base 409 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [pause_on_flag ada_lib__trace 236 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [connection_data gnoga__gui__base 185 13 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [new_line gnoga__gui__view 96 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [put_line gnoga__gui__view 79 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [disabled gnoga__gui__element__common 101 14 none]
+G r p none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [completed gnoga_ada_lib__base__message_loop_signal 10 17 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [set_main_created ada_lib__gnoga 109 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [main_window_with_exit_button_handler ada_lib__gnoga__unit_test__base 24 14 none] [log_exception ada_lib__trace 137 14 none]
+G r c none [start_test ada_lib__gnoga__unit_test__base 28 14 none] [not_implemented ada_lib__trace 213 14 none]
+G r c none [button_on_exit ada_lib__gnoga__unit_test__base 41 14 none] [connection_data gnoga__gui__base 185 13 none]
+G r c none [button_on_exit ada_lib__gnoga__unit_test__base 41 14 none] [new_line gnoga__gui__view 96 14 none]
+G r c none [button_on_exit ada_lib__gnoga__unit_test__base 41 14 none] [put_line gnoga__gui__view 79 14 none]
+G r c none [button_on_exit ada_lib__gnoga__unit_test__base 41 14 none] [disabled gnoga__gui__element__common 101 14 none]
+G r p none [button_on_exit ada_lib__gnoga__unit_test__base 41 14 none] [completed gnoga_ada_lib__base__message_loop_signal 10 17 none]
+G r c none [connect_browser ada_lib__gnoga__unit_test__base 57 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [connect_browser ada_lib__gnoga__unit_test__base 57 14 none] [not_implemented ada_lib__trace 213 14 none]
+G r c none [connect_browser ada_lib__gnoga__unit_test__base 57 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [create_main_window ada_lib__gnoga__unit_test__base 87 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [create_main_window ada_lib__gnoga__unit_test__base 87 14 none] [not_implemented ada_lib__trace 213 14 none]
+G r c none [create_main_window ada_lib__gnoga__unit_test__base 87 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [main_window_with_exit_button ada_lib__gnoga__unit_test__base 134 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [main_window_with_exit_button ada_lib__gnoga__unit_test__base 134 14 none] [not_implemented ada_lib__trace 213 14 none]
+G r c none [main_window_with_exit_button ada_lib__gnoga__unit_test__base 134 14 none] [log_out ada_lib__trace 182 14 none]
+X 15 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[11|119]>
+X 29 a-tags.ads
+653V13 CW_Membership{boolean} 40|46s28 109s31 157s31
+X 36 ada_lib.ads
+6K9*Ada_Lib 36e12 39|8r9 45r5 40|3r6 6r6 6r32 7r6 8r6 8r25 14r14 81r7 110r34
+. 121r10 158r34 176r10 284r7 299r7 319r5
+X 37 ada_lib-gnoga.ads
+9K17*GNOGA 36|6k9 37|130e18 39|8r17 45r13 40|14r22 81r15 110r42 121r18 158r42
+. 176r18 299r15 319r13
+98P9*Connection_Data_Class_Access(91R9)
+109U14*Set_Main_Created 40|81R48 121R51 176R51
+114r7*Button{76|81R9} 40|52m23 169m26 173m26 175m42
+115r7*Display_Window{79|205R9} 40|49m23 50m23 117m26 118m26 165m26 167m47
+116r7*Form{77|46R9} 40|166m26 170m47
+120P9*Form_Connection_Class_Access(113R9) 40|45r36 46r28 108r39 109r31 156r39
+. 157r31
+122V13*Get_Window_Connection_Data{98P9} 40|81s21 110s48 121s24 158s48 176s24
+X 38 ada_lib-gnoga-unit_test.ads
+9K23*Unit_Test 37|9k17 38|39e28 39|8r23 45r19 40|14r28 299r21 319r19
+15H9*GNOGA_Tests_Type<54|71R9> 20e36 39|18r26 40|299r31
+35U14*Tear_Down<54|40p17> 40|299s55
+X 39 ada_lib-gnoga-unit_test-base.ads
+8K33*Base 38|9k23 39|45l29 45e33 40|14b38 319l29 319t33
+18R9*Test_Type<38|15R9> 22r31 25r26 28r44 40r21 40|191r26 201r44 280r64 292r39
+22P9*Test_Access(18R9) 40|280r45
+25V13*Name{55|35P9}<58|47p13> 25>19 40|191b13 197l8 197t12
+25r19 Test{18R9} 40|191b19 192r25
+28U14*Register_Tests<59|55p14> 28=30 40|201b14 219l8 219t22
+28r30 Test{18R9} 40|201b30 206m7 206r7 210m7 210r7 214m7 214r7
+36V13*Suite{63|44P9} 40|275b13 288l8 288t13
+39U14*Tear_Down<38|35p14> 40=7 40|292b14
+40r7 Test{18R9} 41r19 40|292b25 299m49 299r49
+43a4*Suite_Name{string} 40|196r28 284r32
+X 40 ada_lib-gnoga-unit_test-base.adb
+16U14 Connect_Browser_Handler 17=7 18^7 64r19 69b14 84l8 84t31
+17c7 Main_Window<80|56R9> 70b7 75r55
+18p7 Connection(71|46W12) 71b7 72r28
+20U14 Create_Main_Window_Handler 21=7 22^7 94r19 99b14 131l8 131t34
+21c7 Main_Window<80|56R9> 100b7 111r49 116r10 117m49 119m10 119r10
+22p7 Connection(71|46W12) 101b7 102r25
+24U14 Main_Window_With_Exit_Button_Handler 25=7 26^7 141r19 147b14 187l8
+. 187t44
+25c7 Main_Window<80|56R9> 148b7 159r49 163r10 164m10 164r10 165m49
+26p7 Connection(71|46W12) 149b7 150r25
+28U14 Start_Test 29>7 30>7 64s7 94s7 141s7 246b14 272l8 272t18
+29p7 Handler{71|49P9} 247b7 249r25
+30a7 Window_Name{string} 248b7 249r34
+32a4 Connect_Browser_Name{string} 64r51 208r42
+33a4 Create_Main_Window_Name{string} 94r53 116r38 212r42
+34b4 Debug=35:55{boolean} 63r15 65r16 78r15 83r16 93r15 95r16 106r15 114r20
+. 124r16 140r15 143r16 154r15 162r20 180r16 205r15 218r16 283r15 286r16 296r15
+. 300r16 315r7
+36a4 Dummy_Window{string}
+37a4 Main_Window_With_Exit_Button_Name{string} 142r10 163r38
+41U14 Button_On_Exit 41b14 42=7 54l8 54t22 173r51 175s10
+42c7 Object<73|51R9> 46r58
+45p7 Connection_Data{37|120P9} 49r7 50r7 52r7
+57U14 Connect_Browser 57b14 58=7 66l8 66t23 207r28
+58c7 Test<59|41R9> 59r28
+75a7 URL{string} 78r36
+87U14 Create_Main_Window 87b14 88=7 96l8 96t26 211r28
+88c7 Test<59|41R9> 89r28
+108p10 Connection_Data{37|120P9} 117r10 118r10 119r39
+111a10 URL{string} 114r41
+127r9 Fault{12|53R9} 128r28
+134U14 Main_Window_With_Exit_Button 134b14 135=7 144l8 144t36 215r28
+135c7 Test<59|41R9> 136r28
+156p10 Connection_Data{37|120P9} 164r39 165r10 166r10 167r31 169r10 170r31
+. 173r10 175r26
+159a10 URL{string} 162r41
+183r9 Fault{12|53R9} 184r28
+278p7 Test_Suite{63|44P9} 285r7 287r14
+280p7 Tests{39|22P9} 285r28
+X 42 ada_lib-lock_interface.ads
+5h9*Lock_Interface
+X 43 ada_lib-options.ads
+6K17*Options 40|3r14 34r46 43|536e20
+212h9*Abstract_Runtime_Options_Type
+X 45 ada_lib-options-unit_test.ads
+10K25*Unit_Test 40|3w22 34r54 45|221e30
+149K12*Ada_Lib_GNOGA_Unit_Test 40|35r31 45|154e31
+150b7*Base_Debug{boolean} 40|35m55 35r55
+X 47 ada_lib-socket_io.ads
+61h9*Socket_Interface
+X 48 ada_lib-string_quote.ads
+4K17*String_Quote 40|6w14 6r40 48|43e25
+23V13*Quote{string} 40|78s22 114s27 162s27
+X 51 ada_lib-trace.ads
+14K17*Trace 40|8w14 8r33 51|381e18
+49b4*Elaborate=50:40{boolean} 40|318r14
+71b4*Trace_Options=72:40{boolean} 40|318r27
+77b4*Trace_Set_Up_Tear_Down=78:40{boolean} 40|296r24 300r25
+81b4*Trace_Tests=82:40{boolean} 40|314r7
+137U14*Log_Exception 40|128s7 184s7
+144U14*Log_Here 40|114s10 162s10 318s4
+169U14*Log_In 40|63s7 78s7 93s7 106s7 140s7 154s7 205s7 283s7 296s7
+182U14*Log_Out 40|65s7 83s7 95s7 124s7 143s7 180s7 218s7 286s7 300s7
+213U14*Not_Implemented 40|258s1
+236U14*Pause_On_Flag 40|80s7 120s10 174s10 178s10
+X 53 ada_lib-unit_test.ads
+6K17*Unit_Test 40|7w14 284r15 53|85e22
+69U16*Suite 40|284s25
+X 54 ada_lib-unit_test-test_cases.ads
+54V16*Verify_Tear_Down{boolean} 39|41s24
+89U14*Add_Routine<59|53p14> 40|206s12 210s12 214s12
+X 55 aunit.ads
+33K9*AUnit 39|1r6 25r44 36r26 40|2r6 58r43 88r43 135r43 191r44 196r14 206r25
+. 208r28 210r25 212r28 214r25 216r28 275r26 278r45 279r41 55|48e10
+35P9*Message_String(string) 39|25r50 40|191r50
+43V13*Format{35P9} 40|196s20 208s34 212s34 216s34
+X 59 aunit-test_cases.ads
+39K15*Test_Cases 40|2w12 58r49 88r49 135r49 206r31 210r31 214r31 59|125e21
+41H9*Test_Case<58|44R9> 40|58r60 88r60 135r60 59|123e14
+45P9*Test_Routine
+47R9*Routine_Spec 40|206r42 210r42 214r42 59|50e14
+48p7*Routine{45P9} 40|207m10 211m10 215m10
+49p7*Routine_Name{55|35P9} 40|208m10 212m10 216m10
+X 63 aunit-test_suites.ads
+41K15*Test_Suites 39|1w12 36r32 40|275r32 278r51 279r47 63|89e22
+43R9*Test_Suite<64|38R9> 40|279r59 63|87e14
+44P9*Access_Test_Suite(43R9) 39|36r44 40|275r44 278r63
+50U14*Add_Test 40|285s18
+X 69 gnoga.ads
+40K9*Gnoga 40|9r6 10r6 11r6 17r52 18r52 21r52 22r52 25r46 26r46 29r46 42r43
+. 70r52 71r52 100r52 101r52 148r52 149r52 247r52 69|81e10
+X 70 gnoga-application.ads
+38K15*Application 40|9r12 18r58 22r58 26r52 29r52 71r58 101r58 149r58 247r58
+. 70|77e22
+X 71 gnoga-application-multi_connect.ads
+44K27*Multi_Connect 40|9w24 18r70 22r70 26r64 29r64 71r70 101r70 149r70 247r70
+. 71|90e36
+46W12*Connection_Holder_Type{82|88W19} 40|18r84 22r84 26r78 71r84 101r84
+. 149r84
+49P9*Application_Connect_Event 40|29r78 247r84
+X 72 gnoga-gui.ads
+38K15*Gui 40|10r12 11r12 17r58 21r58 25r52 42r49 70r58 100r58 148r58 72|39e14
+X 73 gnoga-gui-base.ads
+45K19*Base 40|10w16 42r53 73|760e19
+51R9*Base_Type<13|50R9> 40|42r58 73|759e17
+185V13*Connection_Data{83|79P9} 40|46R65
+409U14*On_Click_Handler 40|173s33
+X 74 gnoga-gui-document.ads
+51P9*Document_Access(50R9)
+78U14*Title 40|116s31 163s31
+81V13*URL{string} 40|75s76 111s70 159s70
+X 76 gnoga-gui-element-common.ads
+89U14*Create 40|169s33
+90c22 Parent<73|51R9> 40|170r13
+91a22 Content{string} 40|171r13
+92a22 ID{string} 40|172r13
+101U14*Disabled 40|52s30
+X 77 gnoga-gui-element-form.ads
+56U14*Create 40|166s31
+57c22 Parent<73|51R9> 40|167r13
+61a22 ID{string} 40|168r13
+X 79 gnoga-gui-view.ads
+79U14*Put_Line 40|50s38 118s41
+96U14*New_Line 40|49s38
+213U14*Create 40|117s41 165s41
+X 80 gnoga-gui-window.ads
+48K19*Window 40|11w16 17r62 21r62 25r56 70r62 100r62 148r62 80|342e21
+56R9*Window_Type<73|51R9> 40|17r69 21r69 25r63 70r69 100r69 148r69 80|341e17
+163V13*Document{74|51P9} 40|75R67 111R61 116R22 159R61 163R22
+215U14*Connection_Data 40|119R22 164R22
+X 83 gnoga-types.ads
+79P9*Pointer_to_Connection_Data_Class(77R9)
+X 85 gnoga_ada_lib.ads
+11K9*Gnoga_Ada_Lib 40|12r6 53r7 82r7 122r10 177r10 85|83e18
+X 86 gnoga_ada_lib-base.ads
+4K23*Base 40|12w20 53r21 82r21 122r24 177r24 86|40e23
+8w14*Message_Loop_Signal 40|53r26 82r26 122r29 177r29
+10U17 Completed 40|53s46 82s46 122s49 177s49
+X 91 system.ads
+67M9*Address
+X 102 s-memory.ads
+51V13*Alloc{91|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{91|67M9} 103i<c,__gnat_realloc>22
+X 116 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 118 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

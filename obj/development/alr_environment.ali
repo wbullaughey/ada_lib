@@ -1,0 +1,40 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U alr_environment%s	alr_environment.ads	cea792e1 DE NE OO PK
+
+D alr_environment.ads	20260723102505 cea792e1 alr_environment%s
+D system.ads		20260610194523 8a611ac3 system%s
+G a e
+X 1 alr_environment.ads
+1K9*Alr_Environment 3l5 3e20
+

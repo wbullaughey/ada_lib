@@ -1,0 +1,438 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_FIXED_POINT
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_LOCAL_PROTECTED_OBJECTS
+RV NO_NESTED_FINALIZATION
+RV NO_RELATIVE_DELAY
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U ada_lib.database.connection%b  ada_lib-database-connection.adb  4eca2af3 DE OO PK
+Z ada.calendar.delays%s	a-caldel.adb		a-caldel.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.database%s	ada_lib-database.adb	ada_lib-database.ali
+W ada_lib.os%s		ada_lib-os.adb		ada_lib-os.ali
+W ada_lib.os.run%s	ada_lib-os-run.adb	ada_lib-os-run.ali
+W ada_lib.string_quote%s  ada_lib-string_quote.adb  ada_lib-string_quote.ali
+W ada_lib.time%s	ada_lib-time.adb	ada_lib-time.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+Z system%s		system.ads		system.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.concat_5%s	s-conca5.adb		s-conca5.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+U ada_lib.database.connection%s  ada_lib-database-connection.ads  d20fa262 DE EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.database%s	ada_lib-database.adb	ada_lib-database.ali
+W ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+W ada_lib.strings.unlimited%s  ada_lib-strings-unlimited.adb  ada_lib-strings-unlimited.ali
+W gnat%s		gnat.ads		gnat.ali
+W gnat.os_lib%s		g-os_lib.ads		g-os_lib.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-assert.ads		20260610194523 ba465f5c ada.assertions%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-caldel.ads		20260610194523 9f20b83d ada.calendar.delays%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-contai.ads		20260610194523 61e5e089 ada.containers%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-reatim.ads		20260610194523 d11673fd ada.real_time%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-taside.ads		20260610194523 c0a7c8d8 ada.task_identification%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-database.ads	20260723102505 820af9a7 ada_lib.database%s
+D ada_lib-database-connection.ads  20260723102505 7d6cdf47 ada_lib.database.connection%s
+D ada_lib-database-connection.adb  20260811170609 b44384ff ada_lib.database.connection%b
+D ada_lib-lock.ads	20261102001338 f6459fa0 ada_lib.lock%s
+D ada_lib-lock_interface.ads  20261102001338 34046def ada_lib.lock_interface%s
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-os.ads	20261102001348 5324e59a ada_lib.os%s
+D ada_lib-os-run.ads	20261102001338 cc17caf0 ada_lib.os.run%s
+D ada_lib-string_quote.ads  20261102001348 65875485 ada_lib.string_quote%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-bounded.ads  20261102001338 f52c5d57 ada_lib.strings.bounded%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-time.ads	20261102001348 522915b9 ada_lib.time%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-os_lib.ads		20260610194523 0db74523 gnat.os_lib%s
+D g-socket.ads		20260610194523 a4cab028 gnat.sockets%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-assert.ads		20260610194523 9c4520c7 system.assertions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20260610194523 33f85f3e system.concat_4%s
+D s-conca5.ads		20260610194523 4099d1db system.concat_5%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260610194523 11a376a2 system.image_i%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-imgint.ads		20260610194523 86836590 system.img_int%s
+D s-memory.ads		20260610194523 18949c1a system.memory%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-os_lib.ads		20260610194523 66ffd2a3 system.os_lib%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-putaim.ads		20260610194523 0aad9583 system.put_task_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260610194523 eb464a47 system.standard_library%b
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taprop.ads		20260610194523 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-taprob.ads		20260610194523 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260610194523 60ad3dae system.tasking.protected_objects.entries%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c b b b [b ada_lib__database__connection 9 1 none]
+G c Z s b [is_active ada_lib__database__connection 12 13 none]
+G c Z s b [initialize ada_lib__database__connection 26 14 none]
+G c Z s b [finalize ada_lib__database__connection 35 14 none]
+G c Z s b [initialize ada_lib__database__connection 44 14 none]
+G c Z s b [finalize ada_lib__database__connection 53 14 none]
+G c Z s s [abstract_database_typeDF ada_lib__database__connection 63 9 none]
+G c Z s s [abstract_database_typeDI ada_lib__database__connection 63 9 none]
+G c Z s s [abstract_database_typeIP ada_lib__database__connection 63 9 none]
+G c Z s s [local_database_typeDF ada_lib__database__connection 69 9 none]
+G c Z s s [local_database_typeDI ada_lib__database__connection 69 9 none]
+G c Z s s [local_database_typeIP ada_lib__database__connection 69 9 none]
+G c Z s s [remote_database_typeDF ada_lib__database__connection 74 9 none]
+G c Z s s [remote_database_typeDI ada_lib__database__connection 74 9 none]
+G c Z s s [remote_database_typeIP ada_lib__database__connection 74 9 none]
+G r c none [b ada_lib__database__connection 9 1 none] [log_here ada_lib__trace 144 14 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [quote ada_lib__strings__unlimited 133 13 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [length ada_lib__strings__unlimited 129 13 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [non_blocking_spawn ada_lib__os__run 24 13 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [log_exception ada_lib__trace 129 14 none]
+G r s database_type [initialize ada_lib__database__connection 26 14 none] [database_typeIP ada_lib__database 337 10 none]
+G r l database_type [initialize ada_lib__database__connection 26 14 none] [database_typeDI ada_lib__database 337 10 none]
+G r k database_type [initialize ada_lib__database__connection 26 14 none] [database_typeDF ada_lib__database 337 10 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [open ada_lib__database 198 14 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [image ada_lib__strings 70 13 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [initialize ada_lib__database__connection 26 14 none] [trace_exception ada_lib__trace 269 14 none]
+G r c none [finalize ada_lib__database__connection 35 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [finalize ada_lib__database__connection 35 14 none] [kill_all ada_lib__os__run 8 14 none]
+G r c none [finalize ada_lib__database__connection 35 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [length ada_lib__strings__unlimited 129 13 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [quote ada_lib__strings__unlimited 133 13 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [log ada_lib__trace 122 14 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [non_blocking_spawn ada_lib__os__run 15 13 none]
+G r s database_type [initialize ada_lib__database__connection 44 14 none] [database_typeIP ada_lib__database 337 10 none]
+G r l database_type [initialize ada_lib__database__connection 44 14 none] [database_typeDI ada_lib__database 337 10 none]
+G r k database_type [initialize ada_lib__database__connection 44 14 none] [database_typeDF ada_lib__database 337 10 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [open ada_lib__database 198 14 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [trace_message_exception ada_lib__trace 287 14 none]
+G r c none [initialize ada_lib__database__connection 44 14 none] [kill_remote ada_lib__os__run 11 14 none]
+G r c none [finalize ada_lib__database__connection 53 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [finalize ada_lib__database__connection 53 14 none] [length ada_lib__strings__unlimited 129 13 none]
+G r c none [finalize ada_lib__database__connection 53 14 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [finalize ada_lib__database__connection 53 14 none] [non_blocking_spawn ada_lib__os__run 15 13 none]
+G r c none [finalize ada_lib__database__connection 53 14 none] [log_out ada_lib__trace 182 14 none]
+G r e database_type [abstract_database_typeDF ada_lib__database__connection 63 9 none] [finalize ada_lib__database 142 15 none]
+G r k database_type [abstract_database_typeDF ada_lib__database__connection 63 9 none] [database_typeDF ada_lib__database 337 10 none]
+G r k string_type [abstract_database_typeDF ada_lib__database__connection 63 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r f database_type [abstract_database_typeDI ada_lib__database__connection 63 9 none] [initialize ada_lib__database 191 15 none]
+G r s database_type [abstract_database_typeIP ada_lib__database__connection 63 9 none] [database_typeIP ada_lib__database 337 10 none]
+G r s string_type [abstract_database_typeIP ada_lib__database__connection 63 9 none] [string_typeIP ada_lib__strings__unlimited 202 9 none]
+G r l string_type [abstract_database_typeIP ada_lib__database__connection 63 9 none] [string_typeDI ada_lib__strings__unlimited 202 9 none]
+G r c none [local_database_typeDF ada_lib__database__connection 69 9 none] [log_in ada_lib__trace 169 14 none]
+G r c none [local_database_typeDF ada_lib__database__connection 69 9 none] [kill_all ada_lib__os__run 8 14 none]
+G r c none [local_database_typeDF ada_lib__database__connection 69 9 none] [log_out ada_lib__trace 182 14 none]
+G r e database_type [local_database_typeDF ada_lib__database__connection 69 9 none] [finalize ada_lib__database 142 15 none]
+G r k database_type [local_database_typeDF ada_lib__database__connection 69 9 none] [database_typeDF ada_lib__database 337 10 none]
+G r k string_type [local_database_typeDF ada_lib__database__connection 69 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r f database_type [local_database_typeDI ada_lib__database__connection 69 9 none] [initialize ada_lib__database 191 15 none]
+G r s database_type [local_database_typeIP ada_lib__database__connection 69 9 none] [database_typeIP ada_lib__database 337 10 none]
+G r s string_type [local_database_typeIP ada_lib__database__connection 69 9 none] [string_typeIP ada_lib__strings__unlimited 202 9 none]
+G r l string_type [local_database_typeIP ada_lib__database__connection 69 9 none] [string_typeDI ada_lib__strings__unlimited 202 9 none]
+G r c none [remote_database_typeDF ada_lib__database__connection 74 9 none] [log_in ada_lib__trace 169 14 none]
+G r c none [remote_database_typeDF ada_lib__database__connection 74 9 none] [length ada_lib__strings__unlimited 129 13 none]
+G r c none [remote_database_typeDF ada_lib__database__connection 74 9 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [remote_database_typeDF ada_lib__database__connection 74 9 none] [non_blocking_spawn ada_lib__os__run 15 13 none]
+G r c none [remote_database_typeDF ada_lib__database__connection 74 9 none] [log_out ada_lib__trace 182 14 none]
+G r e database_type [remote_database_typeDF ada_lib__database__connection 74 9 none] [finalize ada_lib__database 142 15 none]
+G r k database_type [remote_database_typeDF ada_lib__database__connection 74 9 none] [database_typeDF ada_lib__database 337 10 none]
+G r k string_type [remote_database_typeDF ada_lib__database__connection 74 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r f database_type [remote_database_typeDI ada_lib__database__connection 74 9 none] [initialize ada_lib__database 191 15 none]
+G r s database_type [remote_database_typeIP ada_lib__database__connection 74 9 none] [database_typeIP ada_lib__database 337 10 none]
+G r s string_type [remote_database_typeIP ada_lib__database__connection 74 9 none] [string_typeIP ada_lib__strings__unlimited 202 9 none]
+G r l string_type [remote_database_typeIP ada_lib__database__connection 74 9 none] [string_typeDI ada_lib__strings__unlimited 202 9 none]
+G r e database_type [remote_database_typeIP ada_lib__database__connection 74 9 none] [finalize ada_lib__database 142 15 none]
+G r k database_type [remote_database_typeIP ada_lib__database__connection 74 9 none] [database_typeDF ada_lib__database 337 10 none]
+G r k string_type [remote_database_typeIP ada_lib__database__connection 74 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+X 3 a-calend.ads
+42I9*Time<226I9>
+103V14*"+"{42I9} 29|88s87 236s89
+120V14*"<"{boolean} 29|91s33 239s34
+226I9 Time_Rep<long_long_integer>
+X 26 ada_lib.ads
+6K9*Ada_Lib 36e12 28|1r6 4r9 21r43 31r43 49r43 64r36 75r36 76r36 79r5 29|1r6
+. 2r6 2r32 4r6 5r6 5r25 9r14 11r13 25r13 43r17 58r43 76r20 88r44 88r70 91r16
+. 93r38 99r54 107r28 204r43 230r15 236r46 236r72 239r17 241r37 253r29 268r8
+. 287r5
+X 27 ada_lib-database.ads
+14K17*Database 26|6k9 27|362e21 28|4r17 79r13 29|9r22 93r46 107r36 241r45
+. 253r37 287r13
+19X5*Failed 29|45r19 79r22 103r24 107r45 114r16 220r14 224r14 232r17 249r26
+. 253r46 260r17
+27a5*Local_Host_Name{string} 29|74r43 96r34 97r39 103r57
+71C13*Name_Value_Class_Type<67R10>
+93R10*Database_Type<9|50R9> 351e15 28|8r48 63r48 29|93r55 241r54
+100I13*Any_Port_Type{44|496I9} 28|65r36
+101i5*Invalid_Port{100I13} 28|65r53
+102I13*Port_Type{44|496I9} 28|19r43 29r43 47r43 29|56r43 202r43
+112U15*Close
+123U15*Delete
+131U15*Delete_All
+142U15*Finalize<9|54p14>
+145U15*Flush_Input
+149V14*Get{string}
+155V14*Get{string}
+165V13*Get{71C13}
+171V13*Get{71C13}
+181V14*Get_Tag{string}
+191U15*Initialize<9|53p14>
+194V14*Is_Open{boolean}
+198V14*Open{boolean} 29|96s28 97s33 244s32 245s30
+211U15*Post
+217U15*Post
+224U15*Post
+234U15*Post
+244U15*Post
+265U15*Set_Notify_Mode
+325U14 Unlocked_Post
+X 28 ada_lib-database-connection.ads
+4K26*Connection 27|14k17 28|63E9 79l22 79e32 29|9b31 287l22 287t32
+8H9*Abstract_Database_Type<27|93R10> 27|112p15 123p15 131p15 142P15 145p15
+. 149p14 155p14 165p13 171p13 181p14 191P15 194p14 198p14 211p15 217p15 224p15
+. 234p15 244p15 265p15 325p14 28|11r48 12p13 13r43 16p14 17r44 23r36 41r37
+. 63c9 67e14 69r36 74r37 29|275r43 62|46p14
+10P9*Abstract_Database_Class_Access(8R9)
+12V13*Is_Active{boolean} 13>7 29|274b13 282l8 282t17
+13r7 Remote{8R9} 29|275b7 281r14
+16x14*Initialize 17=7 18>7 19>7 20>7 21>7
+17r7 Database{8R9}
+18a7 Host{string}
+19i7 Port{27|102I13}
+20a7 User{string}
+21r7 DBDaemon_Path{38|6R9}
+23R9*Local_Database_Type<8R9> 27|112p15 123p15 131p15 145p15 149p14 155p14
+. 165p13 171p13 181p14 191P15 194p14 198p14 211p15 217p15 224p15 234p15 244p15
+. 265p15 325p14 28|12p13 26P14 27r43 35P14 36r43 69c9 72e14 29|17r43 54r43
+. 62|46p14
+26U14*Initialize<16p14> 27=7 28>7 29>7 30>7 31>7 29|53b14 116l8 116t18
+27r7 Local{23R9} 29|54b7 63m7 64m7 65m7 67r10 69r71 72r62 74r72 76r55 77m19
+. 77r19 79r56 83r75 96m22 96r22 96r51 97r56 98m18 99m77 99r77 103r90
+28a7 Host{string} 32r16 29|55b7
+29i7 Port{27|102I13} 29|56b7 62r31 64r21
+30a7 User{string} 32r35 29|57b7
+31r7 DBDaemon_Path{38|6R9} 29|58b7 62r42 63r22 65r30
+35U14*Finalize<27|142p15> 36=7 29|16b14 29l8 29t16
+36r7 Remote{23R9} 29|17b7 21r54 22r61 23r10 24r13
+41R9*Remote_Database_Type<8R9> 27|112p15 123p15 131p15 145p15 149p14 155p14
+. 165p13 171p13 181p14 191P15 194p14 198p14 211p15 217p15 224p15 234p15 244p15
+. 265p15 325p14 28|12p13 44P14 45r43 53P14 54r43 74c9 77e14 29|34r43 200r43
+. 62|46p14
+44U14*Initialize<16p14> 45=7 46>7 47>7 48>7 49>7 29|199b12 271l6 271t16
+45r7 Remote{41R9} 29|200b7 245m23 245r23 246m20
+46a7 Host{string} 50r16 29|201b7 213r11 230r50 232r51 244r38 245r36 249r59
+47i7 Port{27|102I13} 29|202b7 207r66 244r44 245r42 249r77
+48a7 User{string} 50r36 29|203b7 219r8 230r78 232r74
+49r7 DBDaemon_Path{38|6R9} 50r56 29|204b7 211r29 214r11 223r8 230r56
+53U14*Finalize<27|142p15> 54=7 29|33b14 49l8 49t16
+54r7 Remote{41R9} 29|34b7 41r13 42r13 43r52 44r16
+59b4*Debug{boolean} 29|21r15 28r16 40r15 48r16 62r15 72r23 78r31 83r23 99r27
+. 102r34 108r36 113r25 211r10 215r13 254r23 267r13
+64r7 DBDaemon_Path{38|6R9} 29|65m13 72r68 76r61 79r62
+65i7 Port{27|100I13} 29|64m13 69r77 74r78 96r57 97r62 103r96
+66b7*Running{boolean} 29|98m24 246m27 281r21
+70i7 Process_ID{70|744I9} 29|22r68 24r20 77m25 83r81
+71b7 Start{boolean} 29|21r61 23r17 63m13 67r16
+75r7 Host{38|6R9} 29|41r20 43r59
+76r7 User{38|6R9} 29|42r20 44r23
+X 29 ada_lib-database-connection.adb
+37a7 Parameters{string} 44r36
+69a12 Parameters{string} 73r39 76r83
+88i9 Timeout{39|7I12} 91r35
+93r16 Connection{27|93R10} 97m22 97r22
+107r21 Fault{8|53R9} 108r42
+207a7 Parameters{string} 231r14
+208i7 Process_ID{70|744I9} 231m26 231r26 268r36
+236i11 Timeout{39|7I12} 239r36
+241r17 Database{27|93R10} 244m23 244r23
+253r22 Fault{8|53R9} 255r48
+265r10 Fault{8|53R9} 266r33
+X 31 ada_lib-lock_interface.ads
+5h9*Lock_Interface
+X 33 ada_lib-os.ads
+5K17*OS 29|1r14 25r21 43r25 76r28 230r23 268r16 33|355e15
+X 34 ada_lib-os-run.ads
+4K20*Run 29|1w17 25r24 43r28 76r31 230r26 268r19 34|90e19
+8U14*Kill_All 29|25s28
+11U14*Kill_Remote 29|268s23
+15V13*Non_Blocking_Spawn{boolean} 29|43s32 230s30
+24V13*Non_Blocking_Spawn{boolean} 29|76s35
+X 35 ada_lib-string_quote.ads
+4K17*String_Quote 29|2w14 2r40 35|43e25
+23V13*Quote{string} 29|72s30 73s16 74s16
+X 36 ada_lib-strings.ads
+8K17*Strings 28|1r14 21r51 31r51 49r51 64r44 75r44 76r44 29|58r51 99r62 204r51
+. 36|150e20
+70V13*Image{string} 29|99s70
+X 38 ada_lib-strings-unlimited.ads
+4K25*Unlimited 28|1w22 21r59 31r59 49r59 64r52 75r52 76r52 29|58r59 204r59
+. 38|210e30
+6R9*String_Type 28|21r69 31r69 49r69 64r62 75r62 76r62 29|58r69 204r69 38|204e14
+65V13*Coerce{string} 29|43s64 44s28 72s82 76s75 79s76 230s70
+129V13*Length{natural} 28|50s70 29|41s25 42s25 63s36 214s25 223s22
+133V13*Quote{string} 29|62s56 211s43
+X 39 ada_lib-time.ads
+4K17*Time 29|4w14 11r21 88r52 88r78 91r24 236r54 236r80 239r25 39|78e17
+7I12*Time_Type{3|42I9} 29|11r26 88r57 236r59
+59V13*Now=60:58{3|42I9} 29|88s83 91s29 236s85 239s30
+X 40 ada_lib-trace.ads
+14K17*Trace 29|5w14 5r33 40|381e18
+49b4*Elaborate=50:40{boolean} 29|285r14
+114V13*Here=115:43{string} 29|211s17 215s20 267s20
+117V13*Who=118:43{string} 29|211s23 215s26 267s26
+122U14*Log 29|211s5 215s8 267s8
+129U14*Log_Exception 29|78s16 102s19 113s10
+144U14*Log_Here 29|72s13 83s13 285s4
+169U14*Log_In 29|21s7 40s7 62s7
+182U14*Log_Out 29|28s7 48s7 99s18
+269U14*Trace_Exception 29|108s19
+287U14*Trace_Message_Exception 29|255s23 266s8
+X 42 gnat.ads
+40K9*GNAT 28|2r6 70r44 70r70 29|12r13 22r33 24r34 83r47 208r44 42|63e9
+X 43 g-os_lib.ads
+51K14*OS_Lib=51:36 28|2w11 70r49 70r75 29|12r18 22r38 24r39 83r52 208r49
+X 44 g-socket.ads
+496I9*Port_Type<integer>
+X 49 system.ads
+67M9*Address
+X 62 s-finroo.ads
+46U14*Adjust
+X 66 s-memory.ads
+51V13*Alloc{49|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{49|67M9} 103i<c,__gnat_realloc>22
+X 70 s-os_lib.ads
+744I9*Process_Id<integer> 28|70r56 29|12r25 208r56
+749i4*Invalid_Pid{744I9} 28|70r82 29|24r46
+857V13*Pid_To_Integer{integer} 29|22s45 83s59
+X 80 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 82 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

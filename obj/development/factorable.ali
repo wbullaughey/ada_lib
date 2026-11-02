@@ -1,0 +1,125 @@
+V "GNAT Lib v16"
+M P W=b
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U factorable%b		factorable.adb		8243c2c2 DE NE OO SU
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.factorable%s	ada_lib-factorable.adb	ada_lib-factorable.ali
+Z ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.val_int%s	s-valint.ads		s-valint.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-factorable.ads  20260723102505 371e2e54 ada_lib.factorable%s
+D ada_lib-factorable.adb  20260723102505 76409a78 ada_lib.factorable%b
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D factorable.adb	20260723102505 81b2ab48 factorable%b
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-imagei.ads		20260610194523 11a376a2 system.image_i%s
+D s-imgint.ads		20260610194523 86836590 system.img_int%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-valint.ads		20260610194523 9081ae83 system.val_int%s
+D s-valuns.ads		20260610194523 c639d3c7 system.val_uns%s
+D s-valuei.ads		20260610194523 75953b98 system.value_i%s
+D s-valueu.ads		20260610194523 099f68d2 system.value_u%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+G a e
+G c Z b b [factorable standard 4 11 none]
+G r i none [factorable standard 4 11 none] [factorable ada_lib 7 17 none]
+X 1 ada.ads
+18K9*Ada 22e8 23|1r6 1r23
+X 16 a-textio.ads
+58K13*Text_IO 785e16 23|1w10 1r27
+565U14*Put_Line 23|18s9 22s9 26s9 30s9
+X 19 ada_lib.ads
+6K9*Ada_Lib 36e12 23|2r6 6r31
+X 20 ada_lib-factorable.ads
+4i4 Factor{positive} 23|7r17
+5i4 Min{integer} 23|8r17
+6i4 Max{integer} 23|9r17
+7k17*Factorable 170e23 23|2w14 6r39
+9I9 Factorable_Type<integer> 23|11r39[6]
+18V14 "+"{9I9[23|6]} 23|20s16[6]
+50V14 "/"{9I9[23|6]} 23|28s16[6]
+64V14 "*"{9I9[23|6]} 23|24s16[6]
+149V13 Image{string} 23|18s36[6] 22s40[6] 26s40[6] 30s41[6]
+153V13 To{9I9[23|6]} 23|15s41[6]
+X 23 factorable.adb
+4U11*Factorable 4b11 32l5 32t15
+6K17 Number[20|7] 11r32 15r34 18r29 22r33 26r33 30r34
+11I17 Number_Type{20|9I9[6]} 13r18 15r19
+15i9 x{11I17} 18r43 20m9 20r14 22r47 24m9 24r14 26r47 28m9 28r14 30r48
+

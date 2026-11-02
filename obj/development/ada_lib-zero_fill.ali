@@ -1,0 +1,79 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.zero_fill%b	ada_lib-zero_fill.adb	99203bdb DE NE OO SU
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W interfaces%s		interfac.ads		interfac.ali
+W interfaces.c%s	i-c.adb			i-c.ali
+
+U ada_lib.zero_fill%s	ada_lib-zero_fill.ads	40dd28aa DE EE NE OO SU
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W system%s		system.ads		system.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-zero_fill.ads	20260723102505 19c80646 ada_lib.zero_fill%s
+D ada_lib-zero_fill.adb	20260723102505 5b35067a ada_lib.zero_fill%b
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+G a e
+G c Z s b [zero_fill ada_lib 3 19 none]
+X 4 ada_lib.ads
+6K9*Ada_Lib 36e12 5|3r11 6|3r11 17r5
+X 5 ada_lib-zero_fill.ads
+3U19*Zero_Fill 4|6k9 5|4>9 5>9 6|3b19 17l13 17t22
+4m9 Address{9|67M9} 6|4b9 16r17
+5i9 Bits{natural} 6|5b9 16r51
+X 6 ada_lib-zero_fill.adb
+7U14*memset 8>7 9>7 10>7 12b<c,memset>22 16s9
+8m7 Address{9|67M9}
+9i7 Value{8|62I9}
+10m7 Bytes{8|92M9}
+X 7 interfac.ads
+47K9*Interfaces 6|1r6 9r32 10r32 16r29 7|247e15
+X 8 i-c.ads
+33K20*C 6|1w17 9r43 10r43 16r40 8|605e17
+62I9*int<integer> 6|9r45
+92M9*size_t 6|10r45 16r42
+X 9 system.ads
+37K9*System 5|1w6 4r66 6|4r66 8r35 16r63 9|173e11
+67M9*Address 5|4r73 6|4r73 8r42
+71N4*Storage_Unit 6|16r70
+

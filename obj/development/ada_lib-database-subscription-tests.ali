@@ -1,0 +1,573 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ALLOCATORS
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U ada_lib.database.subscription.tests%b  ada_lib-database-subscription-tests.adb  2f5fc933 DE OO PF PK
+W ada%s			ada.ads			ada.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.database%s	ada_lib-database.adb	ada_lib-database.ali
+W ada_lib.database.subscription%s  ada_lib-database-subscription.adb  ada_lib-database-subscription.ali
+W ada_lib.database.updater%s  ada_lib-database-updater.adb  ada_lib-database-updater.ali  EA
+W ada_lib.options%s	ada_lib-options.adb	ada_lib-options.ali
+W ada_lib.options.unit_test%s  ada_lib-options-unit_test.adb  ada_lib-options-unit_test.ali
+W ada_lib.string_quote%s  ada_lib-string_quote.adb  ada_lib-string_quote.ali
+W ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+W ada_lib.strings.unlimited%s  ada_lib-strings-unlimited.adb  ada_lib-strings-unlimited.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+W aunit%s		aunit.adb		aunit.ali
+W aunit.assertions%s	aunit-assertions.adb	aunit-assertions.ali
+Z system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+
+U ada_lib.database.subscription.tests%s  ada_lib-database-subscription-tests.ads  90e7fea7 DE EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.database%s	ada_lib-database.adb	ada_lib-database.ali
+W ada_lib.database.subscribe%s  ada_lib-database-subscribe.adb  ada_lib-database-subscribe.ali
+W ada_lib.database.subscription%s  ada_lib-database-subscription.adb  ada_lib-database-subscription.ali
+W ada_lib.database.updater%s  ada_lib-database-updater.adb  ada_lib-database-updater.ali
+W ada_lib.unit_test%s	ada_lib-unit_test.adb	ada_lib-unit_test.ali
+W ada_lib.unit_test.test_cases%s  ada_lib-unit_test-test_cases.adb  ada_lib-unit_test-test_cases.ali
+W aunit%s		aunit.adb		aunit.ali
+W aunit.test_cases%s	aunit-test_cases.adb	aunit-test_cases.ali
+W aunit.test_suites%s	aunit-test_suites.adb	aunit-test_suites.ali
+Z system%s		system.ads		system.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-contai.ads		20260610194523 61e5e089 ada.containers%s
+D a-cohata.ads		20260610194523 bea783e3 ada.containers.hash_tables%s
+D a-conhel.ads		20260610194523 46fe1ce3 ada.containers.helpers%s
+D a-cihama.ads		20260610194523 e9fd232a ada.containers.indefinite_hashed_maps%s
+D a-coinve.ads		20260610194523 2d0a9a0e ada.containers.indefinite_vectors%s
+D a-convec.ads		20260610194523 cb0f314a ada.containers.vectors%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-iteint.ads		20260610194523 49a8bee2 ada.iterator_interfaces%s
+D a-numeri.ads		20260610194523 84bea7a3 ada.numerics%s
+D a-nudira.ads		20260610194523 b8afcc59 ada.numerics.discrete_random%s
+D a-reatim.ads		20260610194523 d11673fd ada.real_time%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strhas.ads		20260610194523 e06866e7 ada.strings.hash%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-taside.ads		20260610194523 c0a7c8d8 ada.task_identification%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_containers.ads	20260723102521 11329e00 ada_containers%s
+D ada_containers-aunit_lists.ads  20260723102521 d9ebc89a ada_containers.aunit_lists%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-database.ads	20260723102505 820af9a7 ada_lib.database%s
+D ada_lib-database-subscribe.ads  20260723102505 2c928731 ada_lib.database.subscribe%s
+D ada_lib-database-subscription.ads  20260723102505 25e6a34a ada_lib.database.subscription%s
+D ada_lib-database-subscription-tests.ads  20260723102505 885a10ae ada_lib.database.subscription.tests%s
+D ada_lib-database-subscription-tests.adb  20260723102505 a5dfc211 ada_lib.database.subscription.tests%b
+D ada_lib-database-updater.ads  20260723102505 92c3715d ada_lib.database.updater%s
+D ada_lib-lock.ads	20261102001338 f6459fa0 ada_lib.lock%s
+D ada_lib-lock_interface.ads  20261102001338 34046def ada_lib.lock_interface%s
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-options-program.ads  20260830123934 ae99a562 ada_lib.options.program%s
+D ada_lib-options-unit_test.ads  20260905134246 a115a91c ada_lib.options.unit_test%s
+D ada_lib-options-verification.ads  20261102001338 f32a6468 ada_lib.options.verification%s
+D ada_lib-socket_io.ads	20261102001338 02735b93 ada_lib.socket_io%s
+D ada_lib-string_quote.ads  20261102001348 65875485 ada_lib.string_quote%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-bounded.ads  20261102001338 f52c5d57 ada_lib.strings.bounded%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D ada_lib-unit_test.ads	20260723102505 5236c4a1 ada_lib.unit_test%s
+D ada_lib-unit_test-test_cases.ads  20260723102505 6cc7fe13 ada_lib.unit_test.test_cases%s
+D aunit.ads		20260723102521 73235ba5 aunit%s
+D aunit-assertions.ads	20260723102521 3ce6ebb0 aunit.assertions%s
+D aunit-options.ads	20260723102521 6e5a02a6 aunit.options%s
+D aunit-simple_test_cases.ads  20260723102521 4111c32f aunit.simple_test_cases%s
+D aunit-test_cases.ads	20260723102521 6b2f5875 aunit.test_cases%s
+D aunit-test_filters.ads  20260723102521 e8abe84b aunit.test_filters%s
+D aunit-test_filters-ada_lib.ads  20260723102505 2b6a65bb aunit.test_filters.ada_lib%s
+D aunit-test_results.ads  20260723102521 171847c9 aunit.test_results%s
+D aunit-test_suites.ads	20260723102521 84e21d49 aunit.test_suites%s
+D aunit-tests.ads	20260723102521 1da11d49 aunit.tests%s
+D aunit-time_measure.ads  20260723102521 a8b9fbfb aunit.time_measure%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-socket.ads		20260610194523 a4cab028 gnat.sockets%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D gnoga.ads		20260723102521 94d48fab gnoga%s
+D gnoga-gui.ads		20260723102521 4fc9271e gnoga.gui%s
+D gnoga-gui-base.ads	20260723102521 8fa2efec gnoga.gui.base%s
+D gnoga-gui-document.ads  20260723102521 32801771 gnoga.gui.document%s
+D gnoga-gui-element.ads	20260723102521 93bd39fa gnoga.gui.element%s
+D gnoga-gui-location.ads  20260723102521 ca5576d7 gnoga.gui.location%s
+D gnoga-gui-window.ads	20260723102521 9a66dfec gnoga.gui.window%s
+D gnoga-types.ads	20260723102521 9591e1a8 gnoga.types%s
+D gnoga-types-colors.ads  20260723102521 8e053145 gnoga.types.colors%s
+D gnoga_ada_lib.ads	20260830123934 244c2271 gnoga_ada_lib%s
+D hex_io.ads		20261102001348 204a233e hex_io%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20260610194523 33f85f3e system.concat_4%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260610194523 11a376a2 system.image_i%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-imgint.ads		20260610194523 86836590 system.img_int%s
+D s-memory.ads		20260610194523 18949c1a system.memory%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-putaim.ads		20260610194523 0aad9583 system.put_task_images%s
+D s-rannum.ads		20260610194523 95815eca system.random_numbers%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260610194523 eb464a47 system.standard_library%b
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stposu.ads		20260610194523 f8e797ef system.storage_pools.subpools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taprop.ads		20260610194523 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-taprob.ads		20260610194523 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260610194523 60ad3dae system.tasking.protected_objects.entries%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c b b b [b ada_lib__database__subscription__tests 14 1 none]
+G c Z s b [load ada_lib__database__subscription__tests 14 14 none]
+G c Z s b [name_value ada_lib__database__subscription__tests 34 13 none]
+G c Z s b [update ada_lib__database__subscription__tests 39 14 none]
+G c Z s b [subscription_suite ada_lib__database__subscription__tests 49 13 none]
+G c Z s b [load_subscription ada_lib__database__subscription__tests 57 14 none]
+G c Z s b [name ada_lib__database__subscription__tests 61 13 none]
+G c Z s b [register_tests ada_lib__database__subscription__tests 65 14 none]
+G c Z s b [store_subscription ada_lib__database__subscription__tests 67 14 none]
+G c Z s b [store_load_subscription ada_lib__database__subscription__tests 70 14 none]
+G c Z s s [subscription_table_typeDF ada_lib__database__subscription__tests 11 9 none]
+G c Z s s [subscription_table_typeDI ada_lib__database__subscription__tests 11 9 none]
+G c Z s s [subscription_table_typeIP ada_lib__database__subscription__tests 11 9 none]
+G c Z s s [subscription_typeDF ada_lib__database__subscription__tests 18 9 none]
+G c Z s s [subscription_typeDI ada_lib__database__subscription__tests 18 9 none]
+G c Z s s [subscription_typeIP ada_lib__database__subscription__tests 18 9 none]
+G c Z s s [test_typeDF ada_lib__database__subscription__tests 47 9 none]
+G c Z s s [test_typeDI ada_lib__database__subscription__tests 47 9 none]
+G c Z s s [test_typeIP ada_lib__database__subscription__tests 47 9 none]
+G c Z b b [local_test_typeDF ada_lib__database__subscription__tests 18 9 none]
+G c Z b b [local_test_typeDI ada_lib__database__subscription__tests 18 9 none]
+G c Z b b [local_test_typeIP ada_lib__database__subscription__tests 18 9 none]
+G c Z b b [remote_test_typeDF ada_lib__database__subscription__tests 19 9 none]
+G c Z b b [remote_test_typeDI ada_lib__database__subscription__tests 19 9 none]
+G c Z b b [remote_test_typeIP ada_lib__database__subscription__tests 19 9 none]
+G r c none [b ada_lib__database__subscription__tests 14 1 none] [initialize ada_lib__database__updater__base_updater_package 154 17 none]
+G r s abstract_updater_type [b ada_lib__database__subscription__tests 14 1 none] [abstract_updater_typeIP ada_lib__database__updater 201 9 none]
+G r k abstract_updater_type [b ada_lib__database__subscription__tests 14 1 none] [abstract_updater_typeDF ada_lib__database__updater 201 9 none]
+G r c none [load ada_lib__database__subscription__tests 14 14 none] [not_implemented ada_lib__trace 213 14 none]
+G r c none [name_value ada_lib__database__subscription__tests 34 13 none] [name ada_lib__database__updater__base_updater_package 167 16 none]
+G r c none [name_value ada_lib__database__subscription__tests 34 13 none] [coerce ada_lib__strings__unlimited 61 13 none]
+G r c none [name_value ada_lib__database__subscription__tests 34 13 none] [index ada_lib__database__updater__base_updater_package 150 16 none]
+G r c none [name_value ada_lib__database__subscription__tests 34 13 none] [dbdaemon_tag ada_lib__database__updater__base_updater_package 137 16 none]
+G r j name_index_tag_type [name_value ada_lib__database__subscription__tests 34 13 none] [name_index_tag_typeDA ada_lib__database 38 10 none]
+G r j string_type [name_value ada_lib__database__subscription__tests 34 13 none] [string_typeDA ada_lib__strings__unlimited 202 9 none]
+G r c none [update ada_lib__database__subscription__tests 39 14 none] [image ada_lib__database__updater__base_updater_package 146 16 none]
+G r c none [update ada_lib__database__subscription__tests 39 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [update ada_lib__database__subscription__tests 39 14 none] [update_count ada_lib__database__updater__base_updater_package 179 16 none]
+G r c none [update ada_lib__database__subscription__tests 39 14 none] [tag_name ada_lib__trace 264 13 none]
+G r c none [update ada_lib__database__subscription__tests 39 14 none] [image ada_lib__strings 70 13 none]
+G r c none [update ada_lib__database__subscription__tests 39 14 none] [log ada_lib__trace 122 14 none]
+G r s test_suite [subscription_suite ada_lib__database__subscription__tests 49 13 none] [test_suiteIP aunit__test_suites 85 9 none]
+G r s test_case_type [subscription_suite ada_lib__database__subscription__tests 49 13 none] [test_case_typeIP ada_lib__unit_test__test_cases 71 9 none]
+G r k test_case_type [subscription_suite ada_lib__database__subscription__tests 49 13 none] [test_case_typeDF ada_lib__unit_test__test_cases 71 9 none]
+G r c none [subscription_suite ada_lib__database__subscription__tests 49 13 none] [log ada_lib__trace 122 14 none]
+G r c none [subscription_suite ada_lib__database__subscription__tests 49 13 none] [suite ada_lib__unit_test 69 16 none]
+G r c none [subscription_suite ada_lib__database__subscription__tests 49 13 none] [add_test aunit__test_suites 50 14 none]
+G r s abstract_updater_type [load_subscription ada_lib__database__subscription__tests 57 14 none] [abstract_updater_typeIP ada_lib__database__updater 201 9 none]
+G r k abstract_updater_type [load_subscription ada_lib__database__subscription__tests 57 14 none] [abstract_updater_typeDF ada_lib__database__updater 201 9 none]
+G r c none [load_subscription ada_lib__database__subscription__tests 57 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [load_subscription ada_lib__database__subscription__tests 57 14 none] [log ada_lib__trace 122 14 none]
+G r c none [load_subscription ada_lib__database__subscription__tests 57 14 none] [load ada_lib__database__updater 227 14 none]
+G r c none [load_subscription ada_lib__database__subscription__tests 57 14 none] [assert aunit__assertions 48 14 none]
+G r c none [load_subscription ada_lib__database__subscription__tests 57 14 none] [dump ada_lib__database__updater 208 14 none]
+G r c none [name ada_lib__database__subscription__tests 61 13 none] [format aunit 43 13 none]
+G r c none [register_tests ada_lib__database__subscription__tests 65 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [register_tests ada_lib__database__subscription__tests 65 14 none] [format aunit 43 13 none]
+G r c none [register_tests ada_lib__database__subscription__tests 65 14 none] [add_routine ada_lib__unit_test__test_cases 89 14 none]
+G r c none [register_tests ada_lib__database__subscription__tests 65 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [store_subscription ada_lib__database__subscription__tests 67 14 none] [log ada_lib__trace 122 14 none]
+G r c none [store_subscription ada_lib__database__subscription__tests 67 14 none] [store ada_lib__database__updater__base_updater_package 175 17 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [log_here ada_lib__trace 144 14 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [store ada_lib__database__updater__base_updater_package 175 17 none]
+G r s abstract_updater_type [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [abstract_updater_typeIP ada_lib__database__updater 201 9 none]
+G r k abstract_updater_type [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [abstract_updater_typeDF ada_lib__database__updater 201 9 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [log ada_lib__trace 122 14 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [load ada_lib__database__updater 227 14 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [assert aunit__assertions 48 14 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [Oeq ada_lib__database__updater__base_updater_package 133 16 none]
+G r c none [store_load_subscription ada_lib__database__subscription__tests 70 14 none] [image ada_lib__database__updater__base_updater_package 146 16 none]
+G r k table_type [subscription_table_typeDF ada_lib__database__subscription__tests 11 9 none] [table_typeDF ada_lib__database__subscribe 277 9 none]
+G r s table_type [subscription_table_typeIP ada_lib__database__subscription__tests 11 9 none] [table_typeIP ada_lib__database__subscribe 277 9 none]
+G r k abstract_updater_type [subscription_typeDF ada_lib__database__subscription__tests 18 9 none] [abstract_updater_typeDF ada_lib__database__updater 201 9 none]
+G r s abstract_updater_type [subscription_typeIP ada_lib__database__subscription__tests 18 9 none] [abstract_updater_typeIP ada_lib__database__updater 201 9 none]
+G r k test_case_type [test_typeDF ada_lib__database__subscription__tests 47 9 none] [test_case_typeDF ada_lib__unit_test__test_cases 71 9 none]
+G r s test_case_type [test_typeIP ada_lib__database__subscription__tests 47 9 none] [test_case_typeIP ada_lib__unit_test__test_cases 71 9 none]
+G r k test_case_type [local_test_typeDF ada_lib__database__subscription__tests 18 9 none] [test_case_typeDF ada_lib__unit_test__test_cases 71 9 none]
+G r s test_case_type [local_test_typeIP ada_lib__database__subscription__tests 18 9 none] [test_case_typeIP ada_lib__unit_test__test_cases 71 9 none]
+G r k test_case_type [remote_test_typeDF ada_lib__database__subscription__tests 19 9 none] [test_case_typeDF ada_lib__unit_test__test_cases 71 9 none]
+G r s test_case_type [remote_test_typeIP ada_lib__database__subscription__tests 19 9 none] [test_case_typeIP ada_lib__unit_test__test_cases 71 9 none]
+X 1 ada.ads
+18K9*Ada 22e8 40|1r6 1r22 72r36 77r7 77r31 79r7 162r36 166r16 166r42 168r16
+. 172r36 179r16 179r40 181r16 199r36 203r7 203r33 205r7
+X 14 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[9|84]>
+X 28 a-tags.ads
+74P9*Tag
+653V13 CW_Membership{boolean} 40|183s46
+X 30 a-textio.ads
+58K13*Text_IO 785e16 40|1w10 1r26 72r40 77r11 77r35 79r11 162r40 166r20 166r46
+. 168r20 172r40 179r20 179r44 181r20 199r40 203r11 203r37 205r11
+67P9*File_Type 40|72r48 162r48 172r48 199r48
+69n23*In_File{69E9} 40|77r43 179r52
+69n32*Out_File{69E9} 40|166r54 203r45
+99U14*Create 40|166s28 203s19
+115U14*Open 40|77s19 179s28
+131U14*Close 40|79s19 168s28 181s28 205s19
+X 34 ada_containers-aunit_lists.ads
+53R9*Cursor
+X 35 ada_lib.ads
+6K9*Ada_Lib 36e12 39|5r6 6r6 7r6 9r9 11r40 18r34 41r42 44r42 45r52 47r26
+. 50r39 73r5 40|2r6 3r6 4r6 4r36 6r6 6r32 7r6 7r25 14r14 109r10 111r31 112r31
+. 114r28 148r37 158r37 211r42 219r45 220r37 222r45 225r45 228r45 229r45 235r7
+. 244r42 247r42 248r52 267r36 278r22 288r22 291r5
+X 36 ada_lib-database.ads
+14K17*Database 35|6k9 36|362e21 39|5r14 6r14 9r17 11r48 18r42 41r50 44r50
+. 50r47 73r13 40|2r14 14r22 109r18 148r45 211r50 222r53 225r53 228r53 229r53
+. 244r50 247r50 278r30 288r30 291r13
+30I10*Optional_Vector_Index_Type<integer>
+38R10*Name_Index_Tag_Type 42e15 40|109r27
+39r7*Name{52|6R9} 40|111m13
+40i7*Index{30I10} 40|110m13
+41r7*Tag{52|6R9} 40|112m13
+44R10*Name_Value_Type 39|36r13 40|103r13 108r14
+67C10*Name_Value_Type<67R10>
+68r7*Value{52|6R9} 40|114m13
+104E10*Which_Host_Type 104e69 39|50r56 40|211r59
+104n39*Local{104E10} 40|222r62
+104n46*Remote{104E10} 40|225r62
+104n54*No_Host{104E10} 40|228r62
+104n63*Unset{104E10} 40|229r62
+315b5*Debug_Subscribe{boolean} 40|252r14 264r11
+X 37 ada_lib-database-subscribe.ads
+10K26*Subscribe 284e31 39|5w23 11r57
+77H9*Table_Type 279e14 39|11r67
+87U14*Add_Subscription
+92V13*Delete{boolean}
+98V13*Delete{boolean}
+106U14*Delete_All
+114U14*Dump
+119V13*Get_Number_Subscriptions{natural}
+123V13*Get_Subscription{41|62P9}
+131U14*Get_Subscription_Update_Mode
+140V13*Has_Row{boolean}
+146V13*Has_Subscription{boolean}
+166U14*Iterate
+183U14*Notify
+187V13*Number_Subscriptions{natural}
+197V13*Set{boolean}
+207V13*Set_Subscription_Mode{36|33E10}
+217U14*Store
+241V13*Unsubscribe{boolean}
+X 38 ada_lib-database-subscription.ads
+6K26*Subscription 36|14k17 38|134e34 39|9r26 73r22 40|14r31 291r22
+X 39 ada_lib-database-subscription-tests.ads
+9K39*Tests 38|6k26 39|57E14 73l35 73e40 40|14b44 291l35 291t40
+11R9*Subscription_Table_Type<37|77R9> 37|87p14 92p13 98p13 106p14 114p14
+. 119p13 123p13 131p14 140p13 146p13 166p14 183p14 187p13 197p13 207p13 217p14
+. 241p13 39|11e94 14P14 15r43 40|42r43
+14U14*Load<37|174p14> 15=7 16>7 40|41b14 48l8 48t12
+15r7 Table{11R9} 40|42b7
+16a7 Path{string} 40|43b7
+18R9*Subscription_Type<41|201R9> 18e97 34P13 35r43 39P14 40r42 40|21r35 26r35
+. 71r36 102r43 175r36 183r46 243r42 266r36 272r28 282r28 41|133p17 137p16
+. 146p16 150p16 154p17 167p16 171p17 175p17 179p16 183p16 187p16 208P14 227P14
+. 233P13
+34V13*Name_Value{36|67C10}<41|238p13> 35>7 40|101b13 115l8 115t18
+35r7 Subscription{18R9} 40|102b7 110r31 111r65 112r65
+39U14*Update<41|243p14> 40=6 41>6 42>6 43>6 44>6 45>6 40|242b13 268l7 268t13
+40r6 Subscription{18R9} 40|243b6 252r31 264r40 265r27 266r61 267m59 267r59
+41c6 Address<41|30R9> 40|244b6
+42a6 Tag{string} 40|245b6
+43a6 Value{string} 40|246b6
+44e6 Update_Kind{41|9E9} 40|247b6 265r77
+45a6 From{string} 40|248b6 267r94
+47R9*Test_Type<56|71R9> 47e87 61P13 61r26 65P14 65r44 40|18r32 19r33 91r26
+. 119r44 56|26p16 35p17 40P17 44p17 48p16 54p16 81p14 89P14 95P14 98p14 104p14
+. 111p14 121p14 128p14 58|101p14 104p14 107p13 113p13 61|58p14 61p14 93P14
+. 101P14 105P13
+49V13*Subscription_Suite{65|44P9} 50>7 40|210b13 238l8 238t26
+50e7 Which_Host{36|104E10} 40|211b7 220r95 234r48
+53a4*Suite_Name{string} 40|96r28 235r32
+57U14 Load_Subscription 58=7 40|66b14 87l8 87t25 126r27
+58c7 Test<61|41R9> 40|67b7 68r25
+61V13 Name{57|35P9}<60|47p13> 61>19 40|91b13 97l8 97t12
+61r19 Test{47R9} 40|91b19 92r25
+65U14 Register_Tests<61|55p14> 65=30 40|119b14 138l8 138t22
+65r30 Test{47R9} 40|119b30 125m7 125r7 129m7 129r7 133m7 133r7
+67U14 Store_Subscription 68=7 40|130r27 194b14 207l8 207t26
+68c7 Test<61|41R9> 40|195b7 196r25
+70U14 Store_Load_Subscription 71=7 40|134r27 141b14 191l8 191t31
+71c7 Test<61|41R9> 40|142b7 143r25
+X 40 ada_lib-database-subscription-tests.adb
+18R9 Local_Test_Type<39|47R9> 39|61P13 65P14 40|18e58 223r47 56|26p16 35p17
+. 40P17 44p17 48p16 54p16 81p14 89P14 95P14 98p14 104p14 111p14 121p14 128p14
+. 58|101p14 104p14 107p13 113p13 61|58p14 61p14 93P14 101P14 105P13
+19R9 Remote_Test_Type<39|47R9> 39|61P13 65P14 40|19e59 226r47 56|26p16 35p17
+. 40P17 44p17 48p16 54p16 81p14 89P14 95P14 98p14 104p14 111p14 121p14 128p14
+. 58|101p14 104p14 107p13 113p13 61|58p14 61p14 93P14 101P14 105P13
+21r4 Complex_Subscription{39|18R9} 150r40 271m4 271r4 272r53
+22b4 Debug=23:55{boolean} 76r12 86r12 123r15 137r16 165r26 178r21 190r12
+. 202r12 206r12 234r12
+24a4 Load_Subdirectory{string} 77r52
+25a4 Store_Subdirectory{string} 157r55 203r55
+26r4 Simple_Subscription{39|18R9} 81r33 83r10 149r40 204r7 281m4 281r4 282r53
+71r7 Loaded_Subscription{39|18R9} 78m7 78r7 81r10 82r10
+72p7 File{30|67P9} 77m25 77r25 78m33 78r33 79m26 79r26
+73b7 Got_Subscription{boolean} 78m39 80r15
+146i7 Counter{natural} 154m10 154r21 158r59 165r45
+147a7 Subscriptions(41|205P9) 153r27
+153p11 Subscription=153:27{41|205P9} 167r16 183r65 185r75
+157a13 File_Name=157:91{string} 165r81 166r64 178r61 179r61
+162p16 File{30|67P9} 166m36 166r36 167m36 167r36 168m35 168r35
+172p16 File{30|67P9} 179m34 179r34 180m42 180r42 181m35 181r35
+173b16 Got_Subscription{boolean} 180m48 182r24
+174r16 Loaded_Subscription{39|18R9} 180m16 180r16 183r24 185r32
+199p7 File{30|67P9} 203m27 203r27 204m34 204r34 205m26 205r26
+217p7 Test_Suite{65|44P9} 236r7 237r14
+219p7 Tests{56|79P9} 236r28
+X 41 ada_lib-database-updater.ads
+5K26*Updater 39|6w23 18r51 41r59 44r59 40|2w23 12r40 148r54 244r59 247r59
+. 278r39 288r39 41|258e29
+9E9*Update_Kind_Type 39|44r67 40|247r67 41|14e15
+16n30*Always{16E9} 40|288r47
+16n38*Unique{16E9} 40|278r47
+30H9*Abstract_Address_Type 39|41r67 40|244r67 41|30e61
+60h9*Updater_Interface
+62P9*Updater_Interface_Class_Access(60R9)
+133V17*"="{boolean} 40|183s44
+137V16*DBDaemon_Tag{string} 40|112s78
+146V16*Image{string} 40|185s52 185R88 252s44 264s53
+150V16*Index{36|30I10} 40|110s44
+154U17*Initialize 40|271s25 281s24
+156i10 Index{36|30I10} 40|275r7 285r7
+157a10 Name{string} 40|276r7 286r7
+158a10 DBDaemon_Tag{string} 40|273r7 283r7
+159p10 Ada_Tag{28|74P9} 40|272r7 282r7
+160e10 Update_Mode{16E9} 40|278r7 288r7
+167V16*Name{string} 40|111s78
+171U17*Set_Mode
+175U17*Store 40|167R29 204s27
+179V16*Update_Count{natural} 40|265s40
+183V16*Update_Mode{16E9}
+187V16*Updater_ID{string}
+201H9*Abstract_Updater_Type<131R12><60R9> 39|18r59 41|202e41
+205P9*Abstract_Updater_Constant_Class_Access(201R9) 40|148r62
+208U14*Dump<141p17> 40|82s30 83s30
+227U14*Load<162p17> 40|78s27 180s36
+233V13*Value{string}<126p13>
+X 43 ada_lib-lock_interface.ads
+5h9*Lock_Interface
+X 44 ada_lib-options.ads
+6K17*Options 40|3r14 22r43 44|536e20
+212h9*Abstract_Runtime_Options_Type
+X 46 ada_lib-options-unit_test.ads
+10K25*Unit_Test 40|3w22 22r51 46|221e30
+138K12*Ada_Lib_Database_Unit_Test 40|23r28 46|143e34
+142b7*Subscribe_Debug{boolean} 40|23r55
+X 48 ada_lib-socket_io.ads
+61h9*Socket_Interface
+X 49 ada_lib-string_quote.ads
+4K17*String_Quote 40|6w14 6r40 49|43e25
+23V13*Quote{string} 40|76s42 165s59 178s40
+X 50 ada_lib-strings.ads
+8K17*Strings 40|4r14 4r44 111r39 112r39 114r36 158r45 267r44 50|150e20
+70V13*Image{string} 40|267s52
+132V13*Trim=136:46{string} 40|158s53
+X 52 ada_lib-strings-unlimited.ads
+4K25*Unlimited 40|4w22 4r52 111r47 112r47 114r44 52|210e30
+23r4*Null_String{6R9} 40|114r54
+61V13*Coerce{6R9} 40|111s57 112s57
+X 53 ada_lib-trace.ads
+14K17*Trace 39|45r60 40|7w14 7r33 248r60 53|381e18
+114V13*Here=115:43{string} 39|45s66 40|76s19 86s19 178s28 190s19 202s19 206s19
+. 234s19 248s66 264s28
+117V13*Who=118:43{string} 40|76s25 86s25 178s34 190s25 202s25 206s25 234s25
+. 264s34
+122U14*Log 40|76s7 86s7 178s16 190s7 202s7 206s7 234s7 264s6
+144U14*Log_Here 40|165s16
+169U14*Log_In 40|123s7 252s6
+182U14*Log_Out 40|137s7
+213U14*Not_Implemented 40|47s1
+264V13*Tag_Name{string} 40|266s9
+X 55 ada_lib-unit_test.ads
+6K17*Unit_Test 39|7r14 47r34 40|219r53 220r45 235r15 55|85e22
+69U16*Suite 40|235s25
+X 56 ada_lib-unit_test-test_cases.ads
+10K27*Test_Cases 39|7w24 47r44 40|219r63 220r55 56|138e33
+26V16*Did_Set_Up_Fail{boolean}
+35U17*Set_Up_Failed
+40U17*Tear_Down<60|60p14>
+44U17*Tear_Down_Failed
+48V16*Verify_Set_Up{boolean}
+54V16*Verify_Tear_Down{boolean}
+71H9*Test_Case_Type<24R12> 39|47r55 56|77e14
+79P9*Test_Case_Class_Access(71R9) 40|219r74 220r66
+81U14*Add_Optional_Routine
+89U14*Add_Routine<61|53p14> 40|125s12 129s12 133s12
+95U14*Set_Up<31p17>
+98U14*Set_Up_Exception
+104U14*Set_Up_Message_Exception
+111U14*Set_Up_Failure
+121U14*Tear_Down_Exception
+128U14*Tear_Down_Failure
+X 57 aunit.ads
+33K9*AUnit 39|2r6 3r6 51r13 58r43 61r44 68r43 71r43 40|9r6 9r28 67r43 91r44
+. 96r14 125r25 127r27 129r25 131r27 133r25 135r27 142r43 195r43 212r13 217r45
+. 218r41 57|48e10
+35P9*Message_String(string) 39|61r50 40|91r50
+43V13*Format{35P9} 40|96s20 127s33 131s33 135s33
+X 58 aunit-assertions.ads
+44K15*Assertions 40|9w12 9r34 58|161e21
+48U14*Assert 40|80s7 84s10 182s16 183s16
+101U14*Init_Test
+104U14*Clear_Failures
+107V13*Has_Failures{boolean}
+110R9*Failure_Iter<34|53R9[151]>
+113V13*First_Failure{110R9}
+X 61 aunit-test_cases.ads
+39K15*Test_Cases 39|2w12 58r49 68r49 71r49 40|67r49 125r31 129r31 133r31
+. 142r49 195r49 61|125e21
+41H9*Test_Case<60|44R9> 39|58r60 68r60 71r60 40|67r60 142r60 195r60 61|123e14
+45P9*Test_Routine
+47R9*Routine_Spec 40|125r42 129r42 133r42 61|50e14
+48p7*Routine{45P9} 40|126m9 130m9 134m9
+49p7*Routine_Name{57|35P9} 40|127m9 131m9 135m9
+58U14*Set_Up_Case
+61U14*Tear_Down_Case
+93U14*Run<60|67p14>
+101U14*Run_Test<60|53p14>
+105V13*Routine_Name{57|35P9}<60|50p13>
+X 65 aunit-test_suites.ads
+41K15*Test_Suites 39|3w12 51r19 40|212r19 217r51 218r47 65|89e22
+43R9*Test_Suite<66|38R9> 40|218r59 65|87e14
+44P9*Access_Test_Suite(43R9) 39|51r31 40|212r31 217r63
+50U14*Add_Test 40|236s18
+X 85 system.ads
+67M9*Address
+X 100 s-memory.ads
+51V13*Alloc{85|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{85|67M9} 103i<c,__gnat_realloc>22
+X 114 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 116 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

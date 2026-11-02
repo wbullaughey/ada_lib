@@ -1,0 +1,398 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ALLOCATORS
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_ENUMERATION_MAPS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U ada_lib.template.token%b  ada_lib-template-token.adb  7b49a7aa DE OO PK
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+W ada_lib.strings.unlimited%s  ada_lib-strings-unlimited.adb  ada_lib-strings-unlimited.ali
+W ada_lib.template%s	ada_lib-template.adb	ada_lib-template.ali
+Z system%s		system.ads		system.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+
+U ada_lib.template.token%s  ada_lib-template-token.ads  a6dcbe96 DE EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.streams%s		a-stream.adb		a-stream.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.template%s	ada_lib-template.adb	ada_lib-template.ali
+W ada_lib.template.parameters%s  ada_lib-template-parameters.adb  ada_lib-template-parameters.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.return_stack%s	s-retsta.ads		s-retsta.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.stream_attributes%s  s-stratt.adb	s-stratt.ali
+Z system.wch_stw%s	s-wchstw.adb		s-wchstw.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-assert.ads		20260610194523 ba465f5c ada.assertions%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-template.ads	20260723102505 fa67677d ada_lib.template%s
+D ada_lib-template-generic_parameter.ads  20260723102505 bb18dc3d ada_lib.template.generic_parameter%s
+D ada_lib-template-parameters.ads  20260723102505 8a888a17 ada_lib.template.parameters%s
+D ada_lib-template-token.ads  20260723102505 d63353fc ada_lib.template.token%s
+D ada_lib-template-token.adb  20260723102505 8da435f7 ada_lib.template.token%b
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-assert.ads		20260610194523 9c4520c7 system.assertions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-memory.ads		20260610194523 18949c1a system.memory%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260610194523 eb464a47 system.standard_library%b
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stposu.ads		20260610194523 f8e797ef system.storage_pools.subpools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c Z s b [simple ada_lib__template__token 27 13 none]
+G c Z s s [token_typeDA ada_lib__template__token 5 9 none]
+G c Z s s [token_typeDF ada_lib__template__token 5 9 none]
+G c Z s s [token_typeIP ada_lib__template__token 5 9 none]
+G c Z s b [create ada_lib__template__token 38 13 none]
+G c Z s b [create ada_lib__template__token 44 13 none]
+G c Z s b [length ada_lib__template__token 53 13 none]
+G c Z s b [create ada_lib__template__token 58 13 none]
+G c Z s b [create ada_lib__template__token 63 13 none]
+G c Z s b [image ada_lib__template__token 68 13 none]
+G c Z s b [null_token ada_lib__template__token 72 13 none]
+G c Z s b [end_of_file_token ada_lib__template__token 78 13 none]
+G c Z s b [create ada_lib__template__token 82 13 none]
+G c Z s b [create ada_lib__template__token 87 13 none]
+G c Z s b [image ada_lib__template__token 92 13 none]
+G c Z s b [length ada_lib__template__token 97 13 none]
+G c Z s s [source_token_typeDA ada_lib__template__token 31 9 none]
+G c Z s s [source_token_typeDF ada_lib__template__token 31 9 none]
+G c Z s s [source_token_typeIP ada_lib__template__token 31 9 none]
+G c Z s b [create ada_lib__template__token 106 13 none]
+G c Z s b [create ada_lib__template__token 111 13 none]
+G c Z s b [image ada_lib__template__token 116 13 none]
+G c Z s b [length ada_lib__template__token 121 13 none]
+G c Z s b [simple ada_lib__template__token 126 13 none]
+G c Z s b [string_token ada_lib__template__token 130 13 none]
+G c Z s b [create ada_lib__template__token 139 13 none]
+G c Z s b [create ada_lib__template__token 144 13 none]
+G c Z s b [image ada_lib__template__token 149 13 none]
+G c Z s b [length ada_lib__template__token 154 13 none]
+G c Z s b [operator ada_lib__template__token 158 13 none]
+G c Z s b [operator_token ada_lib__template__token 162 13 none]
+G c Z s b [create ada_lib__template__token 172 13 none]
+G c Z s b [create ada_lib__template__token 177 13 none]
+G c Z s b [image ada_lib__template__token 182 13 none]
+G c Z s b [length ada_lib__template__token 187 13 none]
+G c Z s b [terminal ada_lib__template__token 191 13 none]
+G c Z s b [terminal_token ada_lib__template__token 195 13 none]
+G c Z s s [string_token_typeDA ada_lib__template__token 101 9 none]
+G c Z s s [string_token_typeDF ada_lib__template__token 101 9 none]
+G c Z s s [string_token_typeDI ada_lib__template__token 101 9 none]
+G c Z s s [string_token_typeIP ada_lib__template__token 101 9 none]
+G c Z s b [create ada_lib__template__token 202 13 none]
+G c Z s b [create ada_lib__template__token 207 13 none]
+G c Z s b [image ada_lib__template__token 212 13 none]
+G c Z s b [variable_token ada_lib__template__token 216 13 none]
+G c Z s s [null_token_typeDA ada_lib__template__token 50 9 none]
+G c Z s s [null_token_typeDF ada_lib__template__token 50 9 none]
+G c Z s s [null_token_typeIP ada_lib__template__token 50 9 none]
+G c Z s s [end_of_file_token_typeDA ada_lib__template__token 75 9 none]
+G c Z s s [end_of_file_token_typeDF ada_lib__template__token 75 9 none]
+G c Z s s [end_of_file_token_typeIP ada_lib__template__token 75 9 none]
+G c Z s s [operator_token_typeDA ada_lib__template__token 134 9 none]
+G c Z s s [operator_token_typeDF ada_lib__template__token 134 9 none]
+G c Z s s [operator_token_typeIP ada_lib__template__token 134 9 none]
+G c Z s s [terminal_token_typeDA ada_lib__template__token 167 9 none]
+G c Z s s [terminal_token_typeDF ada_lib__template__token 167 9 none]
+G c Z s s [terminal_token_typeIP ada_lib__template__token 167 9 none]
+G c Z s s [variable_token_typeDA ada_lib__template__token 199 9 none]
+G c Z s s [variable_token_typeDF ada_lib__template__token 199 9 none]
+G c Z s s [variable_token_typeDI ada_lib__template__token 199 9 none]
+G c Z s s [variable_token_typeIP ada_lib__template__token 199 9 none]
+G r j string_type [create ada_lib__template__token 106 13 none] [string_typeDA ada_lib__strings__unlimited 202 9 none]
+G r j string_type [create ada_lib__template__token 111 13 none] [string_typeDA ada_lib__strings__unlimited 202 9 none]
+G r c none [image ada_lib__template__token 116 13 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [length ada_lib__template__token 121 13 none] [length ada_lib__strings__unlimited 129 13 none]
+G r c none [string_token ada_lib__template__token 130 13 none] [coerce ada_lib__strings__unlimited 61 13 none]
+G r j string_type [string_token_typeDA ada_lib__template__token 101 9 none] [string_typeDA ada_lib__strings__unlimited 202 9 none]
+G r k string_type [string_token_typeDF ada_lib__template__token 101 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r s string_type [string_token_typeIP ada_lib__template__token 101 9 none] [string_typeIP ada_lib__strings__unlimited 202 9 none]
+G r l string_type [string_token_typeIP ada_lib__template__token 101 9 none] [string_typeDI ada_lib__strings__unlimited 202 9 none]
+G r k string_type [string_token_typeIP ada_lib__template__token 101 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r j string_type [create ada_lib__template__token 202 13 none] [string_typeDA ada_lib__strings__unlimited 202 9 none]
+G r j string_type [create ada_lib__template__token 207 13 none] [string_typeDA ada_lib__strings__unlimited 202 9 none]
+G r c none [image ada_lib__template__token 212 13 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [variable_token ada_lib__template__token 216 13 none] [coerce ada_lib__strings__unlimited 61 13 none]
+G r j string_type [variable_token_typeDA ada_lib__template__token 199 9 none] [string_typeDA ada_lib__strings__unlimited 202 9 none]
+G r k string_type [variable_token_typeDF ada_lib__template__token 199 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+G r s string_type [variable_token_typeIP ada_lib__template__token 199 9 none] [string_typeIP ada_lib__strings__unlimited 202 9 none]
+G r l string_type [variable_token_typeIP ada_lib__template__token 199 9 none] [string_typeDI ada_lib__strings__unlimited 202 9 none]
+G r k string_type [variable_token_typeIP ada_lib__template__token 199 9 none] [string_typeDF ada_lib__strings__unlimited 202 9 none]
+X 17 a-tags.ads
+653V13 CW_Membership{boolean} 27|168s32 184s32
+X 20 ada_lib.ads
+6K9*Ada_Lib 36e12 26|1r6 3r9 13r13 17r13 40r35 41r13 45r35 47r35 48r13 60r13
+. 65r13 84r13 89r13 108r13 113r13 141r13 146r13 174r13 179r13 204r13 209r13
+. 220r5 27|1r6 1r36 3r14 9r13 22r13 35r13 48r13 61r13 74r13 87r13 91r14 92r14
+. 100r13 104r18 112r13 125r13 138r13 142r18 150r13 154r18 162r35 163r13 167r18
+. 176r35 178r35 179r13 183r18 394r22 426r21 429r5
+X 21 ada_lib-strings.ads
+8K17*Strings 150e20 27|1r14 1r44 394r30 426r29
+X 22 ada_lib-strings-unlimited.ads
+4K25*Unlimited 210e30 27|1w22 1r52 394r38 426r37
+61V13*Coerce{6R9} 27|394s48 426s47
+65V13*Coerce{string} 27|244s42 266s47
+129V13*Length{natural} 27|314s29
+X 23 ada_lib-template.ads
+5K17*Template 20|6k9 23|546e21 26|1r14 3r17 13r21 17r21 40r43 41r21 45r43
+. 47r43 48r21 60r21 65r21 84r21 89r21 108r21 113r21 141r21 146r21 174r21
+. 179r21 204r21 209r21 220r13 27|3r22 9r21 22r21 35r21 48r21 61r21 74r21
+. 87r21 91r22 92r22 100r21 104r26 112r21 125r21 138r21 142r26 150r21 154r26
+. 162r43 163r21 167r26 176r43 178r43 179r21 183r26 429r13
+39E9*Terminal_Type 62e19 26|135r36 160r13 164r30 168r36 193r13 196r27 27|344r13
+. 354r35 400r13 409r27
+81R12*Unlimited_String_Type{22|6R9} 26|102r36
+97h9*Parameter_Interface
+X 25 ada_lib-template-parameters.ads
+7K26*Parameters 487e32 26|1w23 13r30 17r30 40r52 41r30 45r52 47r52 48r30
+. 60r30 65r30 84r30 89r30 108r30 113r30 141r30 146r30 174r30 179r30 204r30
+. 209r30 27|9r30 22r30 35r30 48r30 61r30 74r30 87r30 91r31 92r31 100r30 104r35
+. 112r30 125r30 138r30 142r35 150r30 154r35 162r52 163r30 167r35 176r52 178r52
+. 179r30 183r35
+149C12*Construct_Class<147R9>
+151P9*Construct_Class_Access(149C12) 26|13r41 60r41 84r41 108r41 141r41 174r41
+. 204r41 27|9r41 35r41 61r41 87r41 91r42 112r41 138r41
+182P9*Expression_Class_Access(180R9) 26|17r41 40r63 41r41 45r63 47r63 48r41
+. 65r41 89r41 113r41 146r41 179r41 209r41 27|22r41 48r41 74r41 100r41 125r41
+. 150r41 162r63 163r41 176r63 178r63 179r41
+262R11*Binary_Operator_Type<180R9> 266e16 27|183r46
+263e9*Operator{23|68E12} 27|184m10
+264p9*Right{182P9} 27|187m10
+265p9*Left{182P9} 27|186m10
+292R9*Text_Type<180R9> 294e14 27|92r42 104r46
+293r7*Contents{23|81R12} 27|93m13 105m10
+324R9*Unary_Operator_Type<180R9> 327e14 27|167r46
+325e7*Operator{23|67E12} 27|168m10
+326p7*Expression{182P9} 27|170m10
+353R9*Variable_Type<180R9> 355e14 27|142r46 154r46
+354r7*Name{23|81R12} 27|143m10 155m10
+X 26 ada_lib-template-token.ads
+3K26*Token 23|5k17 26|220l22 220e27 27|3b31 429l22 429t27
+5H9*Token_Type 5e64 7r37 11p13 12r41 15p13 16r32 19p13 20r32 23p13 24r32
+. 27p13 28r32 31r43 50r35 75r41 27|365r32
+7C12*Token_Class<5R9> 9r48 73r11 79r11 132r13 197r13 218r13 27|169r22 185r22
+. 192r11 332r11 389r13 410r13 421r13
+9P9*Token_Class_Access(7C12)
+11y13*Create{25|151P9} 12>7
+12r7 Token{5R9}
+15y13*Create{25|182P9} 16>7
+16r7 Token{5R9}
+19y13*Image{string} 20>7
+20r7 Token{5R9}
+23y13*Length{natural} 24>7
+24r7 Token{5R9}
+27V13*Simple{boolean} 28>7 27|364b13 372l8 372t14
+28r7 Token{5R9} 27|365b7 370r28
+31H9*Source_Token_Type<5R9> 11p13 15p13 19p13 23p13 27p13 31e70 38p13 39r32
+. 44p13 46r35 101r41 134r41 167r41 27|161r32 177r35
+38V13*Create{25|182P9} 39>7 40>7 27|160b13 171l8 171t14
+39r7 Token{31R9} 27|161b7 169r35
+40p7 Expression{25|182P9} 27|162b7 170r25
+44V13*Create{25|182P9} 45>7 46>7 47>7 27|175b13 188l8 188t14
+45p7 Lefthand_Term{25|182P9} 27|176b7 186r22
+46r7 Opcode_Token{31R9} 27|177b7 185r35
+47p7 Righthand_Term{25|182P9} 27|178b7 187r22
+50R9*Null_Token_Type<5R9> 27p13 50e62 53P13 54r41 58P13 59r32 63P13 64r32
+. 68P13 69r32 27|34r32 47r32 216r32 284r41 335r30
+53V13*Length{natural}<23p13> 54>7 27|283b13 291l8 291t14
+54r7 Token{50R9} 27|284b7 286r25
+58V13*Create{25|151P9}<11p13> 59>7 27|33b13 42l8 42t14
+59r7 Token{50R9} 27|34b7 40r28
+63V13*Create{25|182P9}<15p13> 64>7 27|46b13 55l8 55t14
+64r7 Token{50R9} 27|47b7 53r28
+68V13*Image{string}<19p13> 69>7 27|215b13 223l8 223t13
+69r7 Token{50R9} 27|216b7 221r28
+72V13*Null_Token{7C12} 27|331b13 339l8 339t18
+75R9*End_Of_File_Token_Type<5R9> 27p13 76e39 82P13 83r41 87P13 88r41 92P13
+. 93r41 97P13 98r41 27|8r32 21r32 195r30 204r32 272r41
+78V13*End_Of_File_Token{7C12} 27|191b13 199l8 199t25
+82V13*Create{25|151P9}<11p13> 83>7 27|7b13 16l8 16t14
+83r7 Token{75R9} 27|8b7 14r28
+87V13*Create{25|182P9}<15p13> 88>7 27|20b13 29l8 29t14
+88r7 Token{75R9} 27|21b7 27r28
+92V13*Image{string}<19p13> 93>7 27|203b13 211l8 211t13
+93r7 Token{75R9} 27|204b7 209r28
+97V13*Length{natural}<23p13> 98>7 27|271b13 279l8 279t14
+98r7 Token{75R9} 27|272b7 274r25
+101R9*String_Token_Type<31R9> 38p13 44p13 103e14 106P13 107r41 111P13 112r41
+. 116P13 117r41 121P13 122r41 126P13 127r35 199r41 27|86r32 99r35 239r32
+. 309r41 377r35 393r14
+102r7*Contents{23|81R12} 27|93r31 105r29 143r25 155r28 244r33 266r38 314r20
+. 394m10 426m10
+106V13*Create{25|151P9}<11p13> 107>7 27|85b13 94l8 94t14
+107r7 Token{101R9} 27|86b7 93r25
+111V13*Create{25|182P9}<15p13> 112>7 27|98b13 106l8 106t14
+112r7 String{101R9} 27|99b7 105r22
+116V13*Image{string}<19p13> 117>7 27|238b13 245l8 245t13
+117r7 Token{101R9} 27|239b7 244r27
+121V13*Length{natural}<23p13> 122>7 27|308b13 315l8 315t14
+122r7 Token{101R9} 27|309b7 314r14
+126V13*Simple{boolean}<27p13> 127>7 27|376b13 384l8 384t14
+127r7 String{101R9} 27|377b7 382r28
+130V13*String_Token{7C12} 131>7 27|387b13 395l8 395t20
+131a7 Source{string} 27|388b7 394r56
+134R9*Operator_Token_Type<31R9> 27p13 38p13 44p13 136e14 139P13 140r41 144P13
+. 145r41 149P13 150r41 154P13 155r41 158p13 159r41 162p13 165r13 27|60r32
+. 73r32 168r32 184r32 228r32 296r41 343r32 355r13
+135e7*Operator{23|39E9} 27|233r38 300r61 348r23 360m10
+139V13*Create{25|151P9}<11p13> 140>7 27|59b13 68l8 68t14
+140r7 Token{134R9} 27|60b7 66r28
+144V13*Create{25|182P9}<15p13> 145>7 27|72b13 81l8 81t14
+145r7 Token{134R9} 27|73b7 79r28
+149V13*Image{string}<19p13> 150>7 27|227b13 234l8 234t13
+150r7 Operator{134R9} 27|228b7 233r29
+154V13*Length{natural}<23p13> 155>7 27|295b13 304l8 304t14
+155r7 Token{134R9} 27|296b7 300r55
+158V13*Operator{23|39E9} 159>7 27|168s22 184s22 342b13 349l8 349t16
+159r7 Operator{134R9} 27|343b7 348r14
+162V13*Operator_Token{134R9} 163>7 164>7 27|352b13 361l8 361t22
+163i7 Source_Length{natural} 27|353b7
+164e7 Opcode{23|39E9} 27|354b7 360r28
+167R9*Terminal_Token_Type<31R9> 27p13 38p13 44p13 169e14 172P13 173r41 177P13
+. 178r41 182P13 183r41 187P13 188r41 191p13 192r41 27|111r32 124r32 250r32
+. 320r41 399r27 414r14
+168e7*Terminal{23|39E9} 27|255r37 324r61 404r23 415m10
+172V13*Create{25|151P9}<11p13> 173>7 27|110b13 119l8 119t14
+173r7 Token{167R9} 27|111b7 117r28
+177V13*Create{25|182P9}<15p13> 178>7 27|123b13 132l8 132t14
+178r7 Token{167R9} 27|124b7 130r28
+182V13*Image{string}<19p13> 183>7 27|249b13 256l8 256t13
+183r7 Terminal{167R9} 27|250b7 255r28
+187V13*Length{natural}<23p13> 188>7 27|319b13 328l8 328t14
+188r7 Token{167R9} 27|320b7 324r55
+191V13*Terminal{23|39E9} 192>7 27|398b13 405l8 405t16
+192r7 Terminal{167R9} 27|399b7 404r14
+195V13*Terminal_Token{7C12} 196>7 27|408b13 416l8 416t22
+196e7 Terminal{23|39E9} 27|409b7 415r25
+199R9*Variable_Token_Type<101R9> 38p13 44p13 121P13 126P13 199e75 202P13
+. 203r41 207P13 208r41 212P13 213r41 27|137r32 149r32 261r32 425r14
+202V13*Create{25|151P9}<106p13> 203>7 27|136b13 144l8 144t14
+203r7 Token{199R9} 27|137b7 143r19
+207V13*Create{25|182P9}<111p13> 208>7 27|148b13 156l8 156t14
+208r7 Variable{199R9} 27|149b7 155r19
+212V13*Image{string}<116p13> 213>7 27|260b13 267l8 267t13
+213r7 Variable{199R9} 27|261b7 266r29
+216V13*Variable_Token{7C12} 217>7 27|419b13 427l8 427t22
+217a7 Name{string} 27|420b7 426r55
+X 27 ada_lib-template-token.adb
+195r7 Result{26|75R9} 198r14
+300a7 Result{string} 303r14
+324a7 Result{string} 327r14
+335r7 Result{26|50R9} 338r14
+X 30 system.ads
+67M9*Address
+X 38 s-memory.ads
+51V13*Alloc{30|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{30|67M9} 103i<c,__gnat_realloc>22
+X 49 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

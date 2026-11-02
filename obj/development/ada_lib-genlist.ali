@@ -1,0 +1,194 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_NESTED_FINALIZATION
+RV NO_DEFAULT_INITIALIZATION
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.genlist%b	ada_lib-genlist.adb	49404082 DE NE OO PK GE
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.strings%s	ada_lib-strings.adb	ada_lib-strings.ali
+W ada_lib.strings.unlimited%s  ada_lib-strings-unlimited.adb  ada_lib-strings-unlimited.ali
+
+U ada_lib.genlist%s	ada_lib-genlist.ads	f70a4499 BN DE EE NE OO PK GE
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-genlist.ads	20260723102505 247e70b6 ada_lib.genlist%s
+D ada_lib-genlist.adb	20260723102505 cb79266a ada_lib.genlist%b
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+G a e
+G c Z s b [genlist ada_lib 28 17 none]
+X 1 ada.ads
+18K9*Ada 22e8 21|1r6 35r10 57r10 103r10 110r10 157r7 169r10 257r10 263r10
+X 5 a-except.ads
+44K13*Exceptions 309e19 21|1w10 35r14 57r14 103r14 110r14 157r11 169r14 257r14
+. 263r14
+80U14*Raise_Exception 21|35s25 57s25 103s25 110s25 157s22 169s25 257s25 263s25
+X 19 ada_lib.ads
+6K9*Ada_Lib 36e12 20|28r9 92r5 21|2r6 2r36 4r14 10r36 303r5
+X 20 ada_lib-genlist.ads
+3+14 Datum_Type 8r66 13r66 18r50 19r50 24r50 25r50 35r67 43r67 49r25 57r67
+. 85r58 21|30r35 77r35 98r14 145r35 164r35
+4I14 Range_Type 48r67 58r24 66r24 74r67 85r43 21|34r35 40r34 44r24 54r35
+. 55r54 67r23 83r20 97r38 113r48 132r20 132r38 133r21 146r14 151r20 168r35
+. 174r34 175r25 179r27 181r26 214r20 214r38 215r21 228r14 233r17 235r17 246r37
+. 252r38 266r48 270r33 273r28 296r20
+7V23 Image{string} 8>19 21|136s25
+8*19 Item{3+14}
+12V23 JSON{string} 13>19 21|218s25
+13*19 Item{3+14}
+17V23 Greater{boolean} 18>19 19>19 21|182s19
+18*19 Item1{3+14}
+19*19 Item2{3+14}
+23V23 Equal{boolean} 24>19 25>19 21|84s13 152s13
+24*19 Item1{3+14}
+25*19 Item2{3+14}
+28k17*GenList 19|6k9 20|3z14 4z14 7z23 12z23 17z23 23z23 85E14 92l13 92e20
+. 21|4b22 303l13 303t20
+29X9*Out_Of_Bounds 21|35r42 57r42 103r42 110r42 157r39 169r42 257r42 263r42
+31R14*List_Type 34r67 38r67 39r67 42r67 47r67 52r67 56r67 61r67 65r67 69r67
+. 73r67 77r67 80r67 81r24 87c14 90e19 21|29r35 49r35 50r38 76r35 96r35 122r35
+. 144r35 163r35 203r35 227r35 241r35 251r35 281r35 290r35 291r14 294r18
+33U19*Add 34=18 35>18 21|28b14 45l8 45t11 68s13 195s16
+34r18 List{31R14} 21|29b8 34r12 39r10 40m10 42m10 42r25 44m9 44r36
+35*18 Item{3+14} 21|30b8 44r53
+37U19*Add 38=18 39>18 21|48b14 72l8 72t11
+38r18 List{31R14} 21|49b8 54r12 55r11 61r10 62m10 63m10 68m18
+39r18 Item_List{31R14} 21|50b8 55r25 62r25 63r27 64r13 68r24 69r41
+41V18*Contains{boolean} 42>18 43>18 21|75b13 92l8 92t16
+42r18 List{31R14} 21|76b8 83r49 84r20
+43*18 Item{3+14} 21|77b8 84r43
+46V18*Get{3+14} 47>18 48>18 21|95b13 118l8 118t11
+47r18 List{31R14} 21|96b8 102r10 109r27 114r47 117r14
+48*18 Index{4I14} 21|97b8 105r34 109r18 112r34 117r29
+51V18*Format{string} 52>18 21|121b13 140l8 140t14
+52r18 List{31R14} 21|122b8 128r10 132r49 136r32
+55V18*Index_Of{4I14} 56>18 57>18 21|143b13 159l8 159t16
+56r18 List{31R14} 21|144b8 151r49 152r20
+57*18 Item{3+14} 21|145b8 152r43
+60V18*JSON{string} 61>18 21|202b13 223l8 223t12
+61r18 List{31R14} 21|203b8 209r10 214r49 218r31
+64V18*Last_Index{4I14} 65>18 21|83s38 151s38 181s44 189s47 226b13 237l8 237t18
+. 296s40
+65r18 List{31R14} 21|227b8 232r10 235r29
+68V18*Length{natural} 69>18 21|240b13 247l8 247t14
+69r18 List{31R14} 21|241b8 246r14
+72U19*Remove 73=18 74>18 21|250b14 277l8 277t14
+73r18 List{31R14} 21|251b8 256r10 262r27 267r47 270r10 271m17 273r39 274m13
+. 274r36
+74*18 Index{4I14} 21|252b8 259r34 262r18 265r34 273r21
+76U19*Reset 77=18 21|271s10 280b14 286l8 286t13
+77r18 List{31R14} 21|281b8 285m7
+79V18*Sort{31R14} 80>18 21|289b13 301l8 301t12
+80r18 List{31R14} 21|290b8 296r52 297r28
+85A14 Element_Array_Type(3+14)<4I14> 89r59
+88i17 Length{natural} 21|34r17 39r15 40m15 42m15 42r30 44r41 54r17 55r16
+. 55r35 61r15 62m15 62r35 64r23 69r51 102r15 109r32 114r52 128r15 132r54
+. 168r17 173r15 174m15 175r42 193m21 193r36 209r15 214r54 232r15 235r34 246r19
+. 256r15 262r32 267r52 270r15 273r44 285m12
+89a17 Elements{85A14} 21|44m14 63m15 63r37 68r34 84r25 117r19 136r37 152r25
+. 175m15 182r33 190m24 190r53 192m21 218r36 274m18 274r41 297r33
+X 21 ada_lib-genlist.adb
+10R13 Dynamic_String_Type{23|6R9} 126r30 207r30
+67*14 Index{20|4I14} 68r44 69r32
+81b7 Found{boolean} 85m13 90r14
+83i11 Index 84r35
+126r7 Buffer{10R13} 134m13 134r13 136m10 136r10 139r14
+132i11 Index 133r13 136r47
+151i11 Index 152r35 153r20
+162U14 Insert 162b14 163=8 164>8 199l8 199t14 297s10
+163r8 List{20|31R14} 168r12 173r10 174m10 175m10 175r37 181r55 182r28 189r58
+. 190m19 190r48 192m16 193m16 193r31 195m21
+164*8 Item{20|3+14} 175r54 182r51 192r44 195r27
+178b13 Found{boolean} 183m19 188r16
+179*13 Position{20|4I14} 184m19 189r37 192r31
+181i17 Index 182r43 184r31
+189i20 Index 190r34 190r63
+207r7 Buffer{10R13} 213m7 213r7 216m13 216r13 218m10 218r10 220m7 220r7 222r14
+214i11 Index 215r13 218r46
+273i14 Idx 274r28 274r51
+294r7 New_List{20|31R14} 297m18 297r18 300r14
+296i11 Index 297r43
+X 22 ada_lib-strings.ads
+8K17*Strings 21|2r14 2r44 10r44 22|150e20
+X 23 ada_lib-strings-unlimited.ads
+4K25*Unlimited 21|2w22 2r52 10r52 23|210e30
+6R9*String_Type 21|10r62 23|204e14
+53U14*Append 21|134s20 136s17 213s14 216s20 218s17 220s14
+65V13*Coerce{string} 21|139s21 222s21
+

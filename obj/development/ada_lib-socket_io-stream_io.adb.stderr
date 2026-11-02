@@ -1,0 +1,120 @@
+ada_lib-socket_io-stream_io.adb:218:10: error: no candidate interpretations match the actuals:
+ada_lib-socket_io-stream_io.adb:218:10: error: too many arguments in call to "Quote"
+ada_lib-socket_io-stream_io.adb:218:17: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:218:17: error: found a string type
+ada_lib-socket_io-stream_io.adb:218:17: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:144
+ada_lib-socket_io-stream_io.adb:218:17: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:218:17: error: found a string type
+ada_lib-socket_io-stream_io.adb:218:17: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:138
+ada_lib-socket_io-stream_io.adb:218:17: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:218:17: error: found a string type
+ada_lib-socket_io-stream_io.adb:218:17: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:133
+ada_lib-socket_io-stream_io.adb:218:40: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+ada_lib-socket_io-stream_io.adb:218:40: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:218:40: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+ada_lib-socket_io-stream_io.adb:218:40: error: expected type "Standard.String"
+ada_lib-socket_io-stream_io.adb:218:40: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:218:40: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+ada_lib-socket_io-stream_io.adb:218:40: error: expected type "Standard.Character"
+ada_lib-socket_io-stream_io.adb:218:40: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:218:40: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18
+ada_lib-socket_io-stream_io.adb:219:10: error: no candidate interpretations match the actuals:
+ada_lib-socket_io-stream_io.adb:219:10: error: too many arguments in call to "Quote"
+ada_lib-socket_io-stream_io.adb:219:17: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:219:17: error: found a string type
+ada_lib-socket_io-stream_io.adb:219:17: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:144
+ada_lib-socket_io-stream_io.adb:219:17: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:219:17: error: found a string type
+ada_lib-socket_io-stream_io.adb:219:17: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:138
+ada_lib-socket_io-stream_io.adb:219:17: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:219:17: error: found a string type
+ada_lib-socket_io-stream_io.adb:219:17: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:133
+ada_lib-socket_io-stream_io.adb:219:40: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+ada_lib-socket_io-stream_io.adb:219:40: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:219:40: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+ada_lib-socket_io-stream_io.adb:219:40: error: expected type "Standard.String"
+ada_lib-socket_io-stream_io.adb:219:40: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:219:40: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+ada_lib-socket_io-stream_io.adb:219:40: error: expected type "Standard.Character"
+ada_lib-socket_io-stream_io.adb:219:40: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:219:40: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18
+ada_lib-socket_io-stream_io.adb:1273:22: error: no candidate interpretations match the actuals:
+ada_lib-socket_io-stream_io.adb:1273:22: error: too many arguments in call to "Quote"
+ada_lib-socket_io-stream_io.adb:1273:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1273:29: error: found a string type
+ada_lib-socket_io-stream_io.adb:1273:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:144
+ada_lib-socket_io-stream_io.adb:1273:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1273:29: error: found a string type
+ada_lib-socket_io-stream_io.adb:1273:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:138
+ada_lib-socket_io-stream_io.adb:1273:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1273:29: error: found a string type
+ada_lib-socket_io-stream_io.adb:1273:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:133
+ada_lib-socket_io-stream_io.adb:1273:44: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+ada_lib-socket_io-stream_io.adb:1273:44: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1273:44: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+ada_lib-socket_io-stream_io.adb:1273:44: error: expected type "Standard.String"
+ada_lib-socket_io-stream_io.adb:1273:44: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1273:44: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+ada_lib-socket_io-stream_io.adb:1273:44: error: expected type "Standard.Character"
+ada_lib-socket_io-stream_io.adb:1273:44: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1273:44: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18
+ada_lib-socket_io-stream_io.adb:1413:39: error: no candidate interpretations match the actuals:
+ada_lib-socket_io-stream_io.adb:1413:39: error: too many arguments in call to "Quote"
+ada_lib-socket_io-stream_io.adb:1413:46: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1413:46: error: found a string type
+ada_lib-socket_io-stream_io.adb:1413:46: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:144
+ada_lib-socket_io-stream_io.adb:1413:46: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1413:46: error: found a string type
+ada_lib-socket_io-stream_io.adb:1413:46: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:138
+ada_lib-socket_io-stream_io.adb:1413:46: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1413:46: error: found a string type
+ada_lib-socket_io-stream_io.adb:1413:46: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:133
+ada_lib-socket_io-stream_io.adb:1413:61: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+ada_lib-socket_io-stream_io.adb:1413:61: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1413:61: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+ada_lib-socket_io-stream_io.adb:1413:61: error: expected type "Standard.String"
+ada_lib-socket_io-stream_io.adb:1413:61: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1413:61: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+ada_lib-socket_io-stream_io.adb:1413:61: error: expected type "Standard.Character"
+ada_lib-socket_io-stream_io.adb:1413:61: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1413:61: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18
+ada_lib-socket_io-stream_io.adb:1437:22: error: no candidate interpretations match the actuals:
+ada_lib-socket_io-stream_io.adb:1437:22: error: too many arguments in call to "Quote"
+ada_lib-socket_io-stream_io.adb:1437:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1437:29: error: found a string type
+ada_lib-socket_io-stream_io.adb:1437:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:144
+ada_lib-socket_io-stream_io.adb:1437:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1437:29: error: found a string type
+ada_lib-socket_io-stream_io.adb:1437:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:138
+ada_lib-socket_io-stream_io.adb:1437:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1437:29: error: found a string type
+ada_lib-socket_io-stream_io.adb:1437:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:133
+ada_lib-socket_io-stream_io.adb:1437:44: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+ada_lib-socket_io-stream_io.adb:1437:44: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1437:44: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+ada_lib-socket_io-stream_io.adb:1437:44: error: expected type "Standard.String"
+ada_lib-socket_io-stream_io.adb:1437:44: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1437:44: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+ada_lib-socket_io-stream_io.adb:1437:44: error: expected type "Standard.Character"
+ada_lib-socket_io-stream_io.adb:1437:44: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1437:44: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18
+ada_lib-socket_io-stream_io.adb:1461:16: error: no candidate interpretations match the actuals:
+ada_lib-socket_io-stream_io.adb:1461:16: error: too many arguments in call to "Quote"
+ada_lib-socket_io-stream_io.adb:1461:23: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1461:23: error: found a string type
+ada_lib-socket_io-stream_io.adb:1461:23: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:144
+ada_lib-socket_io-stream_io.adb:1461:23: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1461:23: error: found a string type
+ada_lib-socket_io-stream_io.adb:1461:23: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:138
+ada_lib-socket_io-stream_io.adb:1461:23: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-socket_io-stream_io.adb:1461:23: error: found a string type
+ada_lib-socket_io-stream_io.adb:1461:23: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:133
+ada_lib-socket_io-stream_io.adb:1461:59: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+ada_lib-socket_io-stream_io.adb:1461:59: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1461:59: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+ada_lib-socket_io-stream_io.adb:1461:59: error: expected type "Standard.String"
+ada_lib-socket_io-stream_io.adb:1461:59: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1461:59: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+ada_lib-socket_io-stream_io.adb:1461:59: error: expected type "Standard.Character"
+ada_lib-socket_io-stream_io.adb:1461:59: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-socket_io-stream_io.adb:1461:59: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18

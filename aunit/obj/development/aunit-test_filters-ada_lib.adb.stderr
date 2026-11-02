@@ -1,0 +1,12 @@
+aunit-test_filters-ada_lib.adb:3:11: warning: child unit "Ada_Lib" hides compilation unit with the same name [enabled by default]
+aunit-test_filters-ada_lib.adb:20:22: error: no candidate interpretations match the actuals:
+aunit-test_filters-ada_lib.adb:20:22: error: too many arguments in call to "Quote"
+aunit-test_filters-ada_lib.adb:20:51: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+aunit-test_filters-ada_lib.adb:20:51: error: found type "Message_String" defined at aunit.ads:35
+aunit-test_filters-ada_lib.adb:20:51: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+aunit-test_filters-ada_lib.adb:20:51: error: expected type "Standard.String"
+aunit-test_filters-ada_lib.adb:20:51: error: found type "Message_String" defined at aunit.ads:35
+aunit-test_filters-ada_lib.adb:20:51: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+aunit-test_filters-ada_lib.adb:20:51: error: expected type "Standard.Character"
+aunit-test_filters-ada_lib.adb:20:51: error: found type "Message_String" defined at aunit.ads:35
+aunit-test_filters-ada_lib.adb:20:51: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18

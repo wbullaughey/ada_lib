@@ -1,0 +1,10 @@
+dependency:ada_lib=0.1.0-dev=0c5d82b60004150ccbd2bc225711940c4eedbfd1bc499d3f993c66518cf944d4
+dependency:ada_lib_aunit=0.1.0-dev=a43040ec498a30ca6e877fff375b08f1ea52ed54a792eabd1e2167e9950b9213
+dependency:aunit=0.1.0-dev=4a9d07aa9f0b432dc1dc6ac15bd945c10890bb90a5b3f5a8a76fbfb3fb5633ed
+dependency:gnoga=0.1.0-dev=7bb5f19b155b11e8911dc126c45c5446b334fec19a143da8e2f07b55e2c84ffa
+dependency:gnoga_ada_lib=0.1.0-dev=a1d6fe1665029bdee783fc2ffb64d23d57412b397fa2458c8aace1b32d92c7d1
+external:ADA_LIB_TEST_LIB_LIBRARY_TYPE=default
+external:LIBRARY_TYPE=default
+profile:ada_lib_test_lib=RELEASE
+switches:ada_lib_test_lib=-O3,-fdata-sections,-ffunction-sections,-gnatW8,-gnatn
+version:gnat_native=16.1.0

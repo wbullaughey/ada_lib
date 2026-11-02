@@ -1,0 +1,1 @@
+aunit-test_suites-optional.adb:4:11: warning: child unit "Ada_Lib" hides compilation unit with the same name [enabled by default]

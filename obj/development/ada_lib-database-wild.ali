@@ -1,0 +1,467 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTIONS
+RV NO_FINALIZATION
+RV NO_FIXED_POINT
+RV NO_IO
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U ada_lib.database.wild%b  ada_lib-database-wild.adb  58777f03 DE OO PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.database%s	ada_lib-database.adb	ada_lib-database.ali
+W ada_lib.options%s	ada_lib-options.adb	ada_lib-options.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+Z system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.concat_4%s	s-conca4.adb		s-conca4.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.img_int%s	s-imgint.ads		s-imgint.ali
+Z system.return_stack%s	s-retsta.ads		s-retsta.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+
+U ada_lib.database.wild%s  ada_lib-database-wild.ads  7b40b783 DE EE OO PF PK
+W ada%s			ada.ads			ada.ali
+W ada.containers%s	a-contai.ads		a-contai.ali
+W ada.containers.doubly_linked_lists%s
+Z ada.containers.helpers%s  a-conhel.adb	a-conhel.ali
+W ada.containers.stable_sorting%s  a-costso.adb	a-costso.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.finalization%s	a-finali.ads		a-finali.ali
+Z ada.iterator_interfaces%s
+Z ada.streams%s		a-stream.adb		a-stream.ali
+W ada.strings%s		a-string.ads		a-string.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+Z ada.unchecked_deallocation%s
+W ada_lib.database%s	ada_lib-database.adb	ada_lib-database.ali
+Z system%s		system.ads		system.ali
+Z system.assertions%s	s-assert.adb		s-assert.ali
+Z system.exception_table%s  s-exctab.adb	s-exctab.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.put_images%s	s-putima.adb		s-putima.ali
+Z system.return_stack%s	s-retsta.ads		s-retsta.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+Z system.stream_attributes%s  s-stratt.adb	s-stratt.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-assert.ads		20260610194523 ba465f5c ada.assertions%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-contai.ads		20260610194523 61e5e089 ada.containers%s
+D a-cdlili.ads		20260610194523 2b1b8b9d ada.containers.doubly_linked_lists%s
+D a-cdlili.adb		20260610194523 777aaced ada.containers.doubly_linked_lists%b
+D a-conhel.ads		20260610194523 46fe1ce3 ada.containers.helpers%s
+D a-conhel.adb		20260610194523 854d323e ada.containers.helpers%b
+D a-costso.ads		20260610194523 937a171b ada.containers.stable_sorting%s
+D a-costso.adb		20260610194523 d34bf6bb ada.containers.stable_sorting%b
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-iteint.ads		20260610194523 49a8bee2 ada.iterator_interfaces%s
+D a-reatim.ads		20260610194523 d11673fd ada.real_time%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-taside.ads		20260610194523 c0a7c8d8 ada.task_identification%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-database.ads	20260723102505 820af9a7 ada_lib.database%s
+D ada_lib-database-wild.ads  20260723102505 d251c5b9 ada_lib.database.wild%s
+D ada_lib-database-wild.adb  20260723102505 c36d54f8 ada_lib.database.wild%b
+D ada_lib-lock.ads	20261102001338 f6459fa0 ada_lib.lock%s
+D ada_lib-lock_interface.ads  20261102001338 34046def ada_lib.lock_interface%s
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-bounded.ads  20261102001338 f52c5d57 ada_lib.strings.bounded%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-socket.ads		20260610194523 a4cab028 gnat.sockets%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-assert.ads		20260610194523 9c4520c7 system.assertions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-atocou.adb		20260610194523 6fe685de system.atomic_counters%b
+D s-atopri.ads		20260610194523 e19c1d89 system.atomic_primitives%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-conca4.ads		20260610194523 33f85f3e system.concat_4%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imagei.ads		20260610194523 11a376a2 system.image_i%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-imgint.ads		20260610194523 86836590 system.img_int%s
+D s-memory.ads		20260610194523 18949c1a system.memory%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-putaim.ads		20260610194523 0aad9583 system.put_task_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260610194523 eb464a47 system.standard_library%b
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stposu.ads		20260610194523 f8e797ef system.storage_pools.subpools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taprop.ads		20260610194523 6a572f54 system.task_primitives.operations%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-taprob.ads		20260610194523 acd6094d system.tasking.protected_objects%s
+D s-tpoben.ads		20260610194523 60ad3dae system.tasking.protected_objects.entries%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c Z s s [empty ada_lib__database__wild__response_package 70 13 8_4]
+G c Z s s [has_element ada_lib__database__wild__response_package 75 13 8_4]
+G c Z s s [Oeq ada_lib__database__wild__response_package 80 13 8_4]
+G c Z s s [length ada_lib__database__wild__response_package 82 13 8_4]
+G c Z s s [is_empty ada_lib__database__wild__response_package 84 13 8_4]
+G c Z s s [clear ada_lib__database__wild__response_package 86 14 8_4]
+G c Z s s [element ada_lib__database__wild__response_package 88 13 8_4]
+G c Z s s [replace_element ada_lib__database__wild__response_package 90 14 8_4]
+G c Z s s [query_element ada_lib__database__wild__response_package 95 14 8_4]
+G c Z s s [update_element ada_lib__database__wild__response_package 99 14 8_4]
+G c Z s s [constant_reference ada_lib__database__wild__response_package 114 13 8_4]
+G c Z s s [reference ada_lib__database__wild__response_package 119 13 8_4]
+G c Z s s [assign ada_lib__database__wild__response_package 124 14 8_4]
+G c Z s s [copy ada_lib__database__wild__response_package 126 13 8_4]
+G c Z s s [move ada_lib__database__wild__response_package 128 14 8_4]
+G c Z s s [insert ada_lib__database__wild__response_package 132 14 8_4]
+G c Z s s [insert ada_lib__database__wild__response_package 138 14 8_4]
+G c Z s s [insert ada_lib__database__wild__response_package 145 14 8_4]
+G c Z s s [prepend ada_lib__database__wild__response_package 151 14 8_4]
+G c Z s s [append ada_lib__database__wild__response_package 156 14 8_4]
+G c Z s s [append ada_lib__database__wild__response_package 161 14 8_4]
+G c Z s s [delete ada_lib__database__wild__response_package 165 14 8_4]
+G c Z s s [delete_first ada_lib__database__wild__response_package 170 14 8_4]
+G c Z s s [delete_last ada_lib__database__wild__response_package 174 14 8_4]
+G c Z s s [reverse_elements ada_lib__database__wild__response_package 178 14 8_4]
+G c Z s s [iterate ada_lib__database__wild__response_package 180 13 8_4]
+G c Z s s [iterate ada_lib__database__wild__response_package 183 13 8_4]
+G c Z s s [swap ada_lib__database__wild__response_package 186 14 8_4]
+G c Z s s [swap_links ada_lib__database__wild__response_package 190 14 8_4]
+G c Z s s [splice ada_lib__database__wild__response_package 194 14 8_4]
+G c Z s s [splice ada_lib__database__wild__response_package 199 14 8_4]
+G c Z s s [splice ada_lib__database__wild__response_package 205 14 8_4]
+G c Z s s [first ada_lib__database__wild__response_package 210 13 8_4]
+G c Z s s [first_element ada_lib__database__wild__response_package 212 13 8_4]
+G c Z s s [last ada_lib__database__wild__response_package 214 13 8_4]
+G c Z s s [last_element ada_lib__database__wild__response_package 216 13 8_4]
+G c Z s s [next ada_lib__database__wild__response_package 218 13 8_4]
+G c Z s s [next ada_lib__database__wild__response_package 220 14 8_4]
+G c Z s s [previous ada_lib__database__wild__response_package 222 13 8_4]
+G c Z s s [previous ada_lib__database__wild__response_package 224 14 8_4]
+G c Z s s [find ada_lib__database__wild__response_package 226 13 8_4]
+G c Z s s [reverse_find ada_lib__database__wild__response_package 231 13 8_4]
+G c Z s s [contains ada_lib__database__wild__response_package 236 13 8_4]
+G c Z s s [iterate ada_lib__database__wild__response_package 240 14 8_4]
+G c Z s s [reverse_iterate ada_lib__database__wild__response_package 244 14 8_4]
+G c Z s s [adjust ada_lib__database__wild__response_package__implementation 90 28 266_4_8_4]
+G c Z s s [finalize ada_lib__database__wild__response_package__implementation 93 28 266_4_8_4]
+G c Z s s [zero_counts ada_lib__database__wild__response_package__implementation 96 17 266_4_8_4]
+G c Z s s [busy ada_lib__database__wild__response_package__implementation 100 17 266_4_8_4]
+G c Z s s [unbusy ada_lib__database__wild__response_package__implementation 104 17 266_4_8_4]
+G c Z s s [lock ada_lib__database__wild__response_package__implementation 108 17 266_4_8_4]
+G c Z s s [unlock ada_lib__database__wild__response_package__implementation 112 17 266_4_8_4]
+G c Z s s [tc_check ada_lib__database__wild__response_package__implementation 116 17 266_4_8_4]
+G c Z s s [te_check ada_lib__database__wild__response_package__implementation 120 17 266_4_8_4]
+G c Z s s [is_busy ada_lib__database__wild__response_package__implementation 136 16 266_4_8_4]
+G c Z s s [is_locked ada_lib__database__wild__response_package__implementation 140 16 266_4_8_4]
+G c Z s s [initialize ada_lib__database__wild__response_package__implementation 161 28 266_4_8_4]
+G c Z s s [finalize ada_lib__database__wild__response_package__implementation 162 28 266_4_8_4]
+G c Z s s [initialize ada_lib__database__wild__response_package__implementation 167 28 266_4_8_4]
+G c Z s s [finalize ada_lib__database__wild__response_package__implementation 168 28 266_4_8_4]
+G c Z s s [reference_control_typeDA ada_lib__database__wild__response_package__implementation 84 12 266_4_8_4]
+G c Z s s [reference_control_typeDF ada_lib__database__wild__response_package__implementation 84 12 266_4_8_4]
+G c Z s s [reference_control_typeIP ada_lib__database__wild__response_package__implementation 84 12 266_4_8_4]
+G c Z s s [with_busyDF ada_lib__database__wild__response_package__implementation 158 12 266_4_8_4]
+G c Z s s [with_busyIP ada_lib__database__wild__response_package__implementation 158 12 266_4_8_4]
+G c Z s s [with_lockDF ada_lib__database__wild__response_package__implementation 164 12 266_4_8_4]
+G c Z s s [with_lockIP ada_lib__database__wild__response_package__implementation 164 12 266_4_8_4]
+G c Z s s [put_image ada_lib__database__wild__response_package 290 14 8_4]
+G c Z s s [adjust ada_lib__database__wild__response_package 293 25 8_4]
+G c Z s s [read ada_lib__database__wild__response_package 297 14 8_4]
+G c Z s s [write ada_lib__database__wild__response_package 303 14 8_4]
+G c Z s s [read ada_lib__database__wild__response_package 318 14 8_4]
+G c Z s s [write ada_lib__database__wild__response_package 324 14 8_4]
+G c Z s s [write ada_lib__database__wild__response_package 343 14 8_4]
+G c Z s s [read ada_lib__database__wild__response_package 349 14 8_4]
+G c Z s s [write ada_lib__database__wild__response_package 365 14 8_4]
+G c Z s s [read ada_lib__database__wild__response_package 371 14 8_4]
+G c Z s s [pseudo_reference ada_lib__database__wild__response_package 382 13 8_4]
+G c Z s s [get_element_access ada_lib__database__wild__response_package 392 13 8_4]
+G c Z s s [listDA ada_lib__database__wild__response_package 282 9 8_4]
+G c Z s s [listDF ada_lib__database__wild__response_package 282 9 8_4]
+G c Z s s [listIP ada_lib__database__wild__response_package 282 9 8_4]
+G c Z s s [cursorIP ada_lib__database__wild__response_package 312 9 8_4]
+G c Z s s [finalize ada_lib__database__wild__response_package 409 25 8_4]
+G c Z s s [first ada_lib__database__wild__response_package 411 24 8_4]
+G c Z s s [last ada_lib__database__wild__response_package 412 24 8_4]
+G c Z s s [next ada_lib__database__wild__response_package 414 24 8_4]
+G c Z s s [previous ada_lib__database__wild__response_package 418 24 8_4]
+G c Z s s [constant_reference_typeDI ada_lib__database__wild__response_package 333 9 8_4]
+G c Z s s [constant_reference_typeDA ada_lib__database__wild__response_package 333 9 8_4]
+G c Z s s [constant_reference_typeDF ada_lib__database__wild__response_package 333 9 8_4]
+G c Z s s [constant_reference_typeIP ada_lib__database__wild__response_package 333 9 8_4]
+G c Z s s [reference_typeDI ada_lib__database__wild__response_package 355 9 8_4]
+G c Z s s [reference_typeDA ada_lib__database__wild__response_package 355 9 8_4]
+G c Z s s [reference_typeDF ada_lib__database__wild__response_package 355 9 8_4]
+G c Z s s [reference_typeIP ada_lib__database__wild__response_package 355 9 8_4]
+G c Z s s [node_typeDI ada_lib__database__wild__response_package 272 9 8_4]
+G c Z s s [node_typeDF ada_lib__database__wild__response_package 272 9 8_4]
+G c Z s s [node_typeIP ada_lib__database__wild__response_package 272 9 8_4]
+G c Z s s [iteratorDF ada_lib__database__wild__response_package 401 9 8_4]
+G c Z s s [iteratorIP ada_lib__database__wild__response_package 401 9 8_4]
+G c Z s s [free ada_lib__database__wild__response_package 49 14 8_4]
+G c Z s s [insert_internal ada_lib__database__wild__response_package 51 14 8_4]
+G c Z s s [splice_internal ada_lib__database__wild__response_package 56 14 8_4]
+G c Z s s [splice_internal ada_lib__database__wild__response_package 61 14 8_4]
+G c Z s s [vet ada_lib__database__wild__response_package 67 13 8_4]
+G c Z s b [wild_get ada_lib__database__wild 18 13 none]
+G c Z s b [count ada_lib__database__wild 23 13 none]
+G c Z s b [name ada_lib__database__wild 27 13 none]
+G c Z s b [value ada_lib__database__wild 32 13 none]
+G c Z s s [response_typeDA ada_lib__database__wild 11 9 none]
+G c Z s s [response_typeDF ada_lib__database__wild 11 9 none]
+G c Z s s [response_typeIP ada_lib__database__wild 11 9 none]
+G c Z b b [index ada_lib__database__wild 60 13 none]
+G r c none [wild_get ada_lib__database__wild 18 13 none] [log_here ada_lib__trace 150 14 none]
+G r c none [wild_get ada_lib__database__wild 18 13 none] [post ada_lib__database 211 15 none]
+G r c none [wild_get ada_lib__database__wild 18 13 none] [get ada_lib__database 149 14 none]
+G r c none [wild_get ada_lib__database__wild 18 13 none] [log ada_lib__trace 122 14 none]
+G r c none [wild_get ada_lib__database__wild 18 13 none] [parse ada_lib__database 301 13 none]
+G r c none [wild_get ada_lib__database__wild 18 13 none] [to_string ada_lib__database 309 14 none]
+G r c none [name ada_lib__database__wild 27 13 none] [to_string ada_lib__database 309 14 none]
+G r c none [name ada_lib__database__wild 27 13 none] [log ada_lib__trace 122 14 none]
+G r c none [name ada_lib__database__wild 27 13 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [value ada_lib__database__wild 32 13 none] [to_string ada_lib__database 309 14 none]
+G r c none [value ada_lib__database__wild 32 13 none] [log ada_lib__trace 122 14 none]
+G r c none [value ada_lib__database__wild 32 13 none] [coerce ada_lib__strings__unlimited 65 13 none]
+G r c none [index ada_lib__database__wild 60 13 none] [to_string ada_lib__database 309 14 none]
+G r c none [index ada_lib__database__wild 60 13 none] [log ada_lib__trace 122 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 34|1r6 8r36
+X 6 a-contai.ads
+16K13*Containers 28e19 34|1r10 8r40
+22I9*Count_Type<integer>
+X 7 a-cdlili.ads
+47k24*Doubly_Linked_Lists 422e39 34|1w21 8r51
+54R9*List<14|43R9> 34|11r58[8] 13r52[8]
+64R9*Cursor 34|15r44[8]
+75V13*Has_Element{boolean} 35|71s34[34|8]
+82V13*Length{6|22I9} 35|56s32[34|8]
+84V13*Is_Empty{boolean}
+86U14*Clear
+88V13*Element{33|67R10} 35|76s72[34|8] 93s31[34|8] 104s31[34|8]
+90U14*Replace_Element
+99U14*Update_Element
+104R9*Constant_Reference_Type
+109R9*Reference_Type
+114V13*Constant_Reference{104R9[34|8]}
+119V13*Reference{109R9[34|8]}
+124U14*Assign
+128U14*Move
+132U14*Insert
+138U14*Insert
+145U14*Insert
+151U14*Prepend
+156U14*Append
+161U14*Append 35|40s25[34|8]
+165U14*Delete
+170U14*Delete_First
+174U14*Delete_Last
+178U14*Reverse_Elements
+180V13*Iterate{16|32C9[77[34|8]]}
+183V13*Iterate{16|32C9[77[34|8]]}
+186U14*Swap
+190U14*Swap_Links
+194U14*Splice
+199U14*Splice
+205U14*Splice
+210V13*First{64R9[34|8]} 35|67s51[34|8]
+212V13*First_Element{33|67R10}
+214V13*Last{64R9[34|8]}
+216V13*Last_Element{33|67R10}
+218V13*Next{64R9[34|8]} 35|80s37[34|8]
+226V13*Find{64R9[34|8]}
+231V13*Reverse_Find{64R9[34|8]}
+236V13*Contains{boolean}
+240U14*Iterate
+244U14*Reverse_Iterate
+269R9 Node_Type
+270P9 Node_Access(269R9[34|8])
+290U14 Put_Image
+293U25 Adjust<14|47p14>
+295U25 Finalize=295:68<14|48p14>
+297U14 Read
+303U14 Write
+X 8 a-cdlili.adb
+699V22 Next{7|270P9} 11|61i24
+700U23 Set_Next 11|62i25[34|8]
+702U23 Set_Prev 11|63i25
+704V23 "<"{boolean} 11|64i25
+706U23 Update_Container 11|66i25
+X 14 a-finali.ads
+46U14*Initialize<64|48p14>
+X 16 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[7|77]>
+32C9*Reversible_Iterator<32R9[7|77[34|8]]>
+32h9*Reversible_Iterator<24R9[7|77[34|8]]>
+X 32 ada_lib.ads
+6K9*Ada_Lib 36e12 34|3r9 37r5 35|1r6 2r6 2r25 4r14 107r5
+X 33 ada_lib-database.ads
+14K17*Database 32|6k9 33|362e21 34|3r17 37r13 35|4r22 107r13
+39r7*Name{41|6R9} 35|93r70
+44R10*Name_Value_Type 34|9r7 35|36r45
+68r7*Value{41|6R9} 35|104r70
+93R10*Database_Type<14|50R9> 351e15 34|19r43 35|11r43
+108V15*"="{boolean} 34|9r25
+149V14*Get{string} 35|25R64
+211U15*Post 35|21R7
+301V13*Parse{67R10} 35|36s64
+309V14*To_String{string} 35|39s61 76s89
+X 34 ada_lib-database-wild.ads
+3K26*Wild 33|14k17 34|37l22 37e26 35|4b31 107l22 107t26
+5X4*Failed
+6X4*Not_Found 35|72r19
+8K12*Response_Package[7|47] 11r41 13r35 15r27 35|71r17 76r55 80r20 93r14
+. 104r14
+11R9*Response_Type<7|54R9[8]> 14|46P14 34|11e79 18p13 21r13 23p13 24r41 27p13
+. 28r41 32p13 33r41 35|13r13 16r36 51r32 61r32 87r32 98r32
+13P9*Response_Access(7|54R9[8])
+15R12*Cursor_Type{7|64R9[8]} 35|63r13 67r27
+18V13*Wild_Get{11R9} 19=7 20>7 35|10b13 47l8 47t16
+19c7 Database<33|93R10> 35|11b7 21m13 25m55 25r55
+20a7 Pattern{string} 35|12b7 19r28 21r23
+23V13*Count{natural} 24>7 35|50b13 57l8 57t13
+24r7 Response{11R9} 35|51b7 56r23
+27V13*Name{string} 28>7 29>7 35|86b13 94l8 94t12
+28r7 Response{11R9} 35|87b7 93r47
+29i7 Positition{positive} 35|88b7 93r57
+32V13*Value{string} 33>7 34>7 35|97b13 105l8 105t13
+33r7 Response{11R9} 35|98b7 104r47
+34i7 Positition{positive} 35|99b7 104r57
+X 35 ada_lib-database-wild.adb
+6o4 Timeout{duration} 25r69
+7b4 Trace=7:56{boolean} 28r18 31r21 39r21 76r18
+16r7 Response{34|11R9} 40m16 40r16 46r14
+25a13 Line{string} 28r49 30r16 36r71
+36r16 Name_Value{33|67R10} 39r50 40r33
+60V13 Index{34|15R12} 60b13 61>7 62>7 83l8 83t13 93s40 104s40
+61r7 Response{34|11R9} 67r42
+62i7 Index{positive} 72r52 75r21
+66i7 Count{natural} 75r13 76r37 81m10 81r19
+67r7 Cursor{34|15R12} 71r47 76r81 77r20 80m10 80r43
+X 37 ada_lib-lock_interface.ads
+5h9*Lock_Interface
+X 38 ada_lib-options.ads
+6K17*Options 35|1w14 7r31 38|536e20
+361K12*Ada_Lib_Database 35|7r39 38|372e24
+371b7*Wild_Trace{boolean} 35|7r56
+X 41 ada_lib-strings-unlimited.ads
+65V13*Coerce{string} 35|93s75 104s76
+X 42 ada_lib-trace.ads
+14K17*Trace 35|2w14 2r33 42|381e18
+114V13*Here=115:43{string} 35|28s25 31s28 39s28 76s25
+117V13*Who=118:43{string} 35|28s31 31s34 39s34 76s31
+122U14*Log 35|28s13 31s16 39s16 76s13
+150U14*Log_Here 35|19s7
+X 50 system.ads
+67M9*Address
+X 68 s-memory.ads
+51V13*Alloc{50|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{50|67M9} 103i<c,__gnat_realloc>22
+X 81 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 83 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

@@ -1,0 +1,5 @@
+ada_lib-options-program.adb:170:22: error: "Get_Ada_Lib_Constant_Nested_Options" not declared in "Verification"
+ada_lib-options-program.adb:194:22: error: "Get_Ada_Lib_Constant_Nested_Options" not declared in "Verification"
+ada_lib-options-program.adb:206:20: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"
+ada_lib-options-program.adb:221:37: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"
+ada_lib-options-program.adb:571:46: error: "Get_Ada_Lib_Constant_Program_Options" not declared in "Verification"

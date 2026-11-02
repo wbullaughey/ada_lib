@@ -1,0 +1,190 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DIRECT_BOOLEAN_OPERATORS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_FLOATING_POINT
+RV NO_IMPLEMENTATION_ASPECT_SPECIFICATIONS
+RV NO_IMPLEMENTATION_ATTRIBUTES
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.standard_deviation%b  ada_lib-standard_deviation.adb  31757344 DE NE OO PK GE
+W ada%s			ada.ads			ada.ali
+W ada.exceptions%s	a-except.adb		a-except.ali
+W ada.numerics%s	a-numeri.ads		a-numeri.ali
+Z ada.numerics.aux_float%s  a-nuaufl.ads	a-nuaufl.ali
+Z ada.numerics.aux_generic_float%s
+Z ada.numerics.aux_long_float%s  a-nalofl.ads	a-nalofl.ali
+Z ada.numerics.aux_long_long_float%s  a-nallfl.ads  a-nallfl.ali
+Z ada.numerics.aux_short_float%s  a-nashfl.ads	a-nashfl.ali
+W ada.numerics.generic_elementary_functions%s
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+
+U ada_lib.standard_deviation%s  ada_lib-standard_deviation.ads  f89f6232 BN DE EE NE OO PK GE
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-numeri.ads		20260610194523 84bea7a3 ada.numerics%s
+D a-nuaufl.ads		20260610194523 020cac40 ada.numerics.aux_float%s
+D a-nagefl.ads		20260610194523 53f456a7 ada.numerics.aux_generic_float%s
+D a-naliop.ads		20260610194523 6b421e5f ada.numerics.aux_linker_options%s
+D a-nalofl.ads		20260610194523 6d8e51a4 ada.numerics.aux_long_float%s
+D a-nallfl.ads		20260610194523 3b439099 ada.numerics.aux_long_long_float%s
+D a-nashfl.ads		20260610194523 b54ed4fb ada.numerics.aux_short_float%s
+D a-ngelfu.ads		20260610194523 324808ac ada.numerics.generic_elementary_functions%s
+D a-ngelfu.adb		20260610194523 9e32f62a ada.numerics.generic_elementary_functions%b
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-standard_deviation.ads  20260723102505 2beb561d ada_lib.standard_deviation%s
+D ada_lib-standard_deviation.adb  20260723102505 d213008d ada_lib.standard_deviation%b
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-fatflt.ads		20260610194523 11beb392 system.fat_flt%s
+D s-fatgen.ads		20260610194523 d28c6cfe system.fat_gen%s
+D s-fatlfl.ads		20260610194523 378cba9f system.fat_lflt%s
+D s-fatllf.ads		20260610194523 4d5c1475 system.fat_llf%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c Z s b [standard_deviation ada_lib 5 17 none]
+X 1 ada.ads
+18K9*Ada 22e8 33|2r6 3r6 8r41 68r10 69r13 118r10 119r13
+X 5 a-except.ads
+44K13*Exceptions 309e19 33|2w10 68r14 69r17 118r14 119r17
+62V13*Exception_Name{string} 33|69s28 119s28
+80U14*Raise_Exception 33|68s25 118s25
+X 8 a-numeri.ads
+20K13*Numerics 36e17 33|3r10 8r45
+X 15 a-ngelfu.ads
+39k22*Generic_Elementary_Functions 236e46 33|3w19 8r54
+53V13 Sqrt{long_float} 33|108s52[8]
+X 30 ada_lib.ads
+6K9*Ada_Lib 36e12 32|5r9 36r5 33|4r6 4r24 6r14 123r5
+X 32 ada_lib-standard_deviation.ads
+3F14 Data_Type 14r66 22r18 26r18 33|15r32 47r13 60r14 76r13 108r20
+5k17*Standard_Deviation 30|6k9 32|3z14 30E14 36l13 36e31 33|6b22 123l13 123t31
+7X9*Failed 33|68r42 118r42
+8X9*No_Data 33|57r16 83r19
+10R14*Calculate_Type 13r66 17r66 21r66 25r66 30c14 34e19 33|14r37 31r35 46r35
+. 75r35
+12U19*Add_Value 13=17 14>17 33|13b14 27l8 27t17
+13r17 Calculate{10R14} 33|14b7 19m7 19r26 20m7 20r24 21m7 21r28 23r49 24r26
+14*17 Value{3F14} 33|15b7 20r51 21r59 21r79 23r28
+16V18*Count{natural} 17>17 33|30b13 42l8 42t13
+17r17 Calculate{10R14} 33|31b7 37r30 37r61 38r26 41r14
+20V18*Mean{3F14} 21>17 33|45b13 71l8 71t12
+21r17 Calculate{10R14} 33|46b7 52r30 52r61 53r26 56r10 60r25 60r53
+24V18*Result{3F14} 25>17 33|74b13 121l8 121t14
+25r17 Calculate{10R14} 33|75b7 80r12 95r28 95r60 96r29 96r57 100r33 100r64
+. 101r29
+31i17 Count{natural} 33|19m17 19r36 37r40 41r24 52r40 56r20 60r63 80r22 95r70
+. 96r67 100r43
+32f17 Sum{long_float} 33|20m17 20r34 23r59 37r71 52r71 60r35 96r39 100r74
+33f17 Squares{long_float} 33|21m17 21r38 24r36 38r36 53r36 95r38 101r39
+X 33 ada_lib-standard_deviation.adb
+8K12 Elementary_Functions[15|39] 108r31
+10b4 Trace{boolean} 22r10 36r10 51r10 64r13 99r13 114r13
+63r12 Fault{5|53R9} 65r30 69r44
+94f10 Distance{long_float} 102r31 105r13 108r58
+113r12 Fault{5|53R9} 115r38 119r44
+X 36 ada_lib-trace.ads
+14K17*Trace 33|4w14 4r32 36|381e18
+150U14*Log_Here 33|23s10 37s10 52s10 100s13
+275U14*Trace_Exception 33|65s13
+287U14*Trace_Message_Exception 33|115s13
+X 68 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+

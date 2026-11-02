@@ -1,0 +1,77 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.set_memory%b	ada_lib-set_memory.adb	8621d9a4 DE NE OO SU
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W system%s		system.ads		system.ali
+W system.storage_elements%s  s-stoele.ads	s-stoele.ali
+
+U ada_lib.set_memory%s	ada_lib-set_memory.ads	878f9f82 DE EE NE OO SU
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W system%s		system.ads		system.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-set_memory.ads  20260723102505 de9ab16e ada_lib.set_memory%s
+D ada_lib-set_memory.adb  20260723102505 9465bc22 ada_lib.set_memory%b
+D system.ads		20260610194523 8a611ac3 system%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+G a e
+G c Z s b [set_memory ada_lib 3 19 none]
+X 4 ada_lib.ads
+6K9*Ada_Lib 36e12 5|3r11 6|3r11 18r5
+X 5 ada_lib-set_memory.ads
+3U19*Set_Memory 4|6k9 5|4>9 5>9 6>9 6|3b19 18l13 18t23
+4m9 Address{7|67M9} 6|4b9 12r32
+5i9 Bits{natural} 6|5b9 10r82
+6i9 Value{natural} 6|6b9 16r76
+X 6 ada_lib-set_memory.adb
+8a9 Buffer{10|67A9} 12m13 12r13 15r22 16m17
+15i13 Index<long_integer> 16r25
+15l35 loop 17e17
+X 7 system.ads
+37K9*System 5|1w6 4r66 6|1r6 4r66 8r59 9r73 10r89 11r81 16r35 7|173e11
+67M9*Address 5|4r73 6|4r73
+71N4*Storage_Unit 6|10r96 11r88
+X 10 s-stoele.ads
+43K16*Storage_Elements 6|1w13 8r66 9r80 16r42 10|104e28
+54I9*Storage_Offset<long_integer> 6|9r97
+60M9*Storage_Element 6|16r59
+67A9*Storage_Array(60M9)<54I9> 6|8r83
+

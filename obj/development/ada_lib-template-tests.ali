@@ -1,0 +1,444 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P SS ZX
+
+RN
+RV NO_ALLOCATORS
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_EXCEPTION_HANDLERS
+RV NO_EXCEPTION_PROPAGATION
+RV NO_EXCEPTIONS
+RV NO_IO
+RV NO_LOCAL_ALLOCATORS
+RV NO_NESTED_FINALIZATION
+RV NO_SECONDARY_STACK
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_DEFAULT_INITIALIZATION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+RV NO_ELABORATION_CODE
+
+U ada_lib.template.tests%b  ada_lib-template-tests.adb  f5f4f338 DE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.directories%s	a-direct.adb		a-direct.ali
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.text_io%s		a-textio.adb		a-textio.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.options%s	ada_lib-options.adb	ada_lib-options.ali
+W ada_lib.options.program%s  ada_lib-options-program.adb  ada_lib-options-program.ali
+W ada_lib.string_quote%s  ada_lib-string_quote.adb  ada_lib-string_quote.ali
+W ada_lib.template%s	ada_lib-template.adb	ada_lib-template.ali
+W ada_lib.template.compile%s  ada_lib-template-compile.adb  ada_lib-template-compile.ali
+W ada_lib.template.parameters%s  ada_lib-template-parameters.adb  ada_lib-template-parameters.ali
+W ada_lib.trace%s	ada_lib-trace.adb	ada_lib-trace.ali
+W aunit%s		aunit.adb		aunit.ali
+W aunit.assertions%s	aunit-assertions.adb	aunit-assertions.ali
+Z system%s		system.ads		system.ali
+Z system.concat_2%s	s-conca2.adb		s-conca2.ali
+Z system.concat_3%s	s-conca3.adb		s-conca3.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.secondary_stack%s  s-secsta.adb	s-secsta.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+Z system.standard_library%s  s-stalib.adb	s-stalib.ali
+Z system.storage_elements%s  s-stoele.ads	s-stoele.ali
+Z system.storage_pools%s  s-stopoo.adb		s-stopoo.ali
+Z system.storage_pools.subpools%s  s-stposu.adb	s-stposu.ali
+
+U ada_lib.template.tests%s  ada_lib-template-tests.ads  a9806f42 DE EE OO PF PK
+Z ada.exceptions%s	a-except.adb		a-except.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+Z ada.tags%s		a-tags.adb		a-tags.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+W ada_lib.template%s	ada_lib-template.adb	ada_lib-template.ali
+W ada_lib.unit_test%s	ada_lib-unit_test.adb	ada_lib-unit_test.ali
+W ada_lib.unit_test.test_cases%s  ada_lib-unit_test-test_cases.adb  ada_lib-unit_test-test_cases.ali
+W aunit%s		aunit.adb		aunit.ali
+W aunit.test_cases%s	aunit-test_cases.adb	aunit-test_cases.ali
+W aunit.test_suites%s	aunit-test_suites.adb	aunit-test_suites.ali
+Z system%s		system.ads		system.ali
+Z system.finalization_primitives%s  s-finpri.adb  s-finpri.ali
+Z system.pool_global%s	s-pooglo.adb		s-pooglo.ali
+Z system.soft_links%s	s-soflin.adb		s-soflin.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-charac.ads		20260610194523 2d3ec45b ada.characters%s
+D a-chlat1.ads		20260610194523 e0d72e76 ada.characters.latin_1%s
+D a-contai.ads		20260610194523 61e5e089 ada.containers%s
+D a-cohata.ads		20260610194523 bea783e3 ada.containers.hash_tables%s
+D a-conhel.ads		20260610194523 46fe1ce3 ada.containers.helpers%s
+D a-cihama.ads		20260610194523 e9fd232a ada.containers.indefinite_hashed_maps%s
+D a-coinve.ads		20260610194523 2d0a9a0e ada.containers.indefinite_vectors%s
+D a-convec.ads		20260610194523 cb0f314a ada.containers.vectors%s
+D a-direct.ads		20260610194523 467e87a1 ada.directories%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-finali.ads		20260610194523 099c16e4 ada.finalization%s
+D a-ioexce.ads		20260610194523 40018c65 ada.io_exceptions%s
+D a-iteint.ads		20260610194523 49a8bee2 ada.iterator_interfaces%s
+D a-numeri.ads		20260610194523 84bea7a3 ada.numerics%s
+D a-nudira.ads		20260610194523 b8afcc59 ada.numerics.discrete_random%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-strfix.ads		20260610194523 8648dedb ada.strings.fixed%s
+D a-strhas.ads		20260610194523 e06866e7 ada.strings.hash%s
+D a-strmap.ads		20260610194523 f7e6ca10 ada.strings.maps%s
+D a-stmaco.ads		20260610194523 4b1f2a0b ada.strings.maps.constants%s
+D a-strsea.ads		20260610194523 18c3c634 ada.strings.search%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-strunb.ads		20260610194523 8d6ccba7 ada.strings.unbounded%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-textio.ads		20260610194523 34ef47de ada.text_io%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D a-uncdea.ads		20260610194523 c3a8ac65 ada.unchecked_deallocation%s
+D ada_containers.ads	20260723102521 11329e00 ada_containers%s
+D ada_containers-aunit_lists.ads  20260723102521 d9ebc89a ada_containers.aunit_lists%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-options.ads	20261102001348 351714c5 ada_lib.options%s
+D ada_lib-options-program.ads  20260830123934 ae99a562 ada_lib.options.program%s
+D ada_lib-options-unit_test.ads  20260905134246 a115a91c ada_lib.options.unit_test%s
+D ada_lib-options-verification.ads  20261102001338 f32a6468 ada_lib.options.verification%s
+D ada_lib-socket_io.ads	20261102001338 02735b93 ada_lib.socket_io%s
+D ada_lib-string_quote.ads  20261102001348 65875485 ada_lib.string_quote%s
+D ada_lib-strings.ads	20261102001348 4ee89ae6 ada_lib.strings%s
+D ada_lib-strings-unlimited.ads  20261102001348 20dec1a1 ada_lib.strings.unlimited%s
+D ada_lib-template.ads	20260723102505 fa67677d ada_lib.template%s
+D ada_lib-template-compile.ads  20260723102505 8ae68a11 ada_lib.template.compile%s
+D ada_lib-template-generic_parameter.ads  20260723102505 bb18dc3d ada_lib.template.generic_parameter%s
+D ada_lib-template-parameters.ads  20260723102505 8a888a17 ada_lib.template.parameters%s
+D ada_lib-template-tests.ads  20260723102505 d0edb310 ada_lib.template.tests%s
+D ada_lib-template-tests.adb  20260830123934 dc426081 ada_lib.template.tests%b
+D ada_lib-trace.ads	20261102001348 7c5cfa87 ada_lib.trace%s
+D ada_lib-trace_options_package.ads  20261102001348 9cc45b34 ada_lib.trace_options_package%s
+D ada_lib-unit_test.ads	20260723102505 5236c4a1 ada_lib.unit_test%s
+D ada_lib-unit_test-test_cases.ads  20260723102505 6cc7fe13 ada_lib.unit_test.test_cases%s
+D aunit.ads		20260723102521 73235ba5 aunit%s
+D aunit-assertions.ads	20260723102521 3ce6ebb0 aunit.assertions%s
+D aunit-options.ads	20260723102521 6e5a02a6 aunit.options%s
+D aunit-simple_test_cases.ads  20260723102521 4111c32f aunit.simple_test_cases%s
+D aunit-test_cases.ads	20260723102521 6b2f5875 aunit.test_cases%s
+D aunit-test_filters.ads  20260723102521 e8abe84b aunit.test_filters%s
+D aunit-test_filters-ada_lib.ads  20260723102505 2b6a65bb aunit.test_filters.ada_lib%s
+D aunit-test_results.ads  20260723102521 171847c9 aunit.test_results%s
+D aunit-test_suites.ads	20260723102521 84e21d49 aunit.test_suites%s
+D aunit-tests.ads	20260723102521 1da11d49 aunit.tests%s
+D aunit-time_measure.ads  20260723102521 a8b9fbfb aunit.time_measure%s
+D gnat.ads		20260610194523 b5988c27 gnat%s
+D g-socket.ads		20260610194523 a4cab028 gnat.sockets%s
+D g-souinf.ads		20260610194523 470146ee gnat.source_info%s
+D gnoga.ads		20260723102521 94d48fab gnoga%s
+D gnoga-gui.ads		20260723102521 4fc9271e gnoga.gui%s
+D gnoga-gui-base.ads	20260723102521 8fa2efec gnoga.gui.base%s
+D gnoga-gui-document.ads  20260723102521 32801771 gnoga.gui.document%s
+D gnoga-gui-element.ads	20260723102521 93bd39fa gnoga.gui.element%s
+D gnoga-gui-location.ads  20260723102521 ca5576d7 gnoga.gui.location%s
+D gnoga-gui-window.ads	20260723102521 9a66dfec gnoga.gui.window%s
+D gnoga-types.ads	20260723102521 9591e1a8 gnoga.types%s
+D gnoga-types-colors.ads  20260723102521 8e053145 gnoga.types.colors%s
+D gnoga_ada_lib.ads	20260830123934 244c2271 gnoga_ada_lib%s
+D hex_io.ads		20261102001348 204a233e hex_io%s
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D i-c.ads		20260610194523 dbdd3be7 interfaces.c%s
+D i-cstrea.ads		20260610194523 ffd01b9d interfaces.c_streams%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-atacco.ads		20260610194523 5868e3ba system.address_to_access_conversions%s
+D s-atocou.ads		20260610194523 dc18efc3 system.atomic_counters%s
+D s-c_time.ads		20260610194523 e502d0c0 system.c_time%s
+D s-conca2.ads		20260610194523 b5fb73f7 system.concat_2%s
+D s-conca3.ads		20260610194523 8a7a19a2 system.concat_3%s
+D s-crtl.ads		20260610194523 823b6536 system.crtl%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-ficobl.ads		20260610194523 dc5161d4 system.file_control_block%s
+D s-finpri.ads		20260610194523 5970d55a system.finalization_primitives%s
+D s-finroo.ads		20260610194523 0a7c3ed4 system.finalization_root%s
+D s-imgcha.ads		20260610194523 9c3458e7 system.img_char%s
+D s-memory.ads		20260610194523 18949c1a system.memory%s
+D s-multip.ads		20260610194523 38ac9f73 system.multiprocessors%s
+D s-oscons.ads		20260626180535 42ad9981 system.os_constants%s
+D s-osinte.ads		20260610194523 6d01fcda system.os_interface%s
+D s-oslock.ads		20260610194523 bcc789d2 system.os_locks%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-pooglo.ads		20260610194523 91708d21 system.pool_global%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-rannum.ads		20260610194523 95815eca system.random_numbers%s
+D s-retsta.ads		20260610194523 0f6b06cb system.return_stack%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stausa.ads		20260610194523 f470ae2d system.stack_usage%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stalib.adb		20260610194523 eb464a47 system.standard_library%b
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-stopoo.ads		20260610194523 45459446 system.storage_pools%s
+D s-stposu.ads		20260610194523 f8e797ef system.storage_pools.subpools%s
+D s-stratt.ads		20260610194523 80b8dafb system.stream_attributes%s
+D s-string.ads		20260610194523 582aac7d system.strings%s
+D s-ststop.ads		20260610194523 c569db7c system.strings.stream_ops%s
+D s-tasinf.ads		20260610194523 801abd01 system.task_info%s
+D s-taspri.ads		20260610194523 4fd5ef41 system.task_primitives%s
+D s-taskin.ads		20260610194523 e3b5765b system.tasking%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+D s-wchcon.ads		20260610194523 d9032363 system.wch_con%s
+D s-wchstw.ads		20260610194523 2d112c01 system.wch_stw%s
+G a e
+G c Z s b [name ada_lib__template__tests 13 13 none]
+G c Z s b [register_tests ada_lib__template__tests 16 14 none]
+G c Z s b [test_simple_template ada_lib__template__tests 18 14 none]
+G c Z s b [test_simple_variable_template ada_lib__template__tests 21 14 none]
+G c Z s b [test_expression_template ada_lib__template__tests 24 14 none]
+G c Z s b [test_if_expression_template ada_lib__template__tests 27 14 none]
+G c Z s b [suite ada_lib__template__tests 30 13 none]
+G c Z s s [test_typeDF ada_lib__template__tests 9 9 none]
+G c Z s s [test_typeDI ada_lib__template__tests 9 9 none]
+G c Z s s [test_typeIP ada_lib__template__tests 9 9 none]
+G c Z b b [tester ada_lib__template__tests 20 14 none]
+G r c none [name ada_lib__template__tests 13 13 none] [format aunit 43 13 none]
+G r c none [register_tests ada_lib__template__tests 16 14 none] [format aunit 43 13 none]
+G r c none [register_tests ada_lib__template__tests 16 14 none] [add_routine ada_lib__unit_test__test_cases 89 14 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [log_in ada_lib__trace 169 14 none]
+G r s template_type [test_simple_template ada_lib__template__tests 18 14 none] [template_typeIP ada_lib__template__compile 23 9 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [load ada_lib__template__compile 17 13 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [load ada_lib__template__parameters 17 13 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [compile ada_lib__template__compile 9 13 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [get_constant_nested_program_options ada_lib__options__program 164 13 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [trace_message_exception ada_lib__trace 287 14 none]
+G r c none [test_simple_template ada_lib__template__tests 18 14 none] [assert aunit__assertions 48 14 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [log_in ada_lib__trace 169 14 none]
+G r s template_type [test_simple_variable_template ada_lib__template__tests 21 14 none] [template_typeIP ada_lib__template__compile 23 9 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [load ada_lib__template__compile 17 13 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [load ada_lib__template__parameters 17 13 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [compile ada_lib__template__compile 9 13 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [get_constant_nested_program_options ada_lib__options__program 164 13 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [trace_message_exception ada_lib__trace 287 14 none]
+G r c none [test_simple_variable_template ada_lib__template__tests 21 14 none] [assert aunit__assertions 48 14 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [log_in ada_lib__trace 169 14 none]
+G r s template_type [test_expression_template ada_lib__template__tests 24 14 none] [template_typeIP ada_lib__template__compile 23 9 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [load ada_lib__template__compile 17 13 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [load ada_lib__template__parameters 17 13 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [compile ada_lib__template__compile 9 13 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [get_constant_nested_program_options ada_lib__options__program 164 13 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [trace_message_exception ada_lib__trace 287 14 none]
+G r c none [test_expression_template ada_lib__template__tests 24 14 none] [assert aunit__assertions 48 14 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [log_in ada_lib__trace 169 14 none]
+G r s template_type [test_if_expression_template ada_lib__template__tests 27 14 none] [template_typeIP ada_lib__template__compile 23 9 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [load ada_lib__template__compile 17 13 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [load ada_lib__template__parameters 17 13 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [compile ada_lib__template__compile 9 13 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [get_constant_nested_program_options ada_lib__options__program 164 13 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [trace_message_exception ada_lib__trace 287 14 none]
+G r c none [test_if_expression_template ada_lib__template__tests 27 14 none] [assert aunit__assertions 48 14 none]
+G r s test_suite [suite ada_lib__template__tests 30 13 none] [test_suiteIP aunit__test_suites 85 9 none]
+G r s test_case_type [suite ada_lib__template__tests 30 13 none] [test_case_typeIP ada_lib__unit_test__test_cases 71 9 none]
+G r k test_case_type [suite ada_lib__template__tests 30 13 none] [test_case_typeDF ada_lib__unit_test__test_cases 71 9 none]
+G r c none [suite ada_lib__template__tests 30 13 none] [suite ada_lib__unit_test 69 16 none]
+G r c none [suite ada_lib__template__tests 30 13 none] [add_test aunit__test_suites 50 14 none]
+G r k test_case_type [test_typeDF ada_lib__template__tests 9 9 none] [test_case_typeDF ada_lib__unit_test__test_cases 71 9 none]
+G r s test_case_type [test_typeIP ada_lib__template__tests 9 9 none] [test_case_typeIP ada_lib__unit_test__test_cases 71 9 none]
+G r s template_type [tester ada_lib__template__tests 20 14 none] [template_typeIP ada_lib__template__compile 23 9 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [load ada_lib__template__compile 17 13 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [load ada_lib__template__parameters 17 13 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [compile ada_lib__template__compile 9 13 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [get_constant_nested_program_options ada_lib__options__program 164 13 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [quote ada_lib__string_quote 23 13 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [log_in ada_lib__trace 169 14 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [log_out ada_lib__trace 182 14 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [trace_message_exception ada_lib__trace 287 14 none]
+G r c none [tester ada_lib__template__tests 20 14 none] [assert aunit__assertions 48 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 48|1r6 2r6 2r22 88r38 103r38 118r38 133r38
+X 11 a-direct.ads
+76K13*Directories 524e20 48|1w10 88r42 103r42 118r42 133r42
+82V13*Current_Directory{string} 48|88s54 103s54 118s54 133s54
+X 15 a-iteint.ads
+24h9 Forward_Iterator
+32h9 Reversible_Iterator<24R9[9|84]>
+X 29 a-textio.ads
+58K13*Text_IO 785e16 48|2w10 2r26
+565U14*Put_Line 48|54s10 55s10 56s10
+X 33 ada_containers-aunit_lists.ads
+53R9*Cursor
+X 34 ada_lib.ads
+6K9*Ada_Lib 36e12 47|2r6 5r9 9r26 32r5 48|4r6 6r6 6r32 8r6 9r6 10r6 10r25
+. 13r14 33r21 34r40 36r30 37r41 181r7 186r5
+X 35 ada_lib-options.ads
+6K17*Options 536e20 48|4r14 46r24 48r16
+212h9*Abstract_Runtime_Options_Type
+X 36 ada_lib-options-program.ads
+8K25*Program 257e28 48|4w22 46r32 48r24
+18b7*Verbose{boolean} 48|53r33
+24P9*Nested_Program_Options_Constant_Class_Access(10R9) 48|47r19
+164V13*Get_Constant_Nested_Program_Options{24P9} 48|48s32
+X 39 ada_lib-socket_io.ads
+61h9*Socket_Interface
+X 40 ada_lib-string_quote.ads
+4K17*String_Quote 43e25 48|6w14 6r40
+23V13*Quote{string} 48|50s27 51s10 52s10 69s42 70s25 87s27 88s10 102s27 103s10
+. 117s27 118s10 132s27 133s10
+X 43 ada_lib-template.ads
+5K17*Template 34|6k9 43|546e21 47|5r17 32r13 48|8r14 9r14 13r22 33r29 34r48
+. 36r38 37r49 186r13
+8X4*Failed 48|64r19
+12X4*Not_Found 48|68r19
+97h9*Parameter_Interface
+128P9*Named_Parameter_Class_Access(125R9)
+491b6*Trace_Test{boolean} 48|50r15 58r16 87r15 90r16 102r15 105r16 117r15
+. 120r16 132r15 135r16
+X 44 ada_lib-template-compile.ads
+3K26*Compile 27e29 48|8w23 33r38 34r57
+7R9*Template_Type 25e14 48|33r46
+9V13*Compile{string} 48|39s49
+17V13*Load{string} 48|34s65
+X 46 ada_lib-template-parameters.ads
+7K26*Parameters 487e32 48|9w23 36r47 37r58
+9A9*Parameter_Array(43|128P9)<integer> 48|37r22
+17V13*Load{9A9} 48|38s25
+X 47 ada_lib-template-tests.ads
+5K26*Tests 43|5k17 47|32l22 32e27 48|13b31 186l22 186t27
+7a4*Suite_Name{string} 48|145r28 181r32
+9R9*Test_Type<52|71R9> 9e86 10r31 13P13 13r26 16P14 16r44 48|140r26 150r44
+. 178r64 52|26p16 35p17 40P17 44p17 48p16 54p16 81p14 89P14 95P14 98p14 104p14
+. 111p14 121p14 128p14 54|101p14 104p14 107p13 113p13 57|58p14 61p14 93P14
+. 101P14 105P13
+10P9*Test_Access(9R9) 48|178r45
+13V13*Name{53|35P9}<56|47p13> 13>19 48|140b13 146l8 146t12
+13r19 Test{9R9} 48|140b19 141r25
+16U14*Register_Tests<57|55p14> 16=30 48|150b14 170l8 170t22
+16r30 Test{9R9} 48|150b30 154m7 154r7 158m7 158r7
+18U14*Test_Simple_Template 19=7 48|79b14 91l8 91t28 155r28
+19c7 Test<57|41R9> 48|80b7 81r28
+21U14*Test_Simple_Variable_Template 22=7 48|94b14 106l8 106t37 159r28
+22c7 Test<57|41R9> 48|95b7 96r28
+24U14*Test_Expression_Template 25=7 48|109b14 121l8 121t32
+25c7 Test<57|41R9> 48|110b7 111r28
+27U14*Test_If_Expression_Template 28=7 48|124b14 136l8 136t35
+28c7 Test<57|41R9> 48|125b7 126r28
+30V13*Suite{61|44P9} 48|173b13 184l8 184t13
+X 48 ada_lib-template-tests.adb
+17a4 Global_Path{string} 24r49 25r49
+20U14 Tester 20b14 21>7 76l8 76t14 89s7 104s7 119s7 134s7
+21a7 Path{string} 24r63 25r63
+24a7 Full_Source_Path=24:61{string} 35r22 50r44 69r81 70r64
+25a7 Full_Parameter_Path=25:68{string} 38r31 51r31
+33r7 Template{44|7R9} 39m40 39r40
+34a7 Raw{string} 39r58 52r31
+36a7 Parameters{46|9A9} 40r22
+39a7 Processed{string} 55r20
+45p7 Nested_Program_Options{36|24P9} 53r10
+64r12 Fault{12|53R9} 65r35
+68r12 Fault{12|53R9} 69r35
+72r12 Fault{12|53R9} 73r35
+84a7 Path{string} 87r42 89r15
+99a7 Path{string} 102r42 104r15
+114a7 Path{string} 117r42 119r15
+129a7 Path{string} 132r42 134r15
+176p7 Test_Suite{61|44P9} 182r7 183r14
+178p7 Tests{47|10P9} 182r28
+X 49 ada_lib-trace.ads
+14K17*Trace 48|10w14 10r33 49|381e18
+169U14*Log_In 48|50s7 87s7 102s7 117s7 132s7
+182U14*Log_Out 48|58s7 90s7 105s7 120s7 135s7
+287U14*Trace_Message_Exception 48|65s10 69s10 73s10
+X 51 ada_lib-unit_test.ads
+6K17*Unit_Test 47|2r14 9r34 48|181r15 51|85e22
+69U16*Suite 48|181s25
+X 52 ada_lib-unit_test-test_cases.ads
+10K27*Test_Cases 47|2w24 9r44 52|138e33
+26V16*Did_Set_Up_Fail{boolean}
+35U17*Set_Up_Failed
+40U17*Tear_Down<56|60p14>
+44U17*Tear_Down_Failed
+48V16*Verify_Set_Up{boolean}
+54V16*Verify_Tear_Down{boolean}
+71H9*Test_Case_Type<24R12> 47|9r55 52|77e14
+81U14*Add_Optional_Routine
+89U14*Add_Routine<57|53p14> 48|154s12 158s12
+95U14*Set_Up<31p17>
+98U14*Set_Up_Exception
+104U14*Set_Up_Message_Exception
+111U14*Set_Up_Failure
+121U14*Tear_Down_Exception
+128U14*Tear_Down_Failure
+X 53 aunit.ads
+33K9*AUnit 47|1r6 3r6 13r44 19r43 22r43 25r43 28r43 30r26 48|11r6 11r28 61r12
+. 80r43 95r43 110r43 125r43 140r44 145r14 154r25 156r28 158r25 160r28 173r26
+. 176r45 177r41 53|48e10
+35P9*Message_String(string) 47|13r50 48|140r50
+43V13*Format{35P9} 48|145s20 156s34 160s34
+X 54 aunit-assertions.ads
+44K15*Assertions 48|11w12 11r34 61r18 54|161e21
+48U14*Assert 48|66s10 70s10 74s10
+92X4*Assertion_Error 48|61r29
+101U14*Init_Test
+104U14*Clear_Failures
+107V13*Has_Failures{boolean}
+110R9*Failure_Iter<33|53R9[151]>
+113V13*First_Failure{110R9}
+X 57 aunit-test_cases.ads
+39K15*Test_Cases 47|1w12 19r49 22r49 25r49 28r49 48|80r49 95r49 110r49 125r49
+. 154r31 158r31 57|125e21
+41H9*Test_Case<56|44R9> 47|19r60 22r60 25r60 28r60 48|80r60 95r60 110r60
+. 125r60 57|123e14
+45P9*Test_Routine
+47R9*Routine_Spec 48|154r42 158r42 57|50e14
+48p7*Routine{45P9} 48|155m10 159m10
+49p7*Routine_Name{53|35P9} 48|156m10 160m10
+58U14*Set_Up_Case
+61U14*Tear_Down_Case
+93U14*Run<56|67p14>
+101U14*Run_Test<56|53p14>
+105V13*Routine_Name{53|35P9}<56|50p13>
+X 61 aunit-test_suites.ads
+41K15*Test_Suites 47|3w12 30r32 48|173r32 176r51 177r47 61|89e22
+43R9*Test_Suite<62|38R9> 48|177r59 61|87e14
+44P9*Access_Test_Suite(43R9) 47|30r44 48|173r44 176r63
+50U14*Add_Test 48|182s18
+X 81 system.ads
+67M9*Address
+X 93 s-memory.ads
+51V13*Alloc{81|67M9} 101i<c,__gnat_malloc>22
+66U14*Free 102i<c,__gnat_free>22
+74V13*Realloc{81|67M9} 103i<c,__gnat_realloc>22
+X 106 s-stausa.ads
+206U14*Initialize 207i<c,__gnat_stack_usage_initialize>22
+265U14*Output_Results 269i<c,__gnat_stack_usage_output_results>22
+X 108 s-stalib.adb
+87U14 Break_Start 88i<c,__gnat_break_start>22
+

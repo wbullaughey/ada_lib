@@ -1,0 +1,99 @@
+V "GNAT Lib v16"
+A -gnatA
+A -gnatwa
+A -gnat2022
+A -g
+A -gnata
+A -gnatn
+A -gnatw.X
+A -gnatwa
+A -gnatwl
+A -gnatVa
+A -gnatyA
+A -gnatyB
+A -gnaty-
+A -gnatyd
+A -gnatye
+A -gnatyf
+A -gnatyp
+A -gnatyS
+A -gnatyx
+A -gnatwJ
+A -gnatE
+A -mmacosx-version-min=14.0
+A -mcpu=apple-m1
+A -mlittle-endian
+A -mabi=lp64
+A -fPIC
+P ZX
+
+RN
+RV NO_CALENDAR
+RV NO_DELAY
+RV NO_DISPATCH
+RV NO_DISPATCHING_CALLS
+RV NO_IMPLICIT_CONDITIONALS
+RV NO_STANDARD_STORAGE_POOLS
+RV NO_UNCHECKED_CONVERSION
+RV NO_DYNAMIC_SIZED_OBJECTS
+RV NO_IMPLEMENTATION_PRAGMAS
+
+U ada_lib.net%b		ada_lib-net.adb		63184b83 DE NE OO PK
+W ada%s			ada.ads			ada.ali
+Z ada.strings.text_buffers%s  a-sttebu.adb	a-sttebu.ali
+W ada.unchecked_conversion%s
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+
+U ada_lib.net%s		ada_lib-net.ads		c7dace77 DE EE NE OO PK
+W ada%s			ada.ads			ada.ali
+W ada.streams%s		a-stream.adb		a-stream.ali
+W ada_lib%s		ada_lib.adb		ada_lib.ali
+
+D ada.ads		20260610194523 76789da1 ada%s
+D a-calend.ads		20260610194523 bf7f3cc9 ada.calendar%s
+D a-except.ads		20260610194523 8699d7ff ada.exceptions%s
+D a-stream.ads		20260610194523 cb01a8f8 ada.streams%s
+D a-string.ads		20260610194523 90ac6797 ada.strings%s
+D a-sttebu.ads		20260610194523 f1ad67a2 ada.strings.text_buffers%s
+D a-stuten.ads		20260610194523 c6ced0ae ada.strings.utf_encoding%s
+D a-tags.ads		20260610194523 2dbf449c ada.tags%s
+D a-unccon.ads		20260610194523 0e9b276f ada.unchecked_conversion%s
+D ada_lib.ads		20261102001348 d374342f ada_lib%s
+D ada_lib-net.ads	20260723102505 dfaf52a0 ada_lib.net%s
+D ada_lib-net.adb	20260723102505 b22c3e4c ada_lib.net%b
+D interfac.ads		20260610194523 9111f9c1 interfaces%s
+D system.ads		20260610194523 8a611ac3 system%s
+D s-exctab.ads		20260610194523 91bef6ef system.exception_table%s
+D s-parame.ads		20260610194523 a1aeab5c system.parameters%s
+D s-putima.ads		20260610194523 1b989439 system.put_images%s
+D s-secsta.ads		20260610194523 578279f5 system.secondary_stack%s
+D s-soflin.ads		20260610194523 5d88fdea system.soft_links%s
+D s-stache.ads		20260610194523 0b81c1fe system.stack_checking%s
+D s-stalib.ads		20260610194523 1c9580f6 system.standard_library%s
+D s-stoele.ads		20260610194523 ccded4e8 system.storage_elements%s
+D s-traent.ads		20260610194523 c81cbf8c system.traceback_entries%s
+D s-unstyp.ads		20260610194523 fa2a7f59 system.unsigned_types%s
+G a e
+G c Z s b [message_write ada_lib__net 13 14 none]
+X 1 ada.ads
+18K9*Ada 22e8 11|1r6 14r37 12|30r6 35r66 38r42 40r25 42r17
+X 4 a-stream.ads
+36K13*Streams 90e16 11|1w10 14r41 12|35r70 38r46 42r21
+39H9*Root_Stream_Type 70e64 11|14r49 12|35r78
+42M9*Stream_Element
+54A9*Stream_Element_Array(42M9)<44I9> 12|38r54
+63x14*Write 12|42R29
+X 9 a-unccon.ads
+23v14*Unchecked_Conversion 12|30w10 40r29
+X 10 ada_lib.ads
+6K9*Ada_Lib 36e12 11|3r9 19r5 12|32r14 46r5
+X 11 ada_lib-net.ads
+3K17*Net 10|6k9 11|19l13 19e16 12|32b22 46l13 46t16
+11A9*Message<string>(character)<integer> 15r34 17r8 12|36r66 40r51
+13U14*Message_Write 14^8 15>8 17r26 12|34b19 43l13 43t26
+14p8 Stream(4|39R9) 12|35b18 42r36
+15a8 Item{11A9} 12|36b18 38r81 42r56
+X 12 ada_lib-net.adb
+38A25 Message_Array{4|54A9}<4|44I9> 40r60
+39V26 To_SEA[9|23]{4|54A9} 42s48
+

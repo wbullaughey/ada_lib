@@ -1,0 +1,20 @@
+ada_lib-command_line_iterator-tests.adb:430:22: error: no candidate interpretations match the actuals:
+ada_lib-command_line_iterator-tests.adb:430:22: error: too many arguments in call to "Quote"
+ada_lib-command_line_iterator-tests.adb:430:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-command_line_iterator-tests.adb:430:29: error: found a string type
+ada_lib-command_line_iterator-tests.adb:430:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:144
+ada_lib-command_line_iterator-tests.adb:430:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-command_line_iterator-tests.adb:430:29: error: found a string type
+ada_lib-command_line_iterator-tests.adb:430:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:138
+ada_lib-command_line_iterator-tests.adb:430:29: error: expected private type "String_Type" defined at ada_lib-strings-unlimited.ads:6
+ada_lib-command_line_iterator-tests.adb:430:29: error: found a string type
+ada_lib-command_line_iterator-tests.adb:430:29: error:   ==> in call to "Quote" at ada_lib-strings-unlimited.ads:133
+ada_lib-command_line_iterator-tests.adb:430:42: error: expected private type "Ada.Strings.Unbounded.Unbounded_String"
+ada_lib-command_line_iterator-tests.adb:430:42: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-command_line_iterator-tests.adb:430:42: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:38
+ada_lib-command_line_iterator-tests.adb:430:42: error: expected type "Standard.String"
+ada_lib-command_line_iterator-tests.adb:430:42: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-command_line_iterator-tests.adb:430:42: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:23
+ada_lib-command_line_iterator-tests.adb:430:42: error: expected type "Standard.Character"
+ada_lib-command_line_iterator-tests.adb:430:42: error: found type "String_Constant_Access" defined at ada_lib-strings.ads:16
+ada_lib-command_line_iterator-tests.adb:430:42: error:   ==> in call to "Quote" at ada_lib-string_quote.ads:18
