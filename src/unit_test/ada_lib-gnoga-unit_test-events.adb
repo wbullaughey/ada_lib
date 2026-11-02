@@ -197,7 +197,7 @@ package body Ada_Lib.GNOGA.Unit_Test.Events is
 --    Options  : constant Ada_Lib.Options.Verification.
 --                   Verification_Program_Options_Constant_Class_Access :=
 --                Ada_Lib.Options.Verification.
---                   Get_Ada_Lib_Constant_Program_Options;
+--                   Get_Ada_Lib_Read_Only_Program_Options;
 --    Aunit_Program_Options
 --             : Ada_Lib.Options.AUnit_Lib.
 --                   Aunit_Program_Options_Constant_Class_Access :=
@@ -265,7 +265,7 @@ package body Ada_Lib.GNOGA.Unit_Test.Events is
 --    Program_Options
 --          : constant Options.Program.Program_Options_Constant_Class_Access :=
 --             Options.Program.Program_Options_Constant_Class_Access (
---                Options.Verification.Get_Ada_Lib_Constant_Program_Options);
+--                Options.Verification.Get_Ada_Lib_Read_Only_Program_Options);
       Nested_Program_Options
             : constant Options.Program.
                   Nested_Program_Options_Constant_Class_Access :=
@@ -303,7 +303,7 @@ package body Ada_Lib.GNOGA.Unit_Test.Events is
 --    Options  : constant Ada_Lib.Options.Verification.
 --                   Verification_Program_Options_Constant_Class_Access :=
 --                Ada_Lib.Options.Verification.
---                   Get_Ada_Lib_Constant_Program_Options;
+--                   Get_Ada_Lib_Read_Only_Program_Options;
 --    Aunit_Program_Options
 --             : Ada_Lib.Options.AUnit_Lib.
 --                   Aunit_Program_Options_Constant_Class_Access :=
@@ -401,7 +401,7 @@ package body Ada_Lib.GNOGA.Unit_Test.Events is
 --    Options  : constant Ada_Lib.Options.Verification.
 --                   Verification_Program_Options_Constant_Class_Access :=
 --                Ada_Lib.Options.Verification.
---                   Get_Ada_Lib_Constant_Program_Options;
+--                   Get_Ada_Lib_Read_Only_Program_Options;
 --    Aunit_Program_Options
 --             : Ada_Lib.Options.AUnit_Lib.
 --                   Aunit_Program_Options_Constant_Class_Access renames
@@ -514,7 +514,7 @@ exception
 --    Options  : constant Ada_Lib.Options.Verification.
 --                   Verification_Program_Options_Constant_Class_Access :=
 --                Ada_Lib.Options.Verification.
---                   Get_Ada_Lib_Constant_Program_Options;
+--                   Get_Ada_Lib_Read_Only_Program_Options;
 --    Aunit_Program_Options
 --             : Ada_Lib.Options.AUnit_Lib.
 --                   Aunit_Program_Options_Constant_Class_Access renames

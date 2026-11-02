@@ -79,6 +79,10 @@ package Ada_Lib.Options.Unit_Test is
    ) return Ada_Lib_Unit_Test_Nested_Options_Constant_Class_Access
    with pre => Verification.Have_Ada_Lib_Verification_Options;
 
+   function Has_Camera (
+     Options                     : in     Ada_Lib_Unit_Test_Nested_Options_Type
+   ) return Boolean;
+
    overriding
    function Image (
      Options                     : in     Ada_Lib_Unit_Test_Nested_Options_Type

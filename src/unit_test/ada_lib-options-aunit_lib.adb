@@ -121,7 +121,7 @@ package body Ada_Lib.Options.AUnit_Lib is
    begin
       Log_Here (Trace_Conversions, "from " & From);
       return Aunit_Program_Options_Constant_Class_Access (
-         Verification.Get_Ada_Lib_Constant_Program_Options (From));
+         Verification.Get_Ada_Lib_Read_Only_Program_Options (From));
    end Get_Constant_AUnit_Options;
 
    -------------------------------------------------------------------------

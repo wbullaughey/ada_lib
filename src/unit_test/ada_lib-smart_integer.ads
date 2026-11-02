@@ -1,5 +1,7 @@
 with Ada_Lib.Smart_Pointer;
-with  Ada_Lib.Smart_Object_Helper;
+with Ada_Lib.Smart_Object_Helper;
+
+pragma Elaborate_All (Ada_Lib.Smart_Pointer);
 
 package Ada_Lib.Smart_Integer is
 

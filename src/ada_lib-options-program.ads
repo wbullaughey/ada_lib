@@ -152,7 +152,8 @@ package Ada_Lib.Options.Program is
    with Pre => Verification.Have_Ada_Lib_Verification_Options;
 
    function Get_Constant_Nested_Program_Options (
-      Options  : in     Program_Options_Type
+      Options                    : in     Program_Options_Type;
+      From                       : in     String := Options_Here
    ) return Nested_Program_Options_Constant_Class_Access
    with Pre    => Verification.Have_Ada_Lib_Nested_Verification_Options;
 
@@ -236,9 +237,9 @@ package Ada_Lib.Options.Program is
    return Options.Argument_Array_Constant_Access
    with Pre    => Has_Command_Parameters;
 
-   function Has_Camera
-   return Boolean
-   with Pre    => Verification.Have_Ada_Lib_Verification_Options;
+-- function Has_Camera
+-- return Boolean
+-- with Pre    => Verification.Have_Ada_Lib_Verification_Options;
 
    function Has_Command_Parameters
    return Boolean;

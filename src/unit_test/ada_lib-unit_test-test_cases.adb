@@ -1,7 +1,8 @@
 with Ada.Environment_Variables;
 with Ada.Text_IO; use Ada.Text_IO;
-with Ada_Lib.Options.Program;
+--with Ada_Lib.Options.Program;
 with Ada_Lib.Options.AUnit_Lib;
+--with Ada_Lib.Options.Unit_Test;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.Trace;
 
@@ -20,7 +21,13 @@ package body Ada_Lib.Unit_Test.Test_Cases is
       Needs_Camera         : in     Boolean) is
    ----------------------------------------------------------------------------
 
-      Has_Camera  : constant Boolean := Ada_Lib.Options.Program.Has_Camera;
+      Options  : constant Ada_Lib.Options.Unit_Test.
+                     Ada_Lib_Unit_Test_Nested_Options_Constant_Class_Access :=
+                  Ada_Lib.Options.Unit_Test.
+                     Ada_Lib_Unit_Test_Nested_Options_Constant_Class_Access (
+                        Ada_Lib.Options.Verification.
+                           Get_Ada_Lib_Read_Only_Nested_Options);
+      Has_Camera  : constant Boolean := Options.Have_Camera;
 
    begin
       Log_Here (Debug, "needs camera " & Needs_Camera'img &
@@ -43,7 +50,7 @@ package body Ada_Lib.Unit_Test.Test_Cases is
       Options  : constant Ada_Lib.Options.Verification.
                      Verification_Program_Options_Constant_Class_Access :=
                   Ada_Lib.Options.Verification.
-                     Get_Ada_Lib_Constant_Program_Options;
+                     Get_Ada_Lib_Read_Only_Program_Options;
    begin
       Log_In (Debug, Quote ("routine", Val.Routine_Name.all));
 --       " mode " & Options.Mode'img);
@@ -80,7 +87,7 @@ package body Ada_Lib.Unit_Test.Test_Cases is
                Ada_Lib.Options.AUnit_Lib.
                      Aunit_Program_Options_Constant_Class_Access (
                   Ada_Lib.Options.Verification.
-                     Get_Ada_Lib_Constant_Program_Options).Nested_Unit_Test_Options;
+                     Get_Ada_Lib_Read_Only_Program_Options).Nested_Unit_Test_Options;
    begin
       Log_In (Debug or Trace_Set_Up_Tear_Down, "Random_Seed_Mode " &
          Options.Random_Seed_Mode'img);

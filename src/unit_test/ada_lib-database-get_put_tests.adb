@@ -461,7 +461,7 @@ package body Ada_Lib.Database.Get_Put_Tests is
                   Ada_Lib.Options.
                      AUnit_Lib.Aunit_Program_Options_Constant_Class_Access (
                         Ada_Lib.Options.Verification.
-                           Get_Ada_Lib_Constant_Program_Options).all;
+                           Get_Ada_Lib_Read_Only_Program_Options).all;
       Listing_Suites
                : constant Boolean := Options.Nested_Unit_Test_Options.Mode /=
                                        Ada_Lib.Options.Run_Tests;

@@ -400,7 +400,11 @@ package body Ada_Lib.Trace is
       Put (
          Enable      => Enable,
          Context     => Raise_Exception,
-         Text        => Message & LF,
+         Text        => (if Message'length = 0 then
+                           "raising exception at " & Where &
+                           " by " & Who
+                        else
+                           Message & LF),
          Where       => Where,
          Who         => Who);
    end Log_Exception;
@@ -590,6 +594,21 @@ package body Ada_Lib.Trace is
          raise Recursive_Failure with "not logged in from " & Where & " by " & Who;
       end if;
    end Log_Out_Checked;
+
+   -------------------------------------------------------------------
+   function Log_Pre_Post (
+      Result   : in     Boolean;
+      Enable   : in     Boolean;
+      Message  : in     String := "";
+      Where    : in     String := GNAT.Source_Info.Source_Location;
+      Who      : in     String := GNAT.Source_Info.Enclosing_Entity
+   ) return Boolean is
+   -------------------------------------------------------------------
+
+   begin
+      return Log_Here (Result, Trace_Pre_Post (Result, Enable, True),
+         Message, Where, Who);
+   end Log_Pre_Post;
 
    -------------------------------------------------------------------
    -- aborts after printing message
@@ -1137,7 +1156,9 @@ package body Ada_Lib.Trace is
       -------------------------------------------------------------------
 
       begin
+         pragma Warnings (Off, "possible unprotected access*");
          Task_Pointer := Tasks (Task_Index)'unchecked_access;
+         pragma Warnings (On, "possible unprotected access*");
       end Get_Task;
 
       -------------------------------------------------------------------

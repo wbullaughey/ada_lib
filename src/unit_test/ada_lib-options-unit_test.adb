@@ -93,6 +93,16 @@ package body Ada_Lib.Options.Unit_Test is
       return Aunit_Program_Options.Nested_Unit_Test_Options'unchecked_access;
    end Get_Readonly_Ada_Lib_Unit_Test_Nested_Options;
 
+   ------------------------------------------------------------
+   function Has_Camera (
+     Options                     : in     Ada_Lib_Unit_Test_Nested_Options_Type
+   ) return Boolean is
+   ------------------------------------------------------------
+
+   begin
+      return Options.Have_Camera;
+   end Has_Camera;
+
 -- ----------------------------------------------------------------------------
 -- function Have_Unit_Test_Options
 -- return Boolean is

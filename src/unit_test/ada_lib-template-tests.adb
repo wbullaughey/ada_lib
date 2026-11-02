@@ -29,7 +29,7 @@ package body Ada_Lib.Template.Tests is
 --                   Ada_Lib.Options.
 --                      AUnit_Lib.Aunit_Program_Options_Constant_Class_Access (
 --                         Ada_Lib.Options.Verification.
---                            Get_Ada_Lib_Constant_Program_Options).all;
+--                            Get_Ada_Lib_Read_Only_Program_Options).all;
       Template    : Ada_Lib.Template.Compile.Template_Type;
       Raw         : constant String := Ada_Lib.Template.Compile.Load (
                      Full_Source_Path);
@@ -41,7 +41,7 @@ package body Ada_Lib.Template.Tests is
 --    Program_Options
 --          : constant Options.Program.Program_Options_Constant_Class_Access :=
 --             Options.Program.Program_Options_Constant_Class_Access (
---                Options.Verification.Get_Ada_Lib_Constant_Program_Options);
+--                Options.Verification.Get_Ada_Lib_Read_Only_Program_Options);
       Nested_Program_Options
             : constant Options.Program.
                   Nested_Program_Options_Constant_Class_Access :=

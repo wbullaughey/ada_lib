@@ -10,14 +10,17 @@ package body AUnit.Test_Filters.Ada_lib is
    -----------------------------------------------------------
    overriding
    function Is_Active (
-      Filter                     : in     Ada_Lib_Filter;
-      Test      : AUnit.Tests.Test'Class) return Boolean is
+      Filter               : in     Ada_Lib_Filter;
+      Test                 : AUnit.Tests.Test'Class) return Boolean is
    -----------------------------------------------------------
 
       Test_Name            : constant String := AUnit.Simple_Test_Cases.Name (
                               AUnit.Simple_Test_Cases.Test_Case'Class (Test)).all;
    begin
-      Log_In (Debug, Quote ("filter name ", Filter.Name));
+      Log_In (Debug, Quote ("filter name ", (if Filter.Name = Null then
+            "no name"
+         else
+            Filter.Name.all)));
       if Filter.Name /= Null then
          declare
             Result         : constant Boolean := Test_Name = Filter.Name.all;

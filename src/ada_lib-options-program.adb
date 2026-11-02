@@ -3,10 +3,10 @@ with Ada.Exceptions;
 with Ada.Text_IO;use Ada.Text_IO;
 with Ada_Lib.Command_Line_Iterator;
 with Ada_Lib.Help;
-with Ada_Lib.Options.AUnit_Lib;
+--with Ada_Lib.Options.AUnit_Lib;
 --with Ada_Lib.Options.Create;
 with Ada_Lib.Options.Runstring;
-with Ada_Lib.Options.Unit_Test;
+--with Ada_Lib.Options.Unit_Test;
 with Ada_Lib.OS;
 --with Ada_Lib.Specifications;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
@@ -160,14 +160,15 @@ package body Ada_Lib.Options.Program is
 
    ----------------------------------------------------------------------------
    function Get_Constant_Nested_Program_Options (
-      Options  : in     Program_Options_Type
+      Options                    : in     Program_Options_Type;
+      From                       : in     String := Options_Here
    ) return Nested_Program_Options_Constant_Class_Access is
    ----------------------------------------------------------------------------
 
    begin
-      Log_Here (Trace_Conversions);
+      Log_Here (Trace_Conversions, "from " & From);
       return Nested_Program_Options_Constant_Class_Access (
-         Verification.Get_Ada_Lib_Constant_Nested_Options);
+         Verification.Get_Ada_Lib_Read_Only_Nested_Options);
    end Get_Constant_Nested_Program_Options;
 
  ----------------------------------------------------------------------------
@@ -191,7 +192,7 @@ package body Ada_Lib.Options.Program is
    begin
       Log_Here (Trace_Conversions, "from " & From);
       return Nested_Program_Options_Constant_Class_Access (
-         Verification.Get_Ada_Lib_Constant_Nested_Options);
+         Verification.Get_Ada_Lib_Read_Only_Nested_Options);
    end Get_Constant_Nested_Program_Options;
 
  ----------------------------------------------------------------------------
@@ -203,43 +204,43 @@ package body Ada_Lib.Options.Program is
  begin
     Log_Here (Trace_Conversions, "from " & From);
     return Program_Options_Constant_Class_Access (
-       Verification.Get_Ada_Lib_Constant_Program_Options (From));
+       Verification.Get_Ada_Lib_Read_Only_Program_Options (From));
  end Get_Constant_Program_Options;
 
-   -------------------------------------------------------------------------
-   function Has_Camera
-   return Boolean is
-   -------------------------------------------------------------------------
-
-      Trace_Log   : constant Boolean := Debug or Trace_Pre_Post_Conditions
-                     or Trace_Pre_Post_False;
-   begin
-      Log_In (Trace_Log);
-      declare
-         Options  : constant Verification.
-                     Verification_Program_Options_Constant_Class_Access :=
-                        Verification.Get_Ada_Lib_Constant_Program_Options;
-      begin
-         Tag_History (Trace_Log, "options", Options.all'tag);
-
-         declare
-            Nested_Options
-               : Unit_Test.Ada_Lib_Unit_Test_Nested_Options_Type renames
-                  AUnit_Lib.Aunit_Program_Options_Constant_Class_Access (
-                     Options).Nested_Unit_Test_Options;
-            Result   : constant Boolean := Nested_Options.Have_Camera;
-
-         begin
-            return Log_Out (Result, Trace_Pre_Post (Result, Debug));
-         end;
-      end;
-
-   exception
-      when Fault: others =>
-         Trace_Exception (Trace_Log, Fault);
-         raise;
-
-   end Has_Camera;
+-- -------------------------------------------------------------------------
+-- function Has_Camera
+-- return Boolean is
+-- -------------------------------------------------------------------------
+--
+--    Trace_Log   : constant Boolean := Debug or Trace_Pre_Post_Conditions
+--                   or Trace_Pre_Post_False;
+-- begin
+--    Log_In (Trace_Log);
+--    declare
+--       Options  : constant Verification.
+--                   Verification_Program_Options_Constant_Class_Access :=
+--                      Verification.Get_Ada_Lib_Read_Only_Program_Options;
+--    begin
+--       Tag_History (Trace_Log, "options", Options.all'tag);
+--
+--       declare
+--          Nested_Options
+--             : Ada_Lib.Options.Unit_Test.Ada_Lib_Unit_Test_Nested_Options_Type
+--                renames AUnit_Lib.Aunit_Program_Options_Constant_Class_Access (
+--                   Options).Nested_Unit_Test_Options;
+--          Result   : constant Boolean := Nested_Options.Have_Camera;
+--
+--       begin
+--          return Log_Out (Result, Trace_Pre_Post (Result, Debug));
+--       end;
+--    end;
+--
+-- exception
+--    when Fault: others =>
+--       Trace_Exception (Trace_Log, Fault);
+--       raise;
+--
+-- end Has_Camera;
 
    ----------------------------------------------------------------------------
    function Has_Command_Parameters
@@ -459,7 +460,7 @@ return false;
 --    exception
 --       when Fault: others =>
 --          Trace_Exception (Debug or Trace_Options, Fault);
---          Verification.Get_Ada_Lib_Constant_Nested_Options.Display_Help (
+--          Verification.Get_Ada_Lib_Read_Only_Program_Options.Display_Help (
 --             Ada.Exceptions.Exception_Message (Fault));
 --    end;
 --
@@ -515,7 +516,7 @@ return false;
          when Fault: others =>
             Trace_Exception (Debug or Trace_Options, Fault);
             raise;
---          Verification.Get_Ada_Lib_Constant_Program_Options.Display_Help (
+--          Verification.Get_Ada_Lib_Read_Only_Program_Options.Display_Help (
 --             Ada.Exceptions.Exception_Message (Fault));
       end;
 
@@ -568,7 +569,7 @@ return false;
                         Program_Options
                            : constant Verification.
                               Verification_Program_Options_Constant_Class_Access :=
-                                 Verification.Get_Ada_Lib_Constant_Program_Options;
+                                 Verification.Get_Ada_Lib_Read_Only_Program_Options;
                      begin
                         Tag_history (Log_It,
                            "Program_Options", Program_Options.all'tag);

@@ -287,7 +287,7 @@ not_implemented;
                   renames Ada_Lib.Options.AUnit_Lib.
                      Aunit_Program_Options_Constant_Class_Access (
                         Ada_Lib.Options.Verification.
-                           Get_Ada_Lib_Constant_Program_Options).all;
+                           Get_Ada_Lib_Read_Only_Program_Options).all;
    begin
       return Options.Database_Options.Which_Host;
    end Which_Host;

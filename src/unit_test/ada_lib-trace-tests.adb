@@ -238,7 +238,7 @@ package body Ada_Lib.Trace.Tests is
                   Program_Options_Constant_Class_Access := Options.Program.
                      Program_Options_Constant_Class_Access (
                         Options.Verification.
-                           Get_Ada_Lib_Constant_Program_Options);
+                           Get_Ada_Lib_Read_Only_Program_Options);
 
          begin
             Log_Here (Debug_Test, "Exception_Test " & Exception_Test'img &

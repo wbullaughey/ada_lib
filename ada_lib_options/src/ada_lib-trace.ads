@@ -209,6 +209,14 @@ package Ada_Lib.Trace is
       Who      : in     String := GNAT.Source_Info.Enclosing_Entity
    ) return Boolean;
 
+   function Log_Pre_Post (
+      Result   : in     Boolean;
+      Enable   : in     Boolean;
+      Message  : in     String := "";
+      Where    : in     String := GNAT.Source_Info.Source_Location;
+      Who      : in     String := GNAT.Source_Info.Enclosing_Entity
+   ) return Boolean;
+
    -- aborts after printing message
    procedure Not_Implemented (
       Why         : in     String := "";

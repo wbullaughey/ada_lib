@@ -1,4 +1,4 @@
-with Ada_Lib.Help;
+--with Ada_Lib.Help;
 with Ada_Lib.Options.Nested;
 
 package Ada_Lib.Trace.Options is
