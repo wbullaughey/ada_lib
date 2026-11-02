@@ -1,7 +1,0 @@
-dependency:aunit=0.1.0-dev=4a9d07aa9f0b432dc1dc6ac15bd945c10890bb90a5b3f5a8a76fbfb3fb5633ed
-dependency:gnatcoll_minimal=26.0.0=777cdb68d10566ae68be0fe9ddab945dcac7542f0e4c8620ba10e3136058e1df
-external:ADA_LIB_AUNIT_LIBRARY_TYPE=default
-external:LIBRARY_TYPE=default
-profile:ada_lib_aunit=RELEASE
-switches:ada_lib_aunit=-O3,-fdata-sections,-ffunction-sections,-gnatW8,-gnatn
-version:gnat_native=16.1.0
