@@ -2,7 +2,7 @@ source ~/.zshrc
 export WHICH=$1
 export PROGRAM=$2
 export NO_WARNINGS=$3
-export TRACE=1
+export TRACE=FALSE
 pwd
 # WHICH values
 #   all     - build everything (help_tests, driver unit tests, applications)

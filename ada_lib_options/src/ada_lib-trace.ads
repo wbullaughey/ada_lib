@@ -60,6 +60,8 @@ package Ada_Lib.Trace is
          Ada_Lib.Trace_Options_Package.Pause_Flag;
    Test_Condition                : Boolean  renames
          Ada_Lib.Trace_Options_Package.Test_Condition;
+   Trace_Configuration           : Boolean  renames
+         Ada_Lib.Trace_Options_Package.Trace_Configuration;
    Trace_Conversions             : Boolean  renames
          Ada_Lib.Trace_Options_Package.Trace_Conversions;
    Trace_Errors                  : Boolean  renames

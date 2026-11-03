@@ -3,34 +3,38 @@ with AUnit.Assertions; use AUnit.Assertions;
 with AUnit.Test_Cases;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.Trace; use Ada_Lib.Trace;
+with Ada_Lib.Trace_Options_Package;
 with GNAT.OS_Lib;
 
 package body Ada_Lib.Configuration.Tests is
 
    procedure Test_Configuration (
-      Test                       : in out AUnit.Test_Cases.Test_Case'class);
+      Test              : in out AUnit.Test_Cases.Test_Case'class);
 
    procedure Update_New_Configuration (
-      Test                       : in out AUnit.Test_Cases.Test_Case'class);
+      Test              : in out AUnit.Test_Cases.Test_Case'class);
 
    procedure Update_Same_Configuration (
-      Test                       : in out AUnit.Test_Cases.Test_Case'class);
+      Test              : in out AUnit.Test_Cases.Test_Case'class);
 
-   Debug                         : Boolean := False;
-   Root_Path                     : constant String := "tests/data/";
-   Default_Configuration_Path    : constant String := Root_Path &
-                                                      "configuration.cfg";
-   New_Configuration_Path        : constant String := "new_configuration.cfg";
-   New_Name                      : constant String := "new_configuration_name";
-   New_Value                     : constant String := "new_configuration_value";
-   Missing_Configuration_Path    : constant String := Root_Path &
-                                                      "missing_configuration.cfg";
-   Previous_Name                 : constant String := "previous_name";
-   Update_New_Path               : constant String := Root_Path &
-                                                      "test-update_new_path.cfg";
-   Update_Name                   : constant String := "update_name";
-   Update_Same_Path              : constant String := Root_Path &
-                                                      "test-update_same_path.cfg";
+   Debug                : Boolean renames
+                           Ada_Lib.Trace_Options_Package.Trace_Configuration;
+   Root_Path            : constant String := "tests/data/";
+   Default_Configuration_Path
+                        : constant String := Root_Path & "configuration.cfg";
+   New_Configuration_Path
+                        : constant String := "new_configuration.cfg";
+   New_Name             : constant String := "new_configuration_name";
+   New_Value            : constant String := "new_configuration_value";
+   Missing_Configuration_Path
+                        : constant String := Root_Path &
+                           "missing_configuration.cfg";
+   Previous_Name        : constant String := "previous_name";
+   Update_New_Path      : constant String := Root_Path &
+                           "test-update_new_path.cfg";
+   Update_Name          : constant String := "update_name";
+   Update_Same_Path     : constant String := Root_Path &
+                           "test-update_same_path.cfg";
 
    ---------------------------------------------------------------
    overriding
@@ -251,28 +255,34 @@ package body Ada_Lib.Configuration.Tests is
       Local_Test                 : Test_Type renames Test_Type (Test);
 
    begin
-      Log_In (Debug);
+      Log_In (Debug, Quote ("Update_Same_Path", Update_Same_Path));
       Local_Test.Configuration.Load (Update_Same_Path, False);
-
+      Log_Here (Debug, Quote("Update_Name",Update_Name));
       declare
          Update_Value            : constant Integer := Local_Test.Configuration.
                                     Get_Integer (Update_Name);
          Next_Value              : constant Integer := Update_Value + 1;
 
       begin
+         Log_Here (Debug, Quote("Previous_Name",Previous_Name) &
+            " Update_Value" & Update_Value'img);
          Local_Test.Configuration.Set (Previous_Name, Update_Value, True);
+         Log_Here (Debug, Quote("Update_Name",Update_Name));
          Local_Test.Configuration.Set (Update_Name, Next_Value, True);
          Local_Test.Configuration.Close;
          Local_Test.Configuration.Load (Update_Same_Path, False);
          declare
             Previous_Value          : constant Integer := Local_Test.Configuration.
                                        Get_Integer (Previous_Name);
-            Update_Value            : constant Integer := Local_Test.Configuration.
-                                       Get_Integer (Update_Name);
             Expected_Value          : constant Integer := Previous_Value + 1;
+            Updated_Value           : constant Integer := Local_Test.Configuration.
+                                       Get_Integer (Update_Name);
 
          begin
-            Assert (Update_Value = Expected_Value,
+            Log_Here (Debug, "Previous_Value" & Previous_Value'img &
+               " Expected_Value" & Expected_Value'img &
+               " Updated_Value" & Updated_Value'img);
+            Assert (Updated_Value = Expected_Value,
                "update value is wrong. expected" & Expected_Value'img &
                " got" & Previous_Value'img);
             Local_Test.Configuration.Close;
@@ -287,8 +297,8 @@ package body Ada_Lib.Configuration.Tests is
    end Update_Same_Configuration;
 
 begin
-   if Trace_Tests then
-      Debug := Trace_Tests;
+   if Trace_Configuration then
+      Debug := Trace_Configuration;
    end if;
 
 end Ada_Lib.Configuration.Tests;

@@ -12,4 +12,3 @@ config/ada_lib_config.*
 aunit/config/ada_lib_aunit_config.*
 ada_lib_tests/config/ada_lib_tests_config.*
 ada_lib_tests/bin/test_ada_lib
-ada_lib_tests/tests/data/test-update_same_path.cfg

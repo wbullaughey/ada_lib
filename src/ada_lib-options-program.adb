@@ -698,6 +698,7 @@ return false;
          Put_Line ("      C               Ada_Lib.Configuration Trace");
          Put_Line ("      e               Event");
          Put_Line ("      E               Ada_Lib.Trace.Trace_Errors");
+         Put_Line ("      f               Ada_Lib.Configuration.Tests");
 --       Put_Line ("      g               GNOGA.Debug");
 --       Put_Line ("      G               GNOGA_Options.Debug");
          Put_Line ("      h               Help");
@@ -779,6 +780,7 @@ return false;
       Ada_Lib_Configuration.Trace := True;
       Ada_Lib_Interrupt.Debug := True;
       Ada_Lib_Database.Connection_Debug := True;
+      Ada_Lib_Database.Debug_Subscribe := True;
       Ada_Lib_Database.Trace := True;
       Ada_Lib_Database.Trace_All := True;
       Ada_Lib_Event.Debug := True;
@@ -864,6 +866,9 @@ return false;
 
                   when 'E' =>
                      Ada_Lib.Trace.Trace_Errors := True;
+
+                  when 'f' =>
+                     Trace_Configuration := True;
 
 --                when 'g' =>
 --                   GNOGA_Options.Debug := True;

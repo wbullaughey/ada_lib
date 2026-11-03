@@ -1,13 +1,9 @@
---with Ada_Lib.Test.Tests;
 with AUnit.Assertions; use AUnit.Assertions;
--- with Ada_Lib.Database.Server.State;
 with Ada_Lib.Database.Subscription.Tests;
---with Ada_Lib.Database.Unit_Test;
+with Ada_Lib.Directory;
 with ADa_Lib.Options.Unit_Test;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.Trace; use Ada_Lib.Trace;
---with Ada_Lib.Unit_Test.Test_Cases;
---with Ada_Lib.Test; -- .Tests;
 
 package body Ada_Lib.Database.Subscribe.Tests is
 
@@ -242,10 +238,14 @@ Not_Implemented;
       Path                       : constant String := Store_Subdirectory & "test_subscribe";
 
    begin
-      Log (Debug, Here, Who & " store " & Quote (" quote", Path));
+      Log_In (Debug, "store " & Quote (" quote", Path));
       Assert (Local_Test.Subscribed, " Set_Up failed");
+      if Ada_Lib.Directory.Exists (Path) then
+         Log_Here (Debug, "delete " & Path);
+         Ada_Lib.Directory.Delete (Path);
+      end if;
       Local_Test.Table.Store (Path);
-      Log (Debug, Here, Who & " exit");
+      Log_Out (Debug);
    end Store_Subscription;
 
    ---------------------------------------------------------------

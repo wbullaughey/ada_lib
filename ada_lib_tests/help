@@ -91,6 +91,7 @@ CAC ada_lib trace library options (-a)
       C               Ada_Lib.Configuration Trace
       e               Event
       E               Ada_Lib.Trace.Trace_Errors
+      f               Ada_Lib.Configuration.Tests
       h               Help
       i               interrupt
       I               Ada_Lib.interface
