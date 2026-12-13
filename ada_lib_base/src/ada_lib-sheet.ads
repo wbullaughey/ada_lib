@@ -1,0 +1,233 @@
+--  Read and write Google Sheets through the Sheets API (v4).
+--
+--     Handle   : Ada_Lib.Sheet.Handle_Type;
+--     ...
+--     Handle.Open ("https://docs.google.com/spreadsheets/d/...", "Schedule");
+--     Put_Line (Read (Handle, Row => 2, Column => "B"));
+--     Write (Handle, Row => 2, Column => "E", Value => "sent");
+--
+--  A handle is one tab of one spreadsheet. It closes itself when it goes
+--  out of scope. Writes go straight to Google, there is no save step.
+--
+--  Access uses a Google Cloud service account. Its JSON key file is named
+--  by the Credentials_File parameter of Open, or else by the environment
+--  variable GOOGLE_APPLICATION_CREDENTIALS. The spreadsheet must be shared
+--  with the service account's email address, as Viewer to read or Editor
+--  to write.
+--
+--  Needs curl and openssl on PATH. Use a handle from one task at a time.
+--
+--  Every Read and Write is a request to Google, which allows about 60 reads
+--  and 60 writes a minute for a service account, shared by all programs
+--  using it. A request counts once however many cells it has, so use
+--  Read_All or Read_Array rather than reading many cells one at a time.
+--  When there have been too many, the call waits and tries again. See
+--  Maximum_Quota_Wait.
+
+with Ada.Strings.Unbounded;
+private with Ada.Containers.Vectors;
+private with Ada.Finalization;
+
+package Ada_Lib.Sheet is
+
+   Sheet_Error                   : exception;
+
+   subtype Row_Type              is Positive;
+   subtype Column_Type           is Positive range 1 .. 18_278;   -- A .. ZZZ
+
+   -- Formatted   the text shown in the sheet, "9/20/2026"
+   -- Unformatted the value behind it. dates are day numbers, "46285",
+   --             counted from 1899-12-30
+   -- Formula     the text of the formula for cells that have one
+   type Format_Type              is (Formatted, Unformatted, Formula);
+
+   -- As_Typed    as if typed into the sheet. "12" becomes a number,
+   --             "9/20/2026" a date and "=A1*2" a formula
+   -- Literal     stored as text exactly as given. use it for text from
+   --             outside the program and for values such as "+14845551212"
+   type Input_Type               is (As_Typed, Literal);
+
+   -- values from neighboring columns of a row, left to right
+   type Value_Array              is array (Positive range <>) of
+                                    Ada.Strings.Unbounded.Unbounded_String;
+
+   type Handle_Type              is tagged limited private;
+
+   -- a copy of all the cells of a tab, see Read_All
+   type Grid_Type                is private;
+
+   -- URL is the address shown by the browser, or just the spreadsheet's ID.
+   -- If Tab is empty the tab the URL points at (its "gid=") is opened, or
+   -- the first tab if it doesn't have one.
+   -- A handle that is already open is closed first.
+   -- raises Sheet_Error if the sheet can't be opened
+   procedure Open (
+      Handle                     : in out Handle_Type;
+      URL                        : in     String;
+      Tab                        : in     String := "";
+      Credentials_File           : in     String := "");
+
+   procedure Close (
+      Handle                     : in out Handle_Type);
+
+   function Is_Open (
+      Handle                     : in     Handle_Type
+   ) return Boolean;
+
+   -- name of the tab that was opened
+   function Tab_Name (
+      Handle                     : in     Handle_Type
+   ) return String;
+
+   -- returns "" for an empty cell, "TRUE" or "FALSE" for a checkbox
+   function Read (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      Column                     : in     Column_Type;
+      Format                     : in     Format_Type := Formatted
+   ) return String;
+
+   -- Column is letters, "C"
+   function Read (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      Column                     : in     String;
+      Format                     : in     Format_Type := Formatted
+   ) return String;
+
+   -- an empty Value clears the cell
+   procedure Write (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      Column                     : in     Column_Type;
+      Value                      : in     String;
+      Input                      : in     Input_Type := As_Typed);
+
+   procedure Write (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      Column                     : in     String;
+      Value                      : in     String;
+      Input                      : in     Input_Type := As_Typed);
+
+   -- reads neighboring cells of Row beginning at First_Column.
+   -- Count = 0 reads up to the last cell of the row that has a value,
+   -- otherwise exactly Count values are returned, "" for empty cells
+   function Read_Array (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      First_Column               : in     Column_Type;
+      Count                      : in     Natural := 0;
+      Format                     : in     Format_Type := Formatted
+   ) return Value_Array;
+
+   -- reads all of the tab in one request. Use Cell, Row_Count,
+   -- Column_Count and Slice to get values from the result, they don't make
+   -- requests. Changes made to the sheet later are not seen in the result
+   function Read_All (
+      Handle                     : in     Handle_Type;
+      Format                     : in     Format_Type := Formatted
+   ) return Grid_Type;
+
+   -- rows up to the last one with a value
+   function Row_Count (
+      Grid                       : in     Grid_Type
+   ) return Natural;
+
+   -- columns of Row up to the last one with a value, 0 for an empty row
+   function Column_Count (
+      Grid                       : in     Grid_Type;
+      Row                        : in     Row_Type
+   ) return Natural;
+
+   -- returns "" for an empty cell and for one after the last row or column
+   function Cell (
+      Grid                       : in     Grid_Type;
+      Row                        : in     Row_Type;
+      Column                     : in     Column_Type
+   ) return String;
+
+   -- neighboring cells of Row beginning at First_Column. see Read_Array
+   -- for Count
+   function Slice (
+      Grid                       : in     Grid_Type;
+      Row                        : in     Row_Type;
+      First_Column               : in     Column_Type;
+      Count                      : in     Natural := 0
+   ) return Value_Array;
+
+   -- writes neighboring cells of Row beginning at First_Column, in one
+   -- request. Cells after the last value are not changed. To shorten an
+   -- array pad Values with empty strings, they clear the cells
+   procedure Write_Array (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      First_Column               : in     Column_Type;
+      Values                     : in     Value_Array;
+      Input                      : in     Input_Type := As_Typed);
+
+   -- "C" => 3, "aa" => 27. raises Sheet_Error if not a column's letters
+   function To_Column (
+      Letters                    : in     String
+   ) return Column_Type;
+
+   -- 3 => "C", 27 => "AA"
+   function To_Letters (
+      Column                     : in     Column_Type
+   ) return String;
+
+   -- the longest, in seconds, that a call waits for Google to accept more
+   -- requests after too many in a minute. When it is used up Sheet_Error is
+   -- raised. Set it to 0.0 to not wait.
+   Maximum_Quota_Wait            : Duration := 100.0;
+
+   Debug                         : Boolean := False;
+
+private
+
+   use Ada.Strings.Unbounded;
+
+   type State_Type;
+   type State_Access             is access State_Type;
+
+   type Handle_Type              is new Ada.Finalization.Limited_Controlled
+                                    with record
+      State                      : State_Access := Null;
+   end record;
+
+   overriding
+   procedure Finalize (
+      Handle                     : in out Handle_Type);
+
+   -- cells read by a single request. empty cells at the end of a row and
+   -- empty rows at the end are not included
+   package Cell_Package          is new Ada.Containers.Vectors (
+      Positive, Unbounded_String);
+   package Row_Package           is new Ada.Containers.Vectors (
+      Positive, Cell_Package.Vector, Cell_Package."=");
+
+   type Grid_Type                is record
+      Rows                       : Row_Package.Vector;
+   end record;
+
+   type Update_Type              is record
+      Row                        : Row_Type;
+      First_Column               : Column_Type;
+      Values                     : Cell_Package.Vector;
+   end record;
+
+   type Update_Array             is array (Positive range <>) of Update_Type;
+
+   function To_Update (
+      Row                        : in     Row_Type;
+      First_Column               : in     Column_Type;
+      Values                     : in     Value_Array
+   ) return Update_Type;
+
+   -- makes all of the updates in one request, all or none are made
+   procedure Write_Updates (
+      Handle                     : in     Handle_Type'class;
+      Updates                    : in     Update_Array;
+      Input                      : in     Input_Type);
+
+end Ada_Lib.Sheet;

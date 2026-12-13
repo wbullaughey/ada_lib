@@ -81,6 +81,10 @@ OS Run_Remote
 Parser Basic_Operations
 Send_Mail Send_CURL_File_Mail
 Send_Mail Send_CURL_Mail
+Sheet Column_Conversion
+Sheet JSON_Text
+Sheet Open_Failures
+Sheet Slice_Values
 Socket_Stream Send_Receive_Missmatch_Read_Length
 Socket_Stream Server_Failure
 Socket_Stream Socket_Acknowledge_Send_Receive
