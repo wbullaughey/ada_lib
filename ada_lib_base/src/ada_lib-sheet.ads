@@ -9,6 +9,13 @@
 --  A handle is one tab of one spreadsheet. It closes itself when it goes
 --  out of scope. Writes go straight to Google, there is no save step.
 --
+--  To use several tabs of a spreadsheet open it once and then each tab, so
+--  they share signing in to Google and the list of tabs:
+--
+--     Book     : constant Spreadsheet_Type := Open (URL);
+--     Jobs     : constant Handle_Type := Open (Book, "Jobs");
+--     People   : constant Handle_Type := Open (Book, "People");
+--
 --  Access uses a Google Cloud service account. Its JSON key file is named
 --  by the Credentials_File parameter of Open, or else by the environment
 --  variable GOOGLE_APPLICATION_CREDENTIALS. The spreadsheet must be shared
@@ -53,8 +60,34 @@ package Ada_Lib.Sheet is
 
    type Handle_Type              is tagged limited private;
 
+   -- a whole spreadsheet, for opening its tabs
+   type Spreadsheet_Type         is tagged limited private;
+
    -- a copy of all the cells of a tab, see Read_All
    type Grid_Type                is private;
+
+   -- see the procedure Open for URL and Credentials_File. Only the key file
+   -- is read, requests are not made to Google until a tab is opened.
+   -- raises Sheet_Error if the URL or the key file is bad
+   function Open (
+      URL                        : in     String;
+      Credentials_File           : in     String := ""
+   ) return Spreadsheet_Type;
+
+   -- opens a tab. If Tab is empty the tab the URL points at is opened, see
+   -- the procedure Open. The list of tabs is read the first time a tab is
+   -- opened, open the spreadsheet again to see tabs added later.
+   -- The handle can be used after Spreadsheet goes out of scope.
+   -- raises Sheet_Error if the tab can't be opened
+   function Open (
+      Spreadsheet                : in     Spreadsheet_Type'class;
+      Tab                        : in     String := ""
+   ) return Handle_Type;
+
+   -- the ID Google gives the spreadsheet, the part of its URL after "/d/"
+   function Spreadsheet_Id (
+      Spreadsheet                : in     Spreadsheet_Type
+   ) return String;
 
    -- URL is the address shown by the browser, or just the spreadsheet's ID.
    -- If Tab is empty the tab the URL points at (its "gid=") is opened, or
@@ -187,17 +220,28 @@ private
 
    use Ada.Strings.Unbounded;
 
+   -- shared by a spreadsheet and the handles of its tabs
    type State_Type;
    type State_Access             is access State_Type;
 
    type Handle_Type              is new Ada.Finalization.Limited_Controlled
                                     with record
       State                      : State_Access := Null;
+      Tab                        : Unbounded_String;
    end record;
 
    overriding
    procedure Finalize (
       Handle                     : in out Handle_Type);
+
+   type Spreadsheet_Type         is new Ada.Finalization.Limited_Controlled
+                                    with record
+      State                      : State_Access := Null;
+   end record;
+
+   overriding
+   procedure Finalize (
+      Spreadsheet                : in out Spreadsheet_Type);
 
    -- cells read by a single request. empty cells at the end of a row and
    -- empty rows at the end are not included

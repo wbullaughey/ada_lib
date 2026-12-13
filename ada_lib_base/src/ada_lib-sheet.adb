@@ -25,17 +25,37 @@ package body Ada_Lib.Sheet is
    No_Gid                        : constant := -1;
 
    type State_Type               is record
+      References                 : Natural := 1;
       Id                         : Unbounded_String;
-      Tab                        : Unbounded_String;
+      Gid                        : Integer := No_Gid;
       Client_Email               : Unbounded_String;
       Private_Key                : Unbounded_String;
       Token_Uri                  : Unbounded_String;
       Token                      : Unbounded_String;
       Token_Expires              : Ada.Calendar.Time;
+      Tabs_Loaded                : Boolean := False;
+      Tab_Titles                 : Cell_Package.Vector;
+      Tab_Gids                   : Cell_Package.Vector;
    end record;
 
    procedure Free is new Ada.Unchecked_Deallocation (
       State_Type, State_Access);
+
+   -------------------------------------------------------------------
+   -- the last user of State frees it
+   procedure Release (
+      State                      : in out State_Access) is
+   -------------------------------------------------------------------
+
+   begin
+      if State /= Null then
+         State.References := State.References - 1;
+         if State.References = 0 then
+            Free (State);
+         end if;
+         State := Null;
+      end if;
+   end Release;
 
    function Image (
       Value                      : in     Long_Long_Integer
@@ -258,6 +278,20 @@ package body Ada_Lib.Sheet is
    end Check;
 
    -------------------------------------------------------------------
+   -- raises Sheet_Error if the spreadsheet isn't open
+   function Check (
+      Spreadsheet                : in     Spreadsheet_Type'class
+   ) return State_Access is
+   -------------------------------------------------------------------
+
+   begin
+      if Spreadsheet.State = Null then
+         raise Sheet_Error with "the spreadsheet is not open";
+      end if;
+      return Spreadsheet.State;
+   end Check;
+
+   -------------------------------------------------------------------
    function Cell (
       Grid                       : in     Grid_Type;
       Row                        : in     Row_Type;
@@ -278,7 +312,7 @@ package body Ada_Lib.Sheet is
    -------------------------------------------------------------------
 
    begin
-      Free (Handle.State);
+      Release (Handle.State);
    end Close;
 
    -------------------------------------------------------------------
@@ -302,50 +336,81 @@ package body Ada_Lib.Sheet is
    -------------------------------------------------------------------
 
    begin
-      Free (Handle.State);
+      Release (Handle.State);
    end Finalize;
+
+   -------------------------------------------------------------------
+   overriding
+   procedure Finalize (
+      Spreadsheet                : in out Spreadsheet_Type) is
+   -------------------------------------------------------------------
+
+   begin
+      Release (Spreadsheet.State);
+   end Finalize;
+
+   -------------------------------------------------------------------
+   -- reads the list of tabs the first time it is needed
+   procedure Load_Tabs (
+      State                      : in     State_Access) is
+   -------------------------------------------------------------------
+
+      use Ada_Lib.Sheet.JSON;
+
+   begin
+      if State.Tabs_Loaded then
+         return;
+      end if;
+
+      declare
+         Doc                     : constant Document := Call_Api (
+                                    State, "GET",
+                                    Api & To_String (State.Id) & "?fields=" &
+                                    Percent_Encode (
+                                       "sheets.properties(sheetId,title)"));
+      begin
+         if Doc.Has_Member (Doc.Root, "sheets") then
+            declare
+               List              : constant Node :=
+                                    Doc.Member (Doc.Root, "sheets");
+            begin
+               for Index in 1 .. Doc.Length (List) loop
+                  declare
+                     Properties  : constant Node := Doc.Member (
+                                    Doc.Element (List, Index), "properties");
+                  begin
+                     State.Tab_Titles.Append (To_Unbounded_String (
+                        Doc.Member_Text (Properties, "title")));
+                     State.Tab_Gids.Append (To_Unbounded_String (
+                        Doc.Member_Text (Properties, "sheetId", "0")));
+                  end;
+               end loop;
+            end;
+         end if;
+      end;
+      State.Tabs_Loaded := True;
+   end Load_Tabs;
 
    -------------------------------------------------------------------
    -- finds the tab to use and checks that it exists
    function Find_Tab (
       State                      : in     State_Access;
-      Tab                        : in     String;
-      Gid                        : in     Integer
-   ) return String is
+      Tab                        : in     String
+   ) return Unbounded_String is
    -------------------------------------------------------------------
 
-      use Ada_Lib.Sheet.JSON;
-
-      Doc                        : constant Document := Call_Api (
-                                    State, "GET",
-                                    Api & To_String (State.Id) & "?fields=" &
-                                    Percent_Encode (
-                                       "sheets.properties(sheetId,title)"));
    begin
-      if Doc.Has_Member (Doc.Root, "sheets") then
-         declare
-            List                 : constant Node :=
-                                    Doc.Member (Doc.Root, "sheets");
-         begin
-            for Index in 1 .. Doc.Length (List) loop
-               declare
-                  Properties     : constant Node := Doc.Member (
-                                    Doc.Element (List, Index), "properties");
-                  Title          : constant String :=
-                                    Doc.Member_Text (Properties, "title");
-               begin
-                  if (if Tab /= "" then
-                        Title = Tab
-                     else
-                        Gid = No_Gid or else
-                        Doc.Member_Text (Properties, "sheetId", "0") =
-                           Image (Long_Long_Integer (Gid))) then
-                     return Title;
-                  end if;
-               end;
-            end loop;
-         end;
-      end if;
+      Load_Tabs (State);
+      for Index in 1 .. State.Tab_Titles.Last_Index loop
+         if (if Tab /= "" then
+               State.Tab_Titles (Index) = Tab
+            else
+               State.Gid = No_Gid or else
+               State.Tab_Gids (Index) =
+                  Image (Long_Long_Integer (State.Gid))) then
+            return State.Tab_Titles (Index);
+         end if;
+      end loop;
 
       raise Sheet_Error with (if Tab /= "" then
             "the spreadsheet has no tab named """ & Tab & """"
@@ -415,16 +480,15 @@ package body Ada_Lib.Sheet is
    end Parse_URL;
 
    -------------------------------------------------------------------
-   procedure Open (
-      Handle                     : in out Handle_Type;
+   -- reads the key file, makes no requests
+   function New_State (
       URL                        : in     String;
-      Tab                        : in     String := "";
-      Credentials_File           : in     String := "") is
+      Credentials_File           : in     String
+   ) return State_Access is
    -------------------------------------------------------------------
 
       use Ada_Lib.Sheet.JSON;
 
-      Gid                        : Integer;
       Key_Path                   : constant String :=
                                     (if Credentials_File /= "" then
                                        Credentials_File
@@ -432,64 +496,109 @@ package body Ada_Lib.Sheet is
                                        Ada.Environment_Variables.Value (
                                           "GOOGLE_APPLICATION_CREDENTIALS",
                                           ""));
-      State                      : State_Access;
+      State                      : State_Access := new State_Type;
 
    begin
-      Log_In (Debug, "URL " & URL & " tab " & Tab);
-      Handle.Close;
-      State := new State_Type;
-      Parse_URL (URL, State.Id, Gid);
+      Parse_URL (URL, State.Id, State.Gid);
       if Key_Path = "" then
          raise Sheet_Error with
             "no service account key: set GOOGLE_APPLICATION_CREDENTIALS";
       end if;
 
-      begin
-         declare
-            Doc                  : constant Document :=
+      declare
+         Doc                     : constant Document :=
                                     Parse (Read_File (Key_Path));
-         begin
-            if Doc.Member_Text (Doc.Root, "type") /= "service_account" then
-               raise Sheet_Error with
-                  Key_Path & " is not a service account key file";
-            end if;
-            State.Client_Email := To_Unbounded_String (
-               Doc.Member_Text (Doc.Root, "client_email"));
-            State.Private_Key := To_Unbounded_String (
-               Doc.Member_Text (Doc.Root, "private_key"));
-            State.Token_Uri := To_Unbounded_String (
-               Doc.Member_Text (Doc.Root, "token_uri",
-                  "https://oauth2.googleapis.com/token"));
-         end;
-
-      exception
-         when Fault: Tool_Error | JSON_Error =>
-            raise Sheet_Error with "cannot load " & Key_Path & ": " &
-               Ada.Exceptions.Exception_Message (Fault);
+      begin
+         if Doc.Member_Text (Doc.Root, "type") /= "service_account" then
+            raise Sheet_Error with
+               Key_Path & " is not a service account key file";
+         end if;
+         State.Client_Email := To_Unbounded_String (
+            Doc.Member_Text (Doc.Root, "client_email"));
+         State.Private_Key := To_Unbounded_String (
+            Doc.Member_Text (Doc.Root, "private_key"));
+         State.Token_Uri := To_Unbounded_String (
+            Doc.Member_Text (Doc.Root, "token_uri",
+               "https://oauth2.googleapis.com/token"));
       end;
+      return State;
 
-      State.Tab := To_Unbounded_String (Find_Tab (State, Tab, Gid));
+   exception
+      when Fault: Tool_Error | JSON_Error =>
+         Release (State);
+         raise Sheet_Error with "cannot load " & Key_Path & ": " &
+            Ada.Exceptions.Exception_Message (Fault);
+      when others =>
+         Release (State);
+         raise;
+   end New_State;
+
+   -------------------------------------------------------------------
+   procedure Open (
+      Handle                     : in out Handle_Type;
+      URL                        : in     String;
+      Tab                        : in     String := "";
+      Credentials_File           : in     String := "") is
+   -------------------------------------------------------------------
+
+      State                      : State_Access := Null;
+
+   begin
+      Log_In (Debug, "URL " & URL & " tab " & Tab);
+      Handle.Close;
+      State := New_State (URL, Credentials_File);
+      Handle.Tab := Find_Tab (State, Tab);
       Handle.State := State;
-      Log_Out (Debug, "opened tab " & To_String (State.Tab));
+      Log_Out (Debug, "opened tab " & To_String (Handle.Tab));
 
    exception
       when Fault: others =>
          Trace_Exception (Debug, Fault);
-         Free (State);
+         Release (State);
          raise;
+   end Open;
+
+   -------------------------------------------------------------------
+   function Open (
+      URL                        : in     String;
+      Credentials_File           : in     String := ""
+   ) return Spreadsheet_Type is
+   -------------------------------------------------------------------
+
+   begin
+      Log_Here (Debug, "URL " & URL);
+      return Spreadsheet         : Spreadsheet_Type do
+         Spreadsheet.State := New_State (URL, Credentials_File);
+      end return;
+   end Open;
+
+   -------------------------------------------------------------------
+   function Open (
+      Spreadsheet                : in     Spreadsheet_Type'class;
+      Tab                        : in     String := ""
+   ) return Handle_Type is
+   -------------------------------------------------------------------
+
+   begin
+      Log_Here (Debug, "tab " & Tab);
+      return Handle              : Handle_Type do
+         Handle.Tab := Find_Tab (Check (Spreadsheet), Tab);
+         Handle.State := Spreadsheet.State;
+         Handle.State.References := Handle.State.References + 1;
+      end return;
    end Open;
 
    -------------------------------------------------------------------
    -- 'Tab Name' with quotes in it doubled, as Google's ranges require
    function Quoted_Tab (
-      State                      : in     State_Access
+      Handle                     : in     Handle_Type'class
    ) return String is
    -------------------------------------------------------------------
 
       Result                     : Unbounded_String :=
                                     To_Unbounded_String ("'");
    begin
-      for Letter of To_String (State.Tab) loop
+      for Letter of To_String (Handle.Tab) loop
          if Letter = ''' then
             Append (Result, "''");
          else
@@ -573,7 +682,7 @@ package body Ada_Lib.Sheet is
                                     State, "GET",
                                     Api & To_String (State.Id) & "/values/" &
                                     Percent_Encode (
-                                       Quoted_Tab (State) & Where) &
+                                       Quoted_Tab (Handle) & Where) &
                                     "?majorDimension=ROWS" &
                                     (case Format is
                                        when Formatted =>
@@ -589,7 +698,7 @@ package body Ada_Lib.Sheet is
       Result                     : Grid_Type;
 
    begin
-      Log_Here (Debug, "read " & To_String (State.Tab) & Where);
+      Log_Here (Debug, "read " & To_String (Handle.Tab) & Where);
       if Doc.Has_Member (Doc.Root, "values") then
          declare
             Rows                 : constant Node :=
@@ -668,13 +777,26 @@ package body Ada_Lib.Sheet is
    end Slice;
 
    -------------------------------------------------------------------
+   function Spreadsheet_Id (
+      Spreadsheet                : in     Spreadsheet_Type
+   ) return String is
+   -------------------------------------------------------------------
+
+   begin
+      return To_String (Check (Spreadsheet).Id);
+   end Spreadsheet_Id;
+
+   -------------------------------------------------------------------
    function Tab_Name (
       Handle                     : in     Handle_Type
    ) return String is
    -------------------------------------------------------------------
 
+      Ignore                     : State_Access;
+
    begin
-      return To_String (Check (Handle).Tab);
+      Ignore := Check (Handle);
+      return To_String (Handle.Tab);
    end Tab_Name;
 
    -------------------------------------------------------------------
@@ -814,11 +936,11 @@ package body Ada_Lib.Sheet is
                end loop;
 
                Append (Data, (if Length (Data) = 0 then "" else ",") &
-                  "{""range"":" & JSON.Quote (Quoted_Tab (State) & "!" &
+                  "{""range"":" & JSON.Quote (Quoted_Tab (Handle) & "!" &
                      To_Letters (Update.First_Column) & Number & ":" &
                      To_Letters (Last_Column) & Number) &
                   ",""values"":[[" & To_String (Cells) & "]]}");
-               Log_Here (Debug, "write " & To_String (State.Tab) & " row " &
+               Log_Here (Debug, "write " & To_String (Handle.Tab) & " row " &
                   Number & " column " & To_Letters (Update.First_Column));
             end;
          end if;
