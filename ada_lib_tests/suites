@@ -38,6 +38,7 @@ Database_Server Subscribe_Unsubscribe*
 Database_Server Timeout_Get*
 Database_Server Wild_Get*
 Directory Test_File_Compare
+Directory Test_File_Contents
 Directory Test_File_Copy
 Event Wait_For_Event
 GNOGA_Events Keyboard_Test

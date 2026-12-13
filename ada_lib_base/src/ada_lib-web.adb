@@ -1,6 +1,7 @@
 with Ada.Directories;
 with Ada.Exceptions;
 with Ada.Strings.Fixed;
+with Ada_Lib.Directory;       use Ada_Lib.Directory;
 with Ada_Lib.Tools;           use Ada_Lib.Tools;
 with Ada_Lib.Trace;           use Ada_Lib.Trace;
 with Ada_Lib.Web.Page;        use Ada_Lib.Web.Page;
@@ -78,7 +79,7 @@ package body Ada_Lib.Web is
       end;
 
    exception
-      when Fault: Tool_Error =>
+      when Fault: Tool_Error | IO_Failed =>
          raise Web_Error with Ada.Exceptions.Exception_Message (Fault);
    end Request;
 
@@ -106,7 +107,8 @@ package body Ada_Lib.Web is
 
    begin
       if Length (Session.Directory) > 0 then
-         Remove_Directory (To_String (Session.Directory));
+         Delete (To_String (Session.Directory), Allow_Directories,
+            Ignore_Errors => True);
       end if;
       Session.Basic_Password := Null_Unbounded_String;
       Session.Basic_Site := Null_Unbounded_String;
@@ -122,8 +124,6 @@ package body Ada_Lib.Web is
       Path                       : in     String) is
    -------------------------------------------------------------------
 
-      use Ada.Directories;
-
       Partial                    : constant String := Path & ".part";
 
       ----------------------------------------------------------------
@@ -131,9 +131,7 @@ package body Ada_Lib.Web is
       ----------------------------------------------------------------
 
       begin
-         if Exists (Partial) then
-            Delete_File (Partial);
-         end if;
+         Delete (Partial, Ignore_Errors => True);
       end Delete_Partial;
       ----------------------------------------------------------------
 
@@ -150,13 +148,14 @@ package body Ada_Lib.Web is
             Write_File (Partial, "");
          end if;
          if Exists (Path) then
-            Delete_File (Path);
+            Ada.Directories.Delete_File (Path);
          end if;
-         Rename (Partial, Path);
+         Ada.Directories.Rename (Partial, Path);
       end;
 
    exception
-      when Fault: Name_Error | Use_Error =>
+      when Fault: Ada.Directories.Name_Error |
+            Ada.Directories.Use_Error | IO_Failed =>
          Delete_Partial;
          raise Web_Error with "can't write " & Path & ": " &
             Ada.Exceptions.Exception_Message (Fault);
@@ -214,7 +213,8 @@ package body Ada_Lib.Web is
    begin
       -- a login that fails must not leave the last one in use
       if Length (Session.Directory) > 0 then
-         Remove_Directory (To_String (Session.Directory));
+         Delete (To_String (Session.Directory), Allow_Directories,
+            Ignore_Errors => True);
          Session.Directory := Null_Unbounded_String;
       end if;
       Session.Login_Page := Null_Unbounded_String;

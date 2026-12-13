@@ -5,6 +5,7 @@ with Ada.Environment_Variables;
 with Ada.Exceptions;
 with Ada.Strings.Fixed;
 with Ada.Unchecked_Deallocation;
+with Ada_Lib.Directory;
 with Ada_Lib.OS.Run;
 with Ada_Lib.Sheet.Base64;
 with Ada_Lib.Sheet.JSON;      use type Ada_Lib.Sheet.JSON.Value_Kind;
@@ -82,7 +83,8 @@ package body Ada_Lib.Sheet is
 
    function Sign_Rs256 (Message : String; Private_Key : String) return String
    is
-      Dir       : constant String := Make_Private_Directory;
+      Dir       : constant String :=
+        Ada_Lib.Directory.Make_Private_Directory;
       Data_File : constant String := Dir & "/jwt";
       Status    : Integer;
       --  The key goes in on standard input so it never touches the disk.
@@ -90,8 +92,15 @@ package body Ada_Lib.Sheet is
         (new String'("dgst"), new String'("-sha256"), new String'("-binary"),
          new String'("-sign"), new String'("/dev/stdin"),
          new String'(Data_File));
+
+      procedure Delete_Directory is
+      begin
+         Ada_Lib.Directory.Delete (Dir, Ada_Lib.Directory.Allow_Directories,
+            Ignore_Errors => True);
+      end Delete_Directory;
+
    begin
-      Write_File (Data_File, Message);
+      Ada_Lib.Directory.Write_File (Data_File, Message);
       declare
          Signature : constant String :=
            Ada_Lib.OS.Run.Spawn (
@@ -100,7 +109,7 @@ package body Ada_Lib.Sheet is
          for A of Args loop
             GNAT.OS_Lib.Free (A);
          end loop;
-         Remove_Directory (Dir);
+         Delete_Directory;
          if Status /= 0 or else Signature'Length = 0 then
             raise Sheet_Error with
               "openssl could not sign with the service account private key";
@@ -109,10 +118,10 @@ package body Ada_Lib.Sheet is
       end;
    exception
       when Fault: Ada_Lib.OS.Run.Failed =>
-         Remove_Directory (Dir);
+         Delete_Directory;
          raise Sheet_Error with Ada.Exceptions.Exception_Message (Fault);
       when others =>
-         Remove_Directory (Dir);
+         Delete_Directory;
          raise;
    end Sign_Rs256;
 
@@ -232,9 +241,10 @@ package body Ada_Lib.Sheet is
       Too_Many_Requests : constant := 429;
 
       Pause  : Duration := 5.0;
-      Reply  : Http_Response := Attempt;
+      Reply  : Http_Response;
       Waited : Duration := 0.0;
    begin
+      Reply := Attempt;    --  here so its exceptions are handled below
       if Reply.Status = 401 then
          --  The token was revoked or expired early; get a new one once.
          State.Token := Null_Unbounded_String;
@@ -260,7 +270,8 @@ package body Ada_Lib.Sheet is
       end if;
       return JSON.Parse (To_String (Reply.Content));
    exception
-      when E : Tool_Error | JSON.Json_Error =>
+      when E : Tool_Error | Ada_Lib.Directory.IO_Failed
+         | JSON.Json_Error =>
          raise Sheet_Error with Ada.Exceptions.Exception_Message (E);
    end Call_Api;
 
@@ -512,7 +523,8 @@ package body Ada_Lib.Sheet is
 
       declare
          Doc                     : constant Document :=
-                                    Parse (Read_File (Key_Path));
+                                    Parse (Ada_Lib.Directory.Read_File (
+                                       Key_Path));
       begin
          if Doc.Member_Text (Doc.Root, "type") /= "service_account" then
             raise Sheet_Error with
@@ -529,7 +541,7 @@ package body Ada_Lib.Sheet is
       return State;
 
    exception
-      when Fault: Tool_Error | JSON_Error =>
+      when Fault: Ada_Lib.Directory.IO_Failed | JSON_Error =>
          Release (State);
          raise Sheet_Error with "cannot load " & Key_Path & ": " &
             Ada.Exceptions.Exception_Message (Fault);

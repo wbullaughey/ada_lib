@@ -31,6 +31,9 @@ package body Ada_Lib.Directory.Test is
    procedure Test_File_Copy (
       Test                       : in out AUnit.Test_Cases.Test_Case'class);
 
+   procedure Test_File_Contents (
+      Test                       : in out AUnit.Test_Cases.Test_Case'class);
+
    Compare_Path_1                : constant String := "file_compare_1";
    Compare_Path_2                : constant String := "file_compare_2";
    Different_Path                : constant String := "file_compare_difference";
@@ -64,6 +67,10 @@ package body Ada_Lib.Directory.Test is
       Test.Add_Routine (AUnit.Test_Cases.Routine_Spec'(
          Routine        => Test_File_Copy'access,
          Routine_Name   => AUnit.Format ("Test_File_Copy")));
+
+      Test.Add_Routine (AUnit.Test_Cases.Routine_Spec'(
+         Routine        => Test_File_Contents'access,
+         Routine_Name   => AUnit.Format ("Test_File_Contents")));
 
       Log_Out (Debug);
    end Register_Tests;
@@ -154,6 +161,54 @@ package body Ada_Lib.Directory.Test is
          Assert (False, Ada.Exceptions.Exception_Message (Fault));
 
    end Test_File_Compare;
+
+   ---------------------------------------------------------------
+   -- Read_File, Write_File, Make_Private_Directory and Delete
+   procedure Test_File_Contents (
+      Test                       : in out AUnit.Test_Cases.Test_Case'class) is
+   pragma Unreferenced (Test);
+   ---------------------------------------------------------------
+
+      Content                    : String (1 .. 1000);
+      Path                       : constant String := Make_Private_Directory;
+      File                       : constant String := Path & "/file";
+
+   begin
+      for Index in Content'range loop
+         Content (Index) := Character'val (Index mod 256);
+      end loop;
+
+      Write_File (File, Content);
+      Assert (Read_File (File) = Content, "binary content");
+      Write_File (File, "a" & ASCII.LF);
+      Assert (Read_File (File) = "a" & ASCII.LF, "replaced content");
+      Write_File (File, "");
+      Assert (Read_File (File) = "", "empty file");
+
+      begin
+         Assert (Read_File (Path & "/none") = "", "missing file");
+         Assert (False, "a missing file was read");
+      exception
+         when IO_Failed =>
+            Null;
+      end;
+
+      begin
+         Write_File (Path & "/none/file", "");
+         Assert (False, "a file in a missing directory was written");
+      exception
+         when IO_Failed =>
+            Null;
+      end;
+
+      -- not allowed as it is a directory
+      Delete (Path, Ignore_Errors => True);
+      Assert (Exists (File), "directory deleted without being allowed");
+
+      Delete (Path, Allow_Directories);
+      Assert (not Exists (Path), "directory not deleted");
+      Delete (Path, Allow_Directories);      -- not an error
+   end Test_File_Contents;
 
    ---------------------------------------------------------------
    procedure Test_File_Copy(

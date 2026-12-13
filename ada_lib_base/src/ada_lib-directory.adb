@@ -1,5 +1,7 @@
 with Ada.Directories; use Ada.Directories;
+with Ada.Environment_Variables;
 with Ada.IO_Exceptions;
+with Ada.Streams.Stream_IO;
 --with Ada.Streams.Stream_IO;
 --with Ada.Streams.Stream_IO.Text_Streams;
 with Ada.Text_IO; use Ada.Text_IO;
@@ -11,6 +13,7 @@ with Ada_Lib.OS.Run;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.Strings;
 with Ada_Lib.Trace; use Ada_Lib.Trace;
+with Interfaces.C.Strings;
 
 -- pragma Elaborate (Ada_Lib.OS);
 
@@ -26,7 +29,8 @@ package body Ada_Lib.Directory is
    procedure Delete (
       Name                       : in     String;
       Allow                      : in     Allow_Type := Default_Allow;
-      Must_Exist                 : in     Boolean := False) is
+      Must_Exist                 : in     Boolean := False;
+      Ignore_Errors              : in     Boolean := False) is
    ---------------------------------------------------------------
 
    begin
@@ -65,6 +69,10 @@ package body Ada_Lib.Directory is
    exception
 
       when Fault: others =>
+         if Ignore_Errors then
+            Log_Exception (Debug, Fault, "ignored");
+            return;
+         end if;
          Trace_Message_Exception (Fault, Who, Here);
          raise Failed with Quote ("Name", Name) & " could not be delete. Exceptin: " &
             Ada.Exceptions.Exception_Name (Fault);
@@ -176,6 +184,97 @@ package body Ada_Lib.Directory is
          raise;
 
    end Is_Executable;
+
+   ---------------------------------------------------------------
+   function Make_Private_Directory
+   return String is
+   ---------------------------------------------------------------
+
+      use Interfaces.C.Strings;
+
+      -- makes it with mode 0700
+      function mkdtemp (
+         Template                : in     chars_ptr
+      ) return chars_ptr
+      with Import, Convention => C, External_Name => "mkdtemp";
+
+      Base                       : constant String :=
+                                    Ada.Environment_Variables.Value (
+                                       "TMPDIR", "/tmp");
+      Template                   : chars_ptr := New_String (Base &
+                                    (if Base'length > 0 and then
+                                          Base (Base'last) = '/' then
+                                       ""
+                                    else
+                                       "/") & "ada_lib.XXXXXX");
+   begin
+      if mkdtemp (Template) = Null_Ptr then
+         Free (Template);
+         raise IO_Failed with "could not create a temporary directory";
+      end if;
+
+      return Path                : constant String := Value (Template) do
+         Log_Here (Debug, Quote ("Path", Path));
+         Free (Template);
+      end return;
+   end Make_Private_Directory;
+
+   ---------------------------------------------------------------
+   function Read_File (
+      Name                       : in     String
+   ) return String is
+   ---------------------------------------------------------------
+
+      package IO renames Ada.Streams.Stream_IO;
+
+      File                       : IO.File_Type;
+
+   begin
+      Log_Here (Debug, Quote ("Name", Name));
+      IO.Open (File, IO.In_File, Name);
+
+      declare
+         Content                 : String (1 .. Natural (IO.Size (File)));
+
+      begin
+         String'read (IO.Stream (File), Content);
+         IO.Close (File);
+         return Content;
+      end;
+
+   exception
+      when Ada.IO_Exceptions.Name_Error | Ada.IO_Exceptions.Use_Error |
+            Ada.IO_Exceptions.Device_Error | Ada.IO_Exceptions.End_Error =>
+         if IO.Is_Open (File) then
+            IO.Close (File);
+         end if;
+         raise IO_Failed with "cannot read " & Name;
+   end Read_File;
+
+   ---------------------------------------------------------------
+   procedure Write_File (
+      Name                       : in     String;
+      Content                    : in     String) is
+   ---------------------------------------------------------------
+
+      package IO renames Ada.Streams.Stream_IO;
+
+      File                       : IO.File_Type;
+
+   begin
+      Log_Here (Debug, Quote ("Name", Name));
+      IO.Create (File, IO.Out_File, Name);
+      String'write (IO.Stream (File), Content);
+      IO.Close (File);
+
+   exception
+      when Ada.IO_Exceptions.Name_Error | Ada.IO_Exceptions.Use_Error |
+            Ada.IO_Exceptions.Device_Error =>
+         if IO.Is_Open (File) then
+            IO.Close (File);
+         end if;
+         raise IO_Failed with "cannot write " & Name;
+   end Write_File;
 
 begin
 --Debug := True;
