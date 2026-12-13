@@ -298,6 +298,24 @@ package body Ada_Lib.Web is
    end Post;
 
    -------------------------------------------------------------------
+   function Post_JSON (
+      Session                    : in out Session_Type;
+      URL                        : in     String;
+      Document                   : in     String
+   ) return String is
+   -------------------------------------------------------------------
+
+   begin
+      if not Is_Safe (URL) then
+         raise Web_Error with "nothing was sent, " & Without_Query (URL) &
+            " is not https";
+      end if;
+      return To_String (Request (Session, URL,
+         "header = ""Content-Type: application/json""" & LF &
+         "data-raw = " & Config_Quote (Document) & LF).Content);
+   end Post_JSON;
+
+   -------------------------------------------------------------------
    procedure Set_Basic_Login (
       Session                    : in out Session_Type;
       Site_URL                   : in     String;

@@ -6,9 +6,9 @@ with Ada.Exceptions;
 with Ada.Strings.Fixed;
 with Ada.Unchecked_Deallocation;
 with Ada_Lib.Directory;
+with Ada_Lib.JSON;            use type Ada_Lib.JSON.Value_Kind;
 with Ada_Lib.OS.Run;
 with Ada_Lib.Sheet.Base64;
-with Ada_Lib.Sheet.JSON;      use type Ada_Lib.Sheet.JSON.Value_Kind;
 with Ada_Lib.Tools;
 with Ada_Lib.Trace;           use Ada_Lib.Trace;
 with GNAT.OS_Lib;
@@ -371,7 +371,7 @@ package body Ada_Lib.Sheet is
       State                      : in     State_Access) is
    -------------------------------------------------------------------
 
-      use Ada_Lib.Sheet.JSON;
+      use Ada_Lib.JSON;
 
    begin
       if State.Tabs_Loaded then
@@ -503,7 +503,7 @@ package body Ada_Lib.Sheet is
    ) return State_Access is
    -------------------------------------------------------------------
 
-      use Ada_Lib.Sheet.JSON;
+      use Ada_Lib.JSON;
 
       Key_Path                   : constant String :=
                                     (if Credentials_File /= "" then
@@ -692,7 +692,7 @@ package body Ada_Lib.Sheet is
    ) return Grid_Type is
    -------------------------------------------------------------------
 
-      use Ada_Lib.Sheet.JSON;
+      use Ada_Lib.JSON;
 
       State                      : constant State_Access := Check (Handle);
       Doc                        : constant Document := Call_Api (

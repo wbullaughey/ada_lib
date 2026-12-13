@@ -100,6 +100,14 @@ package body Ada_Lib.Web.Tests is
          when Login_Error =>
             Null;
       end;
+
+      begin
+         Assert (False, "JSON was sent with http: " &
+            Session.Post_JSON ("http://example.com", "{}"));
+      exception
+         when Web_Error =>
+            Null;
+      end;
    end Unsafe_Sites;
 
    ---------------------------------------------------------------

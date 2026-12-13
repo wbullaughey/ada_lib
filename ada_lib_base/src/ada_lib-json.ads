@@ -1,4 +1,4 @@
---  A small JSON reader, enough for Google API responses, plus a string
+--  A small JSON reader, enough for the answers of web APIs, plus a string
 --  quoting function for building request bodies.
 --
 --  A Document holds the whole parsed tree; Nodes are handles into it and
@@ -7,7 +7,7 @@
 private with Ada.Containers.Vectors;
 private with Ada.Strings.Unbounded;
 
-private package Ada_Lib.Sheet.JSON is
+package Ada_Lib.JSON is
 
    Json_Error : exception;
 
@@ -68,4 +68,4 @@ private
       Nodes : Node_Stores.Vector;
    end record;
 
-end Ada_Lib.Sheet.JSON;
+end Ada_Lib.JSON;

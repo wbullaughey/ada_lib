@@ -1,4 +1,4 @@
-with Ada_Lib.Sheet.JSON;
+with Ada_Lib.JSON;
 with Ada_Lib.Sheet.Lookup;
 with AUnit.Assertions; use AUnit.Assertions;
 with AUnit.Simple_Test_Cases;

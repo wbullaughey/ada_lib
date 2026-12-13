@@ -101,6 +101,14 @@ package Ada_Lib.Web is
       Fields                     : in     Field_Array
    ) return String;
 
+   -- sends a JSON document and returns what the site answers with. see Get.
+   -- raises Web_Error, without sending it, if URL isn't https or this computer
+   function Post_JSON (
+      Session                    : in out Session_Type;
+      URL                        : in     String;
+      Document                   : in     String
+   ) return String;
+
    -- stores what URL returns in the file Path. A file that is already there is
    -- replaced, but only if the download works. see Get
    procedure Download (

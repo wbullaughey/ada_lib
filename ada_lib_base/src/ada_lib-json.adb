@@ -1,6 +1,6 @@
 with Ada.Strings.Unbounded; use Ada.Strings.Unbounded;
 
-package body Ada_Lib.Sheet.JSON is
+package body Ada_Lib.JSON is
 
    Hex_Digits : constant String := "0123456789abcdef";
 
@@ -336,4 +336,4 @@ package body Ada_Lib.Sheet.JSON is
       return To_String (Result);
    end Quote;
 
-end Ada_Lib.Sheet.JSON;
+end Ada_Lib.JSON;
