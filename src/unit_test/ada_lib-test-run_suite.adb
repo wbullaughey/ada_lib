@@ -22,6 +22,7 @@ with Ada_Lib.Options.Unit_Test;
 with Ada_Lib.OS.Tests;
 with Ada_Lib.Parser.Tests;
 with Ada_Lib.Sheet.Tests;
+with Ada_Lib.Web.Tests;
 with Ada_Lib.Socket_IO.Client.Unit_Test;
 with Ada_Lib.Socket_IO.Stream_IO.Unit_Test;
 with Ada_Lib.Strings.Maps.Unit_Tests;
@@ -102,6 +103,8 @@ begin
          Ada_Lib.Parser.Tests.Suite);
       Non_DBDaemon_Test_Suite.Add_Test (
          Ada_Lib.Sheet.Tests.Suite);
+      Non_DBDaemon_Test_Suite.Add_Test (
+         Ada_Lib.Web.Tests.Suite);
       Non_DBDaemon_Test_Suite.Add_Test (
          Ada_Lib.Help.Tests.Suite);
 --       Non_DBDaemon_Test_Suite.Add_Test (

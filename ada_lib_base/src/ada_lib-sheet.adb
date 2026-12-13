@@ -5,15 +5,16 @@ with Ada.Environment_Variables;
 with Ada.Exceptions;
 with Ada.Strings.Fixed;
 with Ada.Unchecked_Deallocation;
+with Ada_Lib.OS.Run;
 with Ada_Lib.Sheet.Base64;
 with Ada_Lib.Sheet.JSON;      use type Ada_Lib.Sheet.JSON.Value_Kind;
-with Ada_Lib.Sheet.Tools;
+with Ada_Lib.Tools;
 with Ada_Lib.Trace;           use Ada_Lib.Trace;
 with GNAT.OS_Lib;
 
 package body Ada_Lib.Sheet is
 
-   use Ada_Lib.Sheet.Tools;
+   use Ada_Lib.Tools;
 
    LF                            : constant Character := ASCII.LF;
    Api                           : constant String :=
@@ -93,7 +94,8 @@ package body Ada_Lib.Sheet is
       Write_File (Data_File, Message);
       declare
          Signature : constant String :=
-           Run ("openssl", Args, Private_Key, Status, Merge_Errors => False);
+           Ada_Lib.OS.Run.Spawn (
+              "openssl", Args, Private_Key, Status, Merge_Errors => False);
       begin
          for A of Args loop
             GNAT.OS_Lib.Free (A);
@@ -106,6 +108,9 @@ package body Ada_Lib.Sheet is
          return Signature;
       end;
    exception
+      when Fault: Ada_Lib.OS.Run.Failed =>
+         Remove_Directory (Dir);
+         raise Sheet_Error with Ada.Exceptions.Exception_Message (Fault);
       when others =>
          Remove_Directory (Dir);
          raise;

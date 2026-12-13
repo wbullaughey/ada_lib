@@ -1,48 +1,17 @@
 with Ada.Directories;
 with Ada.Environment_Variables;
+with Ada.Exceptions;
 with Ada.Streams.Stream_IO;
 with Ada.Strings.Fixed;
+with Ada.Strings.Maps;
 with Ada.Strings.Unbounded; use Ada.Strings.Unbounded;
-with GNAT.Expect;
+with Ada_Lib.OS.Run;
+with GNAT.OS_Lib;
 with Interfaces.C.Strings;
 
-package body Ada_Lib.Sheet.Tools is
-
-   use type GNAT.OS_Lib.String_Access;
+package body Ada_Lib.Tools is
 
    LF : constant Character := ASCII.LF;
-
-   function Run
-     (Program      : String;
-      Arguments    : GNAT.OS_Lib.Argument_List;
-      Input        : String;
-      Status       : out Integer;
-      Merge_Errors : Boolean := True) return String
-   is
-      Exe  : GNAT.OS_Lib.String_Access :=
-        GNAT.OS_Lib.Locate_Exec_On_Path (Program);
-      Code : aliased Integer := 0;
-   begin
-      if Exe = null then
-         raise Tool_Error with Program & " was not found on PATH";
-      end if;
-      declare
-         Output : constant String :=
-           GNAT.Expect.Get_Command_Output
-             (Exe.all, Arguments, Input, Code'Access,
-              Err_To_Out => Merge_Errors);
-      begin
-         GNAT.OS_Lib.Free (Exe);
-         Status := Code;
-         return Output;
-      end;
-   exception
-      when Tool_Error =>
-         raise;
-      when others =>
-         GNAT.OS_Lib.Free (Exe);
-         raise;
-   end Run;
 
    function Config_Quote (Value : String) return String is
       Result : Unbounded_String := To_Unbounded_String ("""");
@@ -70,31 +39,44 @@ package body Ada_Lib.Sheet.Tools is
         (1 => new String'("--config"), 2 => new String'("-"));
    begin
       return Output : constant String :=
-        Run ("curl", Args, Config & Common_Options, Status)
+        Ada_Lib.OS.Run.Spawn ("curl", Args, Config & Common_Options, Status)
       do
          for A of Args loop
             GNAT.OS_Lib.Free (A);
          end loop;
       end return;
+   exception
+      when E : Ada_Lib.OS.Run.Failed =>
+         for A of Args loop
+            GNAT.OS_Lib.Free (A);
+         end loop;
+         raise Tool_Error with Ada.Exceptions.Exception_Message (E);
    end Run_Curl;
 
    function Curl_Http (Config : String) return Http_Response is
       Status : Integer;
       Output : constant String :=
-        Run_Curl (Config & "write-out = ""\n%{http_code}""" & LF, Status);
+        Run_Curl (Config & "write-out = ""\n%{http_code} %{url_effective}""" & LF, Status);
       Split  : constant Natural :=
         Ada.Strings.Fixed.Index (Output, (1 => LF), Ada.Strings.Backward);
    begin
       if Status /= 0 then
          raise Tool_Error with
-           "curl failed (exit" & Integer'Image (Status) & "): " & Output;
+           "curl failed (exit" & Integer'Image (Status) & "): "
+           & Ada.Strings.Fixed.Trim
+               (Output (Output'First .. (if Split = 0 then Output'Last
+                                         else Split - 1)),
+                Ada.Strings.Maps.Null_Set, Ada.Strings.Maps.To_Set (LF));
       end if;
       if Split = 0 then
          raise Tool_Error with "curl returned no HTTP status";
       end if;
-      return (Status  => Natural'Value (Output (Split + 1 .. Output'Last)),
+      --  The status is always three digits, then a space and the URL.
+      return (Status  => Natural'Value (Output (Split + 1 .. Split + 3)),
               Content => To_Unbounded_String
-                           (Output (Output'First .. Split - 1)));
+                           (Output (Output'First .. Split - 1)),
+              URL     => To_Unbounded_String
+                           (Output (Split + 5 .. Output'Last)));
    exception
       when Constraint_Error =>
          raise Tool_Error with "curl returned an unreadable HTTP status";
@@ -186,4 +168,4 @@ package body Ada_Lib.Sheet.Tools is
       Close (File);
    end Write_File;
 
-end Ada_Lib.Sheet.Tools;
+end Ada_Lib.Tools;

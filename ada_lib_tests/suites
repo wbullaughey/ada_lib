@@ -112,5 +112,8 @@ Trace Exception_Test
 Trace Multi_Thread
 Trace Parsed_Time
 Trace Simple
+Web Login_Form
+Web Unsafe_Sites
+Web URLs
 
 Routines with a * are disabled by default
