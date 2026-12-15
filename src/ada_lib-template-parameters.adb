@@ -579,8 +579,9 @@ return "";
          Put_Line ("expand evaluate");
       end if;
 
-      return Numeric_Value (Expression.Expression.all.Expand (Parameters,
-         Index, Done))'img;
+      -- an operator has no text to expand, its value is evaluated
+      return Integer'image (Integer'(Expression.Expression.all.Evaluate (
+         Parameters, Index, Done)));
    end Expand;
 
    --------------------------------------------------------------------------
