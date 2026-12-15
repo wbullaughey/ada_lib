@@ -27,16 +27,14 @@ begin
          Multi_Test        => True,
          Options_Selection => Ada_Lib.Options.AUnit_Lib.
                                  Unit_Test_With_Database_And_Template);
-      Command_Parameters
-            : aliased constant Ada_Lib.Options.Argument_Array := (1 .. 0 => <>);
-      Debug : Boolean renames
-               Ada_Lib.Options.Unit_Test.Ada_Lib_AUnit.Tester_Debug;
-
+      Debug          : Boolean renames
+                        Ada_Lib.Options.Unit_Test.Ada_Lib_AUnit.Tester_Debug;
+      Nested_Program_Options
+                     : aliased Ada_Lib.Options.Unit_Test.
+                        Ada_Lib_Unit_Test_Nested_Options_Type (False);
    begin
 --Debug := True;
       Log_Here (Debug);
-      Ada_Lib.Options.Program.Set_Command_Parameters (
-         Command_Parameters'unchecked_access);
       Ada_Lib.Options.Verification.Set_Ada_Lib_Program_Options (
          Ada_Lib.Options.Verification.Verification_Program_Options_Type'class (
             Aunit_Options)'unchecked_access,
@@ -47,7 +45,7 @@ begin
          Log_Here (Debug);
          if Aunit_Options.Process (
                   Include_Options      => True,
-                  Include_Non_Options  => True,
+                  Include_Non_Options  => False,
                   Modifiers            => Ada_Lib.Help.Modifiers) then
             Log_Here (Debug);
             Aunit_Options.Post_Process;
@@ -62,23 +60,18 @@ begin
                end if;
             else
                Log_Here (Debug);
---             if Camera.Lib.Unit_Test.Has_Camera_Specification then
-                  Ada_Lib.Trace_Tasks.Start ("main");
-                  Log_Here (Debug);
-                  Ada_Lib.Test.Run_Suite (Aunit_Options);
-                  Gnoga.Application.Multi_Connect.End_Application;
-                  Log_Here (Debug, "exit on done " &
-                     Aunit_Options.Nested_Unit_Test_Options.Exit_On_Done'img);
-                  if Aunit_Options.Nested_Unit_Test_Options.Exit_On_Done then
-                     Ada_Lib.OS.Immediate_Halt (Ada_Lib.OS.No_Error);
-                  end if;
+               Ada_Lib.Trace_Tasks.Start ("main");
+               Log_Here (Debug);
+               Ada_Lib.Test.Run_Suite (Aunit_Options);
+               Gnoga.Application.Multi_Connect.End_Application;
+               Log_Here (Debug, "exit on done " &
+                  Aunit_Options.Nested_Unit_Test_Options.Exit_On_Done'img);
+               if Aunit_Options.Nested_Unit_Test_Options.Exit_On_Done then
+                  Ada_Lib.OS.Immediate_Halt (Ada_Lib.OS.No_Error);
+               end if;
 
-                  Ada_Lib.Trace_Tasks.Stop;
-                  Ada_Lib.Trace_Tasks.Report;
---             else
---                Put_Line ("Missing camera specification");
---             end if;
-
+               Ada_Lib.Trace_Tasks.Stop;
+               Ada_Lib.Trace_Tasks.Report;
             end if;
          else
             Put_Line ("Options.Process failed");

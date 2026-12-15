@@ -3,6 +3,7 @@ with Ada.Command_Line;
 with Ada.Task_Identification;
 with Ada.Text_IO; use  Ada.Text_IO;
 --with Ada_Lib.Maps.Element;
+with Ada_Lib.Options;
 with Ada_Lib.OS;
 --with Ada_Lib.Specifications;
 --with Ada_Lib.Strings;
@@ -472,8 +473,8 @@ package body Ada_Lib.Trace is
    -------------------------------------------------------------------
 
    begin
-      Log_Here (Trace_Pre_Post (Result, Enable), "result " &
-         Result'img & " " & Message, Where, Who);
+      Log_Here (Enable or else (Trace_Pre_Post_False and not Result),
+         "result " & Result'img & " " & Message, Where, Who);
       return Result;
    end Log_Here;
 
@@ -506,7 +507,8 @@ package body Ada_Lib.Trace is
    -------------------------------------------------------------------
 
    begin
-      Log_In (Enable, Message, Where, Who);
+--put_Line (here & " recursed " & recursed'img & " enable " & enable'img);
+      Log_In (Enable or else Trace_Pre_Post_False, Message, Where, Who);
 
       if Recursed then
          Put_Line ("recursive call from " & Where & " by " & Who &
@@ -545,7 +547,8 @@ package body Ada_Lib.Trace is
    -------------------------------------------------------------------
 
    begin
-      Log_Out (Trace_Pre_Post (Result, Enable),
+      Log_Out (Enable or else Trace_Pre_Post_Conditions or else
+         (Trace_Pre_Post_False and not Result),
          "result " & Result'img & " " & Message, Where, Who);
       return Result;
    end Log_Out;
@@ -562,7 +565,7 @@ package body Ada_Lib.Trace is
    begin
       if Recursed then
          Recursed := False;
-         Log_Out (Enable, Message, Where, Who);
+         Log_Out (Enable or else Trace_Pre_Post_False, Message, Where, Who);
       else
          raise Recursive_Failure with "not logged in from " & Where & " by " & Who;
       end if;
@@ -582,7 +585,7 @@ package body Ada_Lib.Trace is
    begin
       if Recursed then
          Recursed := False;
-         Log_Out (Enable,
+         Log_Out (Enable or else Trace_Pre_Post_False,
             "recursed " & Recursed'img &
             " result " & Result'img & " " & Message, Where, Who);
          return Result;
@@ -1382,7 +1385,6 @@ not_implemented;
 not_implemented;
    end Set;
 
-   ------------------------------------------------------------
    procedure Unlocked_Put (
       Enable   : in     Boolean;
       Context  : in     Context_Type;

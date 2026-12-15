@@ -14,9 +14,6 @@ with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.Template;
 with Ada_Lib.Trace; use Ada_Lib.Trace;
 with Ada_Lib.Unit_Test;
-with AUnit;
-
-pragma Elaborate_All (Aunit);
 
 -- tests for the Ada_Lib unit tests
 package body Ada_Lib.Options.AUnit_Lib is
@@ -34,7 +31,7 @@ package body Ada_Lib.Options.AUnit_Lib is
 --                                     Initialize (
 --                                        'tT', Ada_Lib.Help.Modifier) &
 --                                     Initialize (
---                                        "d", Ada_Lib.Options.Unmodified_Flag);
+--                                        "d", Ada_Lib.Help.Unmodified_Flag);
    Trace_Modifier             : character renames Ada_Lib.Help.Trace_Modifier;
 
    ----------------------------------------------------------------------------
@@ -42,7 +39,6 @@ package body Ada_Lib.Options.AUnit_Lib is
    procedure Display_Help (
                -- prints full help
      Options   : in     Aunit_Program_Options_Type;     -- only used for dispatch
-     Parameters: in     Ada_Lib.Options.Argument_Array;
      Message   : in     String := "";  -- leave blank no error help
      Halt      : in     Boolean := True) is
    ----------------------------------------------------------------------------
@@ -89,8 +85,7 @@ package body Ada_Lib.Options.AUnit_Lib is
 --
 --    end loop;
 
-      Program.Program_Options_Type (Options).Display_Help (
-         Program.Get_Command_Parameters.all, "", False);
+      Program.Program_Options_Type (Options).Display_Help ("", False);
 --    Options.Program_Help (Trace_Mode);
 --    Options.Get_Read_Only_Nested_Program_Options.Program_Help (Trace_Mode);
 
@@ -437,8 +432,7 @@ return false;
                Iterator, Option) or else
             Options.GNOGA_Unit_Test_Options.Process_Option (
                Iterator, Option) or else
-            Options.Nested_Unit_Test_Options.Process_Option (Iterator, Option),
-            Trace_Options or Debug);
+            Options.Nested_Unit_Test_Options.Process_Option (Iterator, Option));
 --          Program.Program_Options_Type (Options).Process_Option (
 --               Iterator, Option),
 --             Trace_Options or Debug, Option.Image & " processed");
@@ -460,15 +454,15 @@ return false;
 
       when Program_Mode =>
          Ada_Lib.Help.Create_Option (Trace_Option, True, "trace options",
-            "ada_lib trace options", Component, Ada_Lib.Options.Unmodified_Flag);
+            "ada_lib trace options", Component, Ada_Lib.Help.Unmodified_Flag);
 
       when Trace_Mode =>
-         Ada_Lib.Help.Set_Has_Trace (Trace_Option, Ada_Lib.Options.Unmodified_Flag);
+         Ada_Lib.Help.Set_Has_Trace (Trace_Option, Ada_Lib.Help.Unmodified_Flag);
          Put_Line (Ada_Lib.Trace.Who & " trace options (-" &
             Trace_Option & ")");
          Put_Line ("      a               all");
          Put_Line ("      A               AUnit debug");
-         Put_Line ("      c               Ada_Lib.Configuration.Test");
+         Put_Line ("      c               configuration");
          Put_Line ("      C               command line iterator");
          Put_Line ("      d               directory compare and copy");
          Put_Line ("      h               help test");
@@ -509,10 +503,9 @@ return false;
             Options.Database_Only.Program_Help (Help_Mode);
 
       end case;
-      Options.Ada_Lib_Trace_Options.Program_Help (Help_Mode);
       Options.GNOGA_Unit_Test_Options.Program_Help (Help_Mode);
       Options.Nested_Unit_Test_Options.Program_Help (Help_Mode);
---    Ada_Lib.Options.Program.Program_Options_Type'class (Options).Program_Help (Help_Mode);
+--    Program.Program_Options_Type (Options).Program_Help (Help_Mode);
 
       Log_Out (Debug or Trace_Options);
    end Program_Help;
@@ -569,7 +562,7 @@ return false;
 
                      when 'a' =>
                         Ada_Lib_Command_Line_Iterator.Tests_Debug := True;
-                        Ada_Lib.Configuration.Tests.Set_Debug;
+                        Ada_Lib.Configuration.Tests.Debug := True;
                         Ada_Lib.Database.Server.Tests.Debug := True;
                         AUnit.Debug := True;
                         Ada_Lib.Mail.Tests.Debug := True;
@@ -589,10 +582,10 @@ return false;
                         Unit_Test.Ada_Lib_Options_Unit_Test.Client_Debug := True;
 
                      when 'A' =>
-                           Standard.AUnit.Debug := True;
+                        AUnit.Debug := True;
 
                      when 'c' =>
-                        Ada_Lib.Configuration.Tests.Set_Debug;
+                        Ada_Lib.Configuration.Tests.Debug := True;
 
                      when 'C' =>
                         Ada_Lib_Command_Line_Iterator.Tests_Debug := True;
@@ -666,15 +659,11 @@ return false;
 begin
 -- AUnit_Lib_Options := Protected_Options'access;
 -- Elaborate := True;
-   Debug := False;
    Debug := Debug or Debug_All;
 --Trace_Options := True;
 --debug := True;
 --Protected_Options.Tester_Debug := True;
-   Log_Here (Elaborate or Trace_Options or Debug,
-      "elaborate " & Elaborate'img &
-      " Trace_Options " & Trace_Options'img &
-      " Debug " & Debug'img);
+   Log_Here (Elaborate or Trace_Options or Debug);
 
 exception
    when Fault: others =>

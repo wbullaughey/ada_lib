@@ -12,7 +12,7 @@ with Ada_Lib.Options.Runstring;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.Trace; use Ada_Lib.Trace;
 --with Ada_Lib.Unit_Test.Test_Cases;
-with AUnit.Ada_Lib; -- debug moved to Ada_Lib.Options.Aunit
+--with AUnit.Ada_Lib; -- debug moved to Ada_Lib.Options.Aunit
 --with Debug_Options;
 
 -- pragma Elaborate (Ada_Lib.OS);
@@ -365,11 +365,14 @@ return "";
                      end;
 
                   when 'l' =>
+log_here;
                      if Options.Routine.Length > 0 or else
                            Options.Suite_Name.Length > 0 then
+log_here;
                         Bad_Options;
                      end if;
                      Options.Mode := List_Suites;
+log_here;
 
                   when 'm' =>    -- manual operation
                      Options.Manual := True;
@@ -412,9 +415,6 @@ return "";
                         Put_Line ("random seed" & Options.Random_Seed_Count'img & " =" &
                            Options.Random_Seeds (Options.Random_Seed_Count)'img);
                      end if;
-
-                  when 's' =>
-                     Options.Short_Test := True;
 
                   when 'S' =>
                      Options.Report_Random := True;
@@ -479,15 +479,15 @@ return "";
 
       when Ada_Lib.Options.Program_Mode =>
          -- options without modifier
-         Ada_Lib.Help.Create_Option ('e', False, "routine", "routine to test.", Component, Ada_Lib.Options.Unmodified_Flag);
+         Ada_Lib.Help.Create_Option ('e', False, "routine", "routine to test.", Component, Ada_Lib.Help.Unmodified_Flag);
          Ada_Lib.Help.Create_Option ('s', False, "suite to test", "select test suite to run.",
-            Component, Ada_Lib.Options.Unmodified_Flag);
+            Component, Ada_Lib.Help.Unmodified_Flag);
          Ada_Lib.Help.Create_Option ('A', False, "suites", "enable default disabled suites.",
             Component, Ada_Lib.Help.Modifier);
          Ada_Lib.Help.Create_Option ('U', True, "unit test trace Ada_Lib",
-            "select trace", Component, Ada_Lib.Options.Unmodified_Flag);
+            "select trace", Component, Ada_Lib.Help.Unmodified_Flag);
          Ada_Lib.Help.Create_Option ('x', False, "", "exit on tests complete", Component,
-            Ada_Lib.Options.Unmodified_Flag);
+            Ada_Lib.Help.Unmodified_Flag);
          -- options with modifier
          Ada_Lib.Help.Create_Option ('d', False, "", "driver suites", Component,
             Ada_Lib.Help.Modifier);
@@ -496,15 +496,13 @@ return "";
          Ada_Lib.Help.Create_Option ('m', False, "", "manual operations.", Component,
             Ada_Lib.Help.Modifier);
          Ada_Lib.Help.Create_Option ('n', False, "", "no camera", Component,
-            Ada_Lib.Options.Unmodified_Flag);
+            Ada_Lib.Help.Unmodified_Flag);
          Ada_Lib.Help.Create_Option ('S', False, "trace options", "trace flags",
-            Component, Ada_Lib.Options.Unmodified_Flag);
+            Component, Ada_Lib.Help.Unmodified_Flag);
          Ada_Lib.Help.Create_Option ('n', False, "number of random seeds", "number seeds.",
             Component,
             Ada_Lib.Help.Modifier);
          Ada_Lib.Help.Create_Option ('P', False, "", "Print test suites.", Component,
-            Ada_Lib.Help.Modifier);
-         Ada_Lib.Help.Create_Option ('s', False, "", "short test", Component,
             Ada_Lib.Help.Modifier);
          Ada_Lib.Help.Create_Option ('S', False, "", "report random seed", Component,
             Ada_Lib.Help.Modifier);
@@ -514,7 +512,7 @@ return "";
             Ada_Lib.Help.Modifier);
 
       when Ada_Lib.Options.Trace_Mode =>
-         Ada_Lib.Help.Set_Has_Trace ('U', Ada_Lib.Options.Unmodified_Flag);
+         Ada_Lib.Help.Set_Has_Trace ('U', Ada_Lib.Help.Unmodified_Flag);
          Put_Line ("Ada_Lib unit test library trace options (-" &
             Trace_Option & ")");
          Put_Line ("      a               all");
@@ -536,9 +534,7 @@ return "";
          Put_Line ("      u               Ada_Lib.Unit_Test.Debug Library");
          Put_Line ("      U               Ada_Lib.Unit_Test.Test_Cases.Debug Library");
          Put_Line ("      " & Trace_Modifier &
-                         "a              Ada_Lib_Aunit.Debug");
-         Put_Line ("      " & Trace_Modifier &
-                         "A              AUnit.Ada_Lib.Debug");
+                         "a              AUnit.Ada_Lib.Debug");
          Put_Line ("      " & Trace_Modifier &
                          "s              Ada_Lib.Unit_Test.Test_States.Debug");
          Put_Line ("      " & Trace_Modifier &
@@ -640,8 +636,7 @@ return "";
    begin
       Log_In (Trace_Options or Debug,  Quote ("parameter", Parameter));
       for Trace of Parameter loop
-         Log_Here (Trace_Options or Debug, Quote ("trace", Trace) &
-            " Suboption " & Suboption'img);
+         Log_Here (Trace_Options or Debug, Quote ("trace", Trace));
 
          case Suboption is
             when Plain =>
@@ -650,6 +645,7 @@ return "";
 
                   when 'a' =>
                      Debug := True;
+                     Ada_Lib.Trace.Trace_Exceptions := True;
                      Ada_Lib.Trace.Trace_Pre_Post_Conditions := True;
                      Ada_Lib.Trace.Trace_Set_Up_Tear_Down := True;
                      Ada_Lib.Trace.Trace_Tests := True;
@@ -668,13 +664,15 @@ return "";
                      Options.Debug := True;
                      Ada_Lib_Unit_Test_Test_Cases.Debug := True;
                      Ada_Lib_Test_States.Debug := True;
-                     Standard.AUnit.Ada_Lib.Debug := True;
 
                   when 'A' =>
                      Ada_Lib.Trace.Trace_Tests := True;
 
                   when 'd' =>
                      Ada_Lib_Database_Unit_Test.Debug := True;
+
+                  when 'e' =>
+                     Ada_Lib.Trace.Trace_Exceptions := True;
 
                   when 'E' =>
                      Ada_Lib_Event_Unit_Test.Debug := True;
@@ -739,9 +737,6 @@ return "";
 
                   when 'a' =>
                      Ada_Lib_Aunit.Debug := True;
-
-                  when 'A' =>
-                     Standard.AUnit.Ada_Lib.Debug := True;
 
                   when 's' =>
                      Ada_Lib_Test_States.Debug := True;

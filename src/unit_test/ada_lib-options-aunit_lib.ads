@@ -1,5 +1,4 @@
 with Ada_Lib.Database.Connection;
---with Ada_Lib.Help;
 with Ada_Lib.Options.Database;
 with Ada_Lib.GNOGA.Unit_Test.Options;
 with Ada_Lib.Options.Program;
@@ -83,7 +82,6 @@ package Ada_Lib.Options.AUnit_Lib is
    procedure Display_Help (
                               -- prints full help, aborts program
      Options   : in     Aunit_Program_Options_Type;  -- only used for dispatch
-     Parameters: in     Ada_Lib.Options.Argument_Array;
      Message   : in     String := "";   -- leave blank no error help
      Halt      : in     Boolean := True);
 
@@ -109,9 +107,9 @@ package Ada_Lib.Options.AUnit_Lib is
    function Initialize (
      Options                     : in out Aunit_Program_Options_Type;
      From                        : in     String := Standard.Ada_Lib.Trace.Here
-   ) return Boolean;
--- with pre    => not Options.Verify_Step (Initialized),
---      Post   => Options.Verify_Step (Initialized);
+   ) return Boolean
+   with pre    => not Options.Verify_Step (Initialized),
+        Post   => Options.Verify_Step (Initialized);
 
    overriding
    function Process (     -- process command line options

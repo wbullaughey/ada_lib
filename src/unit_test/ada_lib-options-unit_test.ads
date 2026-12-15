@@ -53,7 +53,6 @@ package Ada_Lib.Options.Unit_Test is
       Random_Seed_Mode  : Random_Seed_Mode_Type := Seed_Not_Set;
       Report_Random     : Boolean := False;
       Routine           : Ada_Lib.Strings.Unlimited.String_Type;
-      Short_Test        : Boolean := False;
       Suite_Name        : Ada_Lib.Strings.Unlimited.String_Type;
       Suite_Set         : Suite_Set_Type := (others => False);
    end record;
@@ -88,9 +87,9 @@ package Ada_Lib.Options.Unit_Test is
    function Initialize (
      Options                     : in out Ada_Lib_Unit_Test_Nested_Options_Type;
      From                        : in     String := Standard.Ada_Lib.Trace.Here
-   ) return Boolean;
--- with pre    => not Options.Verify_Step (Initialized),
---      Post   => Options.Verify_Step (Initialized);
+   ) return Boolean
+   with pre    => not Options.Verify_Step (Initialized),
+        Post   => Options.Verify_Step (Initialized);
 
    overriding
    procedure Post_Process (      -- final initialization
