@@ -610,6 +610,13 @@ not_implemented;
             Ada.Strings.Outside, First, Last);
          Log_Here (Trace_Compile, "first" & First'img & " last" & Last'img);
 
+         -- a word ends where a command or variable starts, as in
+         -- "branch@@ELSE@@"
+         if End_Field > 0 and then First < End_Field and then
+               Last >= End_Field then
+            Last := End_Field - 1;
+         end if;
+
          if Last > 0 and then (
                End_Field = 0 or else First < End_Field) then
             declare
