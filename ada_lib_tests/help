@@ -23,7 +23,7 @@ test_ada_lib <command line options>:
     -x                            : exit on tests complete            (test_ada_lib)
     -@A <suites>                  : enable default disabled suites.   (test_ada_lib)
     -@b <database>                : remote database.                  (Ada_Lib.Options.Database)
-    -@c                           : trace test condition              (Ada_Lib)
+    -@c                           : test condition (fewer cycles)     (Ada_Lib)
     -@d                           : driver suites                     (test_ada_lib)
     -@G <trace options>           : trace flags.                      (GNOGA_Ada_Lib)
     -@i                           : indent trace                      (Ada_Lib)
