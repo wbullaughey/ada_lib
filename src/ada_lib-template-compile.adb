@@ -166,8 +166,15 @@ package body Ada_Lib.Template.Compile is
       procedure Return_Token (
          Returned       : in   Ada_Lib.Template.Token.Token_Class);
 
+      function Scan_Token (
+         In_Expression     : in   Boolean
+      ) return Ada_Lib.Template.Token.Token_Class;
+
       Parsed               : Unlimited_String_Type;
       Source               : Unlimited_String_Type;
+      -- the text of the source the last token was read from, which
+      -- Return_Token puts back
+      Consumed             : Unlimited_String_Type;
 
       ----------------------------------------------------------------------
       function Create_Evaluate (
@@ -278,6 +285,26 @@ package body Ada_Lib.Template.Compile is
       ) return Ada_Lib.Template.Token.Token_Class is
       ----------------------------------------------------------------------
 
+         Before            : constant String := Source.Coerce;
+
+      begin
+         declare
+            Result         : constant Ada_Lib.Template.Token.Token_Class :=
+                              Scan_Token (In_Expression);
+         begin
+            -- the tokens are all taken from the start of the source
+            Consumed := Ada_Lib.Strings.Unlimited.Coerce (
+               Before (Before'first .. Before'last - Source.Length));
+            return Result;
+         end;
+      end Next_Token;
+
+      ----------------------------------------------------------------------
+      function Scan_Token (
+         In_Expression     : in   Boolean
+      ) return Ada_Lib.Template.Token.Token_Class is
+      ----------------------------------------------------------------------
+
       begin
          Log_In (Trace_Compile, "in expression " & In_Expression'img &
             Quote (" source element 1,2 ", String'(Source.Coerce) (1 .. 2)) &
@@ -319,7 +346,7 @@ package body Ada_Lib.Template.Compile is
             Log_Out (Trace_Compile, Quote ("result", Result.Image));
             return Result;
          end;
-      end Next_Token;
+      end Scan_Token;
 
       ----------------------------------------------------------------------
       procedure Parse_Expression (
@@ -711,22 +738,28 @@ not_implemented;
          Returned       : in   Ada_Lib.Template.Token.Token_Class) is
       ----------------------------------------------------------------------
 
-         Parsed_Length     : constant Natural := Parsed.Length;
-         Returned_Length      : constant Natural := Ada_Lib.Template.Token.Length (Returned);
+         pragma Unreferenced (Returned);
 
       begin
-         Log_In (Trace_Compile, "return '" & Parsed.Slice (
-            Parsed_Length - Returned_Length + 1, Parsed_Length) & "'");
+         -- the length of a token isn't always that of its text: a variable
+         -- has its name, @@END_IF@@ has that of End_If_Token
+         Log_Here (Trace_Compile, Consumed.Quote ("return"));
 
-         Source.Insert (1, Parsed.Slice (Parsed_Length - Returned_Length + 1, Parsed_Length));
-         Parsed.Delete (Parsed_Length - Returned_Length + 1, Parsed_Length);
+         Source.Insert (1, Consumed.Coerce);
+         Consumed := Ada_Lib.Strings.Unlimited.Null_String;
       end Return_Token;
       ----------------------------------------------------------------------
 
    begin
       Source.Construct (File_Contents);
       Process_Source (Top_Level, Template.List);
-      return Parsed.Coerce;
+      -- Parsed has the text of every part of an @@IF@@, the list has what
+      -- the conditions choose
+      if Template.List = Null then
+         return "";
+      else
+         return Template.List.Expand (Parameters);
+      end if;
    end Compile;
 
    --------------------------------------------------------------------------
