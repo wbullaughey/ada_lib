@@ -10,6 +10,13 @@ package body Ada_Lib.Web is
 
    LF                            : constant Character := ASCII.LF;
 
+   -- the name requests give, a browser's: some sites, such as IconCMO's,
+   -- answer curl's own with HTTP 403
+   User_Agent                    : constant String :=
+                                    "Mozilla/5.0 (Macintosh; Intel Mac OS X " &
+                                    "10_15_7) AppleWebKit/537.36 (KHTML, " &
+                                    "like Gecko) Chrome/131.0 Safari/537.36";
+
    -------------------------------------------------------------------
    -- makes a request, Options are added to curl's configuration.
    -- raises an exception unless the site answers with success
@@ -38,6 +45,9 @@ package body Ada_Lib.Web is
                                     "location" & LF &
                                     "max-redirs = 20" & LF &
                                     "compressed" & LF &
+                                    -- some sites refuse curl's own name
+                                    "user-agent = " & Config_Quote (
+                                       User_Agent) & LF &
                                     "cookie = " & Jar & LF &
                                     "cookie-jar = " & Jar & LF &
                                     -- don't go from https to http
