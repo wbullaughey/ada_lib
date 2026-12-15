@@ -1,4 +1,5 @@
 
+with Ada.Characters.Handling;
 with Ada.Characters.Latin_1;
 with Ada.IO_Exceptions;
 with Ada.Strings.Maps.Constants;
@@ -280,6 +281,90 @@ package body Ada_Lib.Template.Compile is
       end Find_Parameter;
 
       ----------------------------------------------------------------------
+      -- the whole number a token is: a number in the text, or the value
+      -- of a variable. Needs is what the command needs, for the errors,
+      -- such as "@@+@@ needs two numbers".
+      function Token_Number (
+         Token                   : in     Ada_Lib.Template.Token.Token_Class;
+         Needs                   : in     String
+      ) return Integer is
+      ----------------------------------------------------------------------
+
+      begin
+         if Token = Ada_Lib.Template.Token.End_Of_File_Token then
+            raise Syntax_Error with Needs & ", the template ends first";
+         end if;
+
+         if Token'tag /= Ada_Lib.Template.Token.String_Token_Type'tag and then
+               Token'tag /= Ada_Lib.Template.Token.Variable_Token_Type'tag then
+            raise Syntax_Error with Needs & ", not " &
+               Ada_Lib.Template.Token.Image (Token);
+         end if;
+
+         declare
+            Contents             : constant String :=
+                                    Ada_Lib.Template.Token.String_Token_Type (
+                                       Token).Contents.Coerce;
+            Text                 : constant String :=
+                                    (if Token'tag =
+                                       Ada_Lib.Template.Token.Variable_Token_Type'tag
+                                    then
+                                       Find_Parameter (Contents)
+                                    else
+                                       Contents);
+            -- a number on the next line has the line break before it
+            Number               : constant String := Ada.Strings.Fixed.Trim (
+                                    Text, White_Space_Set, White_Space_Set);
+            Is_Variable          : constant Boolean := Token'tag =
+                                    Ada_Lib.Template.Token.Variable_Token_Type'tag;
+            -- after the number, such as the comma of "4,"
+            Rest                 : Natural := Number'first;
+
+         begin
+            Log_Here (Trace_Compile, Quote ("number", Number));
+            if Rest <= Number'last and then Number (Rest) = '-' then
+               Rest := Rest + 1;
+            end if;
+            while Rest <= Number'last and then
+                  Ada.Characters.Handling.Is_Digit (Number (Rest)) loop
+               Rest := Rest + 1;
+            end loop;
+
+            -- the value of a variable has to be all number
+            if not Is_Numeric (Number) or else
+                  (Is_Variable and then Rest <= Number'last) then
+               raise Syntax_Error with Quote (Needs & ", not", Number);
+            end if;
+
+            -- what follows the number in the text stays in the source
+            Source.Insert (1, Number (Rest .. Number'last));
+            return Integer'value (Number (Number'first .. Rest - 1));
+         end;
+      end Token_Number;
+
+      ----------------------------------------------------------------------
+      -- the next token of an expression that isn't only blanks and line
+      -- breaks, which Next_Token doesn't skip
+      function Next_Operand
+      return Ada_Lib.Template.Token.Token_Class is
+      ----------------------------------------------------------------------
+
+         Token                   : constant Ada_Lib.Template.Token.Token_Class :=
+                                    Next_Token (True);
+
+      begin
+         if Token'tag = Ada_Lib.Template.Token.String_Token_Type'tag and then
+               Ada.Strings.Fixed.Trim (
+                  Ada_Lib.Template.Token.String_Token_Type (
+                     Token).Contents.Coerce,
+                  White_Space_Set, White_Space_Set) = "" then
+            return Next_Operand;
+         else
+            return Token;
+         end if;
+      end Next_Operand;
+
+      ----------------------------------------------------------------------
       function Next_Token (
          In_Expression     : in   Boolean
       ) return Ada_Lib.Template.Token.Token_Class is
@@ -546,21 +631,67 @@ Expression := null;
                            Create_Entry (Create_Table (List));
                         end;
 
-                     when Ada_Lib.Template.Add_Token |
-                           Ada_Lib.Template.And_Token |
-                           Ada_Lib.Template.Equal_Token |
-                           Ada_Lib.Template.Greater_Token |
-                           Ada_Lib.Template.Greater_Equal_Token |
-                           Ada_Lib.Template.Less_Token |
-                           Ada_Lib.Template.Less_Equal_Token |
-                           Ada_Lib.Template.Not_Token |
-                           Ada_Lib.Template.Not_Equal_Token |
-                           Ada_Lib.Template.Or_Token |
-                           Ada_Lib.Template.Subtract_Token =>
-                        -- an operator is only in an expression
-                        raise Syntax_Error with Ada.Strings.Fixed.Trim (
-                           Consumed.Coerce, Ada.Strings.Both) &
-                           " is an operator, it can't be a command";
+                     when Ada_Lib.Template.Operator_Type =>
+                        -- @@+@@ a b, @@not@@ a and the others: the result of
+                        -- the next tokens takes their place in the source, to
+                        -- be read as text. A comparison, and, or and not give
+                        -- 1 for true and 0 for false.
+                        declare
+                           Operator : constant Ada_Lib.Template.Terminal_Type :=
+                                       Ada_Lib.Template.Token.Terminal (
+                                          Ada_Lib.Template.Token.Terminal_Token_Type (Next));
+                           Command  : constant String := Ada.Strings.Fixed.Trim (
+                                       Consumed.Coerce, White_Space_Set,
+                                       White_Space_Set);
+                           Needs    : constant String := Command &
+                                       (if Operator = Ada_Lib.Template.Not_Token then
+                                          " needs a number"
+                                       else
+                                          " needs two numbers");
+                           Truth    : constant array (Boolean) of Integer := (
+                                       False => 0,
+                                       True  => 1);
+                           Left     : constant Integer :=
+                                       Token_Number (Next_Operand, Needs);
+                           Result   : Integer;
+                        begin
+                           if Operator = Ada_Lib.Template.Not_Token then
+                              Result := Truth (Left = 0);
+                           else
+                              declare
+                                 Right : constant Integer :=
+                                          Token_Number (Next_Operand, Needs);
+                              begin
+                                 case Ada_Lib.Template.Binary_Opcodes_Type'(
+                                       Operator) is
+                                    when Ada_Lib.Template.Add_Token =>
+                                       Result := Left + Right;
+                                    when Ada_Lib.Template.Subtract_Token =>
+                                       Result := Left - Right;
+                                    when Ada_Lib.Template.Greater_Token =>
+                                       Result := Truth (Left > Right);
+                                    when Ada_Lib.Template.Greater_Equal_Token =>
+                                       Result := Truth (Left >= Right);
+                                    when Ada_Lib.Template.Less_Token =>
+                                       Result := Truth (Left < Right);
+                                    when Ada_Lib.Template.Less_Equal_Token =>
+                                       Result := Truth (Left <= Right);
+                                    when Ada_Lib.Template.And_Token =>
+                                       Result := Truth (Left /= 0 and Right /= 0);
+                                    when Ada_Lib.Template.Or_Token =>
+                                       Result := Truth (Left /= 0 or Right /= 0);
+                                    when Ada_Lib.Template.Equal_Token =>
+                                       Result := Truth (Left = Right);
+                                    when Ada_Lib.Template.Not_Equal_Token =>
+                                       Result := Truth (Left /= Right);
+                                 end case;
+                              end;
+                           end if;
+                           Log_Here (Trace_Compile, Command & Left'img &
+                              " result" & Result'img);
+                           Source.Insert (1, Ada.Strings.Fixed.Trim (
+                              Integer'image (Result), Ada.Strings.Both));
+                        end;
                   end case;
                else
                   pragma Assert (False);
@@ -695,7 +826,10 @@ Expression := null;
             Source.Delete (1, End_Field + 1);
 
             for Index in Terminal_Table'range loop
-               if Terminal = Terminal_Table (Index).Name.all then
+               -- Terminal is in capitals, some names in the table aren't
+               if Terminal = Ada.Strings.Fixed.Translate (
+                     Terminal_Table (Index).Name.all,
+                     Ada.Strings.Maps.Constants.Upper_Case_Map) then
                   declare
                      Result      : constant Ada_Lib.Template.Token.Token_Class :=
                                     Ada_Lib.Template.Token.Terminal_Token (

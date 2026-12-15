@@ -268,8 +268,11 @@ package body Ada_Lib.Template is
                        Ada.Strings.Maps.Constants.Decimal_Digit_Set,
                          Ada.Strings.Outside);
 
+                 -- Index gives the first character after the digits
                  if End_Digits = 0 then
                     End_Digits := Trimmed_2'last;
+                 else
+                    End_Digits := End_Digits - 1;
                  end if;
 
                  return Sign *Integer'value (Trimmed_2 (
