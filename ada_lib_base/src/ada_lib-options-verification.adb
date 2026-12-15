@@ -181,6 +181,7 @@ not_implemented;
          Tag_Name ("options", Options.all'tag) &
          Tag_Name (" nested options", Nested_Options.all'tag),
          Who & " " & Here);
+--    Ada.Assertions.Assert (Options.Verification_Nested_Options /= Null);
       Modifialbe_Verification_Options := Options;
       Modifialbe_Verification_Options.Verification_Nested_Options :=
          Nested_Options;
