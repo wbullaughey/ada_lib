@@ -557,7 +557,10 @@ Expression := null;
                            Ada_Lib.Template.Not_Equal_Token |
                            Ada_Lib.Template.Or_Token |
                            Ada_Lib.Template.Subtract_Token =>
-not_implemented;
+                        -- an operator is only in an expression
+                        raise Syntax_Error with Ada.Strings.Fixed.Trim (
+                           Consumed.Coerce, Ada.Strings.Both) &
+                           " is an operator, it can't be a command";
                   end case;
                else
                   pragma Assert (False);
@@ -633,7 +636,8 @@ not_implemented;
                         return Ada_Lib.Template.Token.Operator_Token_Type'(
                            Operator         => Terminal_Table (Index).Terminal);
                      else
-not_implemented;
+                        raise Syntax_Error with Quote (
+                           "an operator by itself in text", Symbol);
                      end if;
                   end if;
                end loop;
