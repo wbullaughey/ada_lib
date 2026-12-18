@@ -379,7 +379,7 @@ package body Ada_Lib.Sheet is
       end if;
 
       declare
-         Doc                     : constant Document := Call_Api (
+         Doc                     : constant JSON.Document := Call_Api (
                                     State, "GET",
                                     Api & To_String (State.Id) & "?fields=" &
                                     Percent_Encode (
@@ -920,6 +920,63 @@ package body Ada_Lib.Sheet is
       Write_Updates (Handle,
          (1 => To_Update (Row, First_Column, Values)), Input);
    end Write_Array;
+
+   -------------------------------------------------------------------
+   -- the sheetId of the handle's tab, which deleteDimension needs: a tab is
+   -- opened by name, and a name is a range rather than a sheet
+   function Tab_Gid (
+      Handle                     : in     Handle_Type'class
+   ) return String is
+   -------------------------------------------------------------------
+
+      State                      : constant State_Access := Check (Handle);
+
+   begin
+      Load_Tabs (State);
+      for Index in 1 .. State.Tab_Titles.Last_Index loop
+         if State.Tab_Titles (Index) = Handle.Tab then
+            return To_String (State.Tab_Gids (Index));
+         end if;
+      end loop;
+      raise Sheet_Error with "the spreadsheet has no tab named """ &
+         To_String (Handle.Tab) & """";
+   end Tab_Gid;
+
+   -------------------------------------------------------------------
+   procedure Delete_Rows (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      Count                      : in     Positive := 1) is
+   -------------------------------------------------------------------
+
+      State                      : constant State_Access := Check (Handle);
+      -- the API counts rows from 0, and takes the end of a range as one past
+      -- its last row
+      First                      : constant Long_Long_Integer :=
+                                    Long_Long_Integer (Row) - 1;
+
+   begin
+      Log_Here (Debug, "delete" & Count'Image & " row(s) of " &
+         To_String (Handle.Tab) & " at" & Row'Image);
+      declare
+         Doc                     : constant JSON.Document := Call_Api (
+                                    State, "POST",
+                                    Api & To_String (State.Id) &
+                                       ":batchUpdate",
+                                    "{""requests"":[{""deleteDimension"":" &
+                                    "{""range"":{""sheetId"":" &
+                                    Tab_Gid (Handle) &
+                                    ",""dimension"":""ROWS""," &
+                                    """startIndex"":" & Image (First) &
+                                    ",""endIndex"":" &
+                                    Image (First +
+                                       Long_Long_Integer (Count)) &
+                                    "}}}]}");
+         pragma Unreferenced (Doc);
+      begin
+         Null;
+      end;
+   end Delete_Rows;
 
    -------------------------------------------------------------------
    procedure Write_Updates (

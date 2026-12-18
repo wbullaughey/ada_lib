@@ -199,6 +199,16 @@ package Ada_Lib.Sheet is
       Values                     : in     Value_Array;
       Input                      : in     Input_Type := As_Typed);
 
+   -- removes Count rows from the tab, beginning at Row, so that every row
+   -- below them moves up. The rows of a Grid_Type read earlier, and any row
+   -- number taken from one, are stale afterwards. Deleting several rows one
+   -- call at a time therefore goes from the bottom up, so that the rows still
+   -- to go keep the numbers they were found at.
+   procedure Delete_Rows (
+      Handle                     : in     Handle_Type;
+      Row                        : in     Row_Type;
+      Count                      : in     Positive := 1);
+
    -- "C" => 3, "aa" => 27. raises Sheet_Error if not a column's letters
    function To_Column (
       Letters                    : in     String
