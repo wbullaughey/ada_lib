@@ -209,6 +209,40 @@ package Ada_Lib.Sheet is
       Row                        : in     Row_Type;
       Count                      : in     Positive := 1);
 
+   -- removes Count columns from the tab, beginning at Column, so that every
+   -- column to their right moves left. A Grid_Type read earlier, and any
+   -- column number taken from one, are stale afterwards. A formula in a
+   -- neighbouring column that refers to a deleted cell is left broken, so
+   -- write any value it holds before deleting.
+   procedure Delete_Columns (
+      Handle                     : in     Handle_Type;
+      Column                     : in     Column_Type;
+      Count                      : in     Positive := 1);
+
+   -- adds Count empty columns to the tab at Column, so that the column that
+   -- was there and every one to its right move right. They take their width
+   -- and formatting from the column to their left, as "insert column right"
+   -- does in the sheet itself, but not its data validation: a checkbox
+   -- column is inherited as an empty one that looks the same, so call
+   -- Set_Checkboxes to give the new column its ticks. Their cells are empty,
+   -- and a Grid_Type read earlier is stale afterwards.
+   procedure Insert_Columns (
+      Handle                     : in     Handle_Type;
+      Column                     : in     Column_Type;
+      Count                      : in     Positive := 1);
+
+   -- gives every cell of Column from First_Row to Last_Row a checkbox: the
+   -- TRUE/FALSE tick a schedule is filled in with. Inserting a column copies
+   -- the look of its neighbour but not its data validation, and a column
+   -- without the validation shows TRUE and FALSE as words, so a column added
+   -- to a schedule is given it here rather than copied from a neighbour that
+   -- may have been added the same way and have none either.
+   procedure Set_Checkboxes (
+      Handle                     : in     Handle_Type;
+      Column                     : in     Column_Type;
+      First_Row                  : in     Row_Type;
+      Last_Row                   : in     Row_Type);
+
    -- "C" => 3, "aa" => 27. raises Sheet_Error if not a column's letters
    function To_Column (
       Letters                    : in     String

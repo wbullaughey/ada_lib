@@ -977,6 +977,127 @@ package body Ada_Lib.Sheet is
          Null;
       end;
    end Delete_Rows;
+   -------------------------------------------------------------------
+   procedure Delete_Columns (
+      Handle                     : in     Handle_Type;
+      Column                     : in     Column_Type;
+      Count                      : in     Positive := 1) is
+   -------------------------------------------------------------------
+
+      State                      : constant State_Access := Check (Handle);
+      -- the API counts columns from 0, and takes the end of a range as one
+      -- past its last column
+      First                      : constant Long_Long_Integer :=
+                                    Long_Long_Integer (Column) - 1;
+
+   begin
+      Log_Here (Debug, "delete" & Count'Image & " column(s) of " &
+         To_String (Handle.Tab) & " at" & Column'Image);
+      declare
+         Doc                     : constant JSON.Document := Call_Api (
+                                    State, "POST",
+                                    Api & To_String (State.Id) &
+                                       ":batchUpdate",
+                                    "{""requests"":[{""deleteDimension"":" &
+                                    "{""range"":{""sheetId"":" &
+                                    Tab_Gid (Handle) &
+                                    ",""dimension"":""COLUMNS""," &
+                                    """startIndex"":" & Image (First) &
+                                    ",""endIndex"":" &
+                                    Image (First +
+                                       Long_Long_Integer (Count)) &
+                                    "}}}]}");
+         pragma Unreferenced (Doc);
+      begin
+         Null;
+      end;
+   end Delete_Columns;
+
+   -------------------------------------------------------------------
+   procedure Insert_Columns (
+      Handle                     : in     Handle_Type;
+      Column                     : in     Column_Type;
+      Count                      : in     Positive := 1) is
+   -------------------------------------------------------------------
+
+      State                      : constant State_Access := Check (Handle);
+      First                      : constant Long_Long_Integer :=
+                                    Long_Long_Integer (Column) - 1;
+
+   begin
+      Log_Here (Debug, "insert" & Count'Image & " column(s) in " &
+         To_String (Handle.Tab) & " at" & Column'Image);
+      declare
+         -- inheritFromBefore takes the new columns' look from the column to
+         -- their left, which is what keeps the checkboxes and the date
+         -- format of a rolled schedule. It cannot be used at column 1, which
+         -- has nothing to its left, so there the sheet's own default is
+         -- taken instead.
+         Doc                     : constant JSON.Document := Call_Api (
+                                    State, "POST",
+                                    Api & To_String (State.Id) &
+                                       ":batchUpdate",
+                                    "{""requests"":[{""insertDimension"":" &
+                                    "{""range"":{""sheetId"":" &
+                                    Tab_Gid (Handle) &
+                                    ",""dimension"":""COLUMNS""," &
+                                    """startIndex"":" & Image (First) &
+                                    ",""endIndex"":" &
+                                    Image (First +
+                                       Long_Long_Integer (Count)) &
+                                    "},""inheritFromBefore"":" &
+                                    (if Column > 1 then "true" else "false") &
+                                    "}}]}");
+         pragma Unreferenced (Doc);
+      begin
+         Null;
+      end;
+   end Insert_Columns;
+   -------------------------------------------------------------------
+   procedure Set_Checkboxes (
+      Handle                     : in     Handle_Type;
+      Column                     : in     Column_Type;
+      First_Row                  : in     Row_Type;
+      Last_Row                   : in     Row_Type) is
+   -------------------------------------------------------------------
+
+      State                      : constant State_Access := Check (Handle);
+      -- the API counts from 0 and takes the end of a range as one past its
+      -- last row or column
+      First                      : constant Long_Long_Integer :=
+                                    Long_Long_Integer (First_Row) - 1;
+      Column_Index               : constant Long_Long_Integer :=
+                                    Long_Long_Integer (Column) - 1;
+
+   begin
+      Log_Here (Debug, "checkboxes in " & To_String (Handle.Tab) &
+         " column" & Column'Image & " rows" & First_Row'Image & " .." &
+         Last_Row'Image);
+      declare
+         Doc                     : constant JSON.Document := Call_Api (
+                                    State, "POST",
+                                    Api & To_String (State.Id) &
+                                       ":batchUpdate",
+                                    "{""requests"":[{""setDataValidation"":" &
+                                    "{""range"":{""sheetId"":" &
+                                    Tab_Gid (Handle) &
+                                    ",""startRowIndex"":" & Image (First) &
+                                    ",""endRowIndex"":" &
+                                    Image (Long_Long_Integer (Last_Row)) &
+                                    ",""startColumnIndex"":" &
+                                    Image (Column_Index) &
+                                    ",""endColumnIndex"":" &
+                                    Image (Column_Index + 1) &
+                                    "},""rule"":{""condition"":" &
+                                    "{""type"":""BOOLEAN""}," &
+                                    """showCustomUi"":true}}}]}");
+         pragma Unreferenced (Doc);
+      begin
+         Null;
+      end;
+   end Set_Checkboxes;
+
+
 
    -------------------------------------------------------------------
    procedure Write_Updates (
