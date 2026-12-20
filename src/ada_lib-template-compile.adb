@@ -161,8 +161,9 @@ package body Ada_Lib.Template.Compile is
          In_Expression     : in   Boolean
       ) return Ada_Lib.Template.Token.Token_Class;
 
-      function Parse_Variable
-      return Ada_Lib.Template.Token.Token_Class;
+      function Parse_Variable (
+         In_Expression     : in   Boolean
+      ) return Ada_Lib.Template.Token.Token_Class;
 
       procedure Return_Token (
          Returned       : in   Ada_Lib.Template.Token.Token_Class);
@@ -409,9 +410,9 @@ package body Ada_Lib.Template.Compile is
 
             case Source.Element (2) is
 
-               when '_' =>                   -- start variable
+               when '_' =>                   -- start variable or operator
                   Log_Out (Trace_Compile);
-                  return Parse_Variable;
+                  return Parse_Variable (In_Expression);
 
                when '@' =>                   -- start Ada_Lib.Template.token
                   Log_Out (Trace_Compile);
@@ -758,20 +759,22 @@ Expression := null;
 
             begin
                Log_Here (Trace_Compile, Quote ("symbol", Symbol));
-               for Index in Terminal_Table'range loop
-                  if Symbol = Terminal_Table (Index).Name.all then
-                     if In_Expression then
+
+               -- Only an expression reads a bare word as an operator. In
+               -- text, "and", "or" and "-" are words like any other: a
+               -- message says what it means to say, and an operator meant as
+               -- one is written @_and_@, as a variable is.
+               if In_Expression then
+                  for Index in Terminal_Table'range loop
+                     if Symbol = Terminal_Table (Index).Name.all then
                         Parsed.Append (Source.Slice (1, Last));
                         Source.Delete (1, Last);
 
                         return Ada_Lib.Template.Token.Operator_Token_Type'(
-                           Operator         => Terminal_Table (Index).Terminal);
-                     else
-                        raise Syntax_Error with Quote (
-                           "an operator by itself in text", Symbol);
+                           Operator      => Terminal_Table (Index).Terminal);
                      end if;
-                  end if;
-               end loop;
+                  end loop;
+               end if;
 
                -- not a Terminal, set End_Field to white space after Terminal
                End_Field := Last + 1;
@@ -850,14 +853,20 @@ Expression := null;
       end Parse_Terminal;
 
       ----------------------------------------------------------------------
-      function Parse_Variable
-      return Ada_Lib.Template.Token.Token_Class is
+      -- @_name_@: a variable, or one of the operators when the name is an
+      -- operator's. An operator is written like a variable so that the
+      -- plain words "and", "or" and "not", and a hyphen by itself, are text
+      -- wherever they appear in a message.
+      function Parse_Variable (
+         In_Expression     : in   Boolean
+      ) return Ada_Lib.Template.Token.Token_Class is
       ----------------------------------------------------------------------
 
          End_Field      : constant Natural := Source.Index ("_@");
 
       begin
-         Log_In (Trace_Compile, "end" & End_Field'img);
+         Log_In (Trace_Compile, "end" & End_Field'img & " in expression " &
+            In_Expression'img);
 
          if End_Field = 0 then
             Log_Out (Trace_Compile, "missing closing '_@'");
@@ -865,17 +874,56 @@ Expression := null;
          end if;
 
          declare
-            Result               : constant Ada_Lib.Template.Token.Token_Class :=
-                                    Ada_Lib.Template.Token.Variable_Token (Source.Slice (3, End_Field - 1));
             Variable             : constant String := Source.Slice (3, End_Field - 1);
-            Delete_To            : constant Natural := End_Field + 1;
+            Upper                : constant String := Ada.Strings.Fixed.Translate (
+                                    Variable,
+                                    Ada.Strings.Maps.Constants.Upper_Case_Map);
 
          begin
-            Log_Here (Trace_Compile, Quote ("append", Variable) & " delete to" & Delete_To'img);
-            Parsed.Append (Find_Parameter (Variable));
-            Source.Delete (1, End_Field + 1);
-            Log_Out (Trace_Compile, "result " & Result.Image);
-            return Result;
+            -- an operator's own name, as @_and_@ or @_-_@. Only the
+            -- operators: @_if_@ and the other terminals keep @@IF@@, and a
+            -- name that is none of them is a variable, as before.
+            for Index in Terminal_Table'range loop
+               if Terminal_Table (Index).Terminal in Operator_Type and then
+                     Upper = Ada.Strings.Fixed.Translate (
+                        Terminal_Table (Index).Name.all,
+                        Ada.Strings.Maps.Constants.Upper_Case_Map) then
+                  declare
+                     Operator    : constant Terminal_Type :=
+                                    Terminal_Table (Index).Terminal;
+
+                  begin
+                     Log_Here (Trace_Compile, Quote ("operator", Variable));
+                     Parsed.Append (Variable);
+                     Source.Delete (1, End_Field + 1);
+
+                     -- in an expression the operator joins its operands; on
+                     -- its own it works the terminal's way, @_+_@ a b, so
+                     -- either spelling of it reaches the same code
+                     if In_Expression then
+                        Log_Out (Trace_Compile, "expression operator");
+                        return Ada_Lib.Template.Token.Operator_Token_Type'(
+                           Operator      => Operator);
+                     else
+                        Log_Out (Trace_Compile, "text operator");
+                        return Ada_Lib.Template.Token.Terminal_Token (Operator);
+                     end if;
+                  end;
+               end if;
+            end loop;
+
+            declare
+               Result            : constant Ada_Lib.Template.Token.Token_Class :=
+                                    Ada_Lib.Template.Token.Variable_Token (Variable);
+               Delete_To         : constant Natural := End_Field + 1;
+
+            begin
+               Log_Here (Trace_Compile, Quote ("append", Variable) & " delete to" & Delete_To'img);
+               Parsed.Append (Find_Parameter (Variable));
+               Source.Delete (1, End_Field + 1);
+               Log_Out (Trace_Compile, "result " & Result.Image);
+               return Result;
+            end;
          end;
       end Parse_Variable;
       ----------------------------------------------------------------------
