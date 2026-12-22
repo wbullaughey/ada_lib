@@ -59,7 +59,9 @@ package Ada_Lib.Template is
       End_Table_Token,
       Evaluate_Token,
       If_Token,
-      Table_Token);
+      Table_Token,
+      URL_Token,
+      URL_End_Token);
 
    subtype Operator_Type   is Terminal_Type range
                                     Not_Token .. Not_Equal_Token;

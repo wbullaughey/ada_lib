@@ -121,6 +121,14 @@ package body Ada_Lib.Template.Compile is
       (
          Name     => new String'("or"),
          Terminal      => Or_Token
+      ),
+      (
+         Name     => new String'("URL"),
+         Terminal      => URL_Token
+      ),
+      (
+         Name     => new String'("URL_End"),
+         Terminal      => URL_End_Token
       )
    );
 
