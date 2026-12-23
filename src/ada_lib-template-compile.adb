@@ -527,6 +527,17 @@ Expression := null;
                            Create_Entry (Create_Table (List));
                         end;
 
+                     when Ada_Lib.Template.URL_Token =>
+                        declare
+                           List     : Ada_Lib.Template.Parameters.List_Access;
+
+                        begin
+                           Process_URL (In_Table, List);
+
+                           Log_Here (Trace_Compile, "create table");
+                           Create_Entry (Create_Table (List));
+                        end;
+
                      when Ada_Lib.Template.Add_Token |
                            Ada_Lib.Template.And_Token |
                            Ada_Lib.Template.Equal_Token |
@@ -537,7 +548,8 @@ Expression := null;
                            Ada_Lib.Template.Not_Token |
                            Ada_Lib.Template.Not_Equal_Token |
                            Ada_Lib.Template.Or_Token |
-                           Ada_Lib.Template.Subtract_Token =>
+                           Ada_Lib.Template.Subtract_Token |
+                           Ada_Lib.Template.URL_End_Token =>
 not_implemented;
                   end case;
                else
