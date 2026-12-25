@@ -110,9 +110,10 @@ not_implemented;
                   Verification_Nested_Options /= Null;
 
    begin
-      return Option_Log (Result, Trace_Pre_Post (Result, Debug));
-         Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or
-            (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and not Result));
+      return Option_Log (Result,
+         Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or else
+            (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and
+             not Result));
    end Have_Ada_Lib_Nested_Verification_Options;
 
    ----------------------------------------------------------------------------
