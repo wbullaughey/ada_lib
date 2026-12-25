@@ -1,10 +1,13 @@
 with Ada.Directories;
+with Ada.Strings.Unbounded; use Ada.Strings.Unbounded;
 with Ada.Text_IO;use Ada.Text_IO;
 with Ada_Lib.Directory;
+with Ada_Lib.Options;
 --with Ada_Lib.OS;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.OS.Run.Paths;
 with Ada_Lib.Trace; use Ada_Lib.Trace;
+with GNAT.Expect;
 
 -- pragma Elaborate (Ada_Lib.OS);
 
@@ -16,6 +19,8 @@ package body Ada_Lib.OS.Run is
       Return_Code                : in     Integer;
       Zero_OK                    : in     Boolean
    ) return OS_Exit_Code_Type;
+
+   Debug        : Boolean renames Ada_Lib.Options.Ada_Lib_OS.Run_Debug;
 
    ---------------------------------------------------------------------------
    procedure Check_Program (
@@ -277,7 +282,7 @@ package body Ada_Lib.OS.Run is
                   return Result;
                end;
             else
-               Log_Exception (Debug, "spawn filed");
+               Log_Exception (Debug, "spawn failed");
                raise Failed with "GNAT.OS_Lib.Spawn failed with code " &
                   Return_Code'img & " running '" & Program & "";
             end if;
@@ -352,6 +357,73 @@ package body Ada_Lib.OS.Run is
             return Data;
          end;
       end;
+   end Spawn;
+
+   ---------------------------------------------------------------------------
+   function Spawn (
+      Program                    : in     String;
+      Arguments                  : in     GNAT.OS_Lib.Argument_List;
+      Input                      : in     String;
+      Exit_Code                  :    out Integer;
+      Merge_Errors               : in     Boolean := True
+   ) return String is
+   ---------------------------------------------------------------------------
+
+      use GNAT.Expect;
+      use type GNAT.OS_Lib.File_Descriptor;
+      use type GNAT.OS_Lib.String_Access;
+
+      -- GNAT.Expect's own, which it only calls after killing the process
+      function Wait_For_Exit (
+         Process                 : in     GNAT.Expect.Process_Id
+      ) return Integer
+      with Import, Convention => C, External_Name => "__gnat_waitpid";
+
+      Buffer                     : String (1 .. 16#1_0000#);
+      Count                      : Integer;
+      Output                     : Unbounded_String;
+      Path                       : GNAT.OS_Lib.String_Access :=
+                                    GNAT.OS_Lib.Locate_Exec_On_Path (Program);
+      Process                    : Process_Descriptor;
+
+   begin
+      -- Input and Arguments aren't logged, they can have passwords
+      Log_In (Debug, Quote ("program", Program));
+      if Path = Null then
+         raise Failed with Program & " was not found on PATH";
+      end if;
+
+      -- GNAT.Expect.Get_Command_Output isn't used. It adds a line feed to
+      -- Input, removes them from the end of the output, and can kill the
+      -- program before it has exited
+      Non_Blocking_Spawn (Process, Path.all, Arguments,
+         Err_To_Out => Merge_Errors);
+      GNAT.OS_Lib.Free (Path);
+      if Input'length > 0 then
+         Send (Process, Input, Add_LF => False);
+      end if;
+      GNAT.OS_Lib.Close (Get_Input_Fd (Process));
+
+      loop
+         Count := GNAT.OS_Lib.Read (
+            Get_Output_Fd (Process), Buffer'address, Buffer'length);
+         exit when Count <= 0;
+         Append (Output, Buffer (1 .. Count));
+      end loop;
+
+      if Get_Error_Fd (Process) /= Get_Output_Fd (Process) then
+         GNAT.OS_Lib.Close (Get_Error_Fd (Process));
+      end if;
+      GNAT.OS_Lib.Close (Get_Output_Fd (Process));
+      Exit_Code := Wait_For_Exit (Get_Pid (Process));
+      Log_Out (Debug, "exit code" & Exit_Code'img);
+      return To_String (Output);
+
+   exception
+      when Fault: others =>
+         GNAT.OS_Lib.Free (Path);
+         Log_Exception (Debug, Fault);
+         raise;
    end Spawn;
 
    package body Spawn_Package is

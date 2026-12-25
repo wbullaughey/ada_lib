@@ -46,6 +46,7 @@ package Ada_Lib.Options.Verification is
       procedure Display_Help (            -- common for all programs that use GNOGA_Options
                                  -- prints full help, aborts program
         Options                     : in     Verification_Options_Type;  -- only used for dispatch
+        Parameters                  : in     Ada_Lib.Options.Argument_Array;
         Message                     : in     String := "";   -- leave blank no error help
         Halt                        : in     Boolean := True);
 
@@ -165,6 +166,7 @@ package Ada_Lib.Options.Verification is
 
    procedure Display_Help (
      Options   : in     Verification_Program_Options_Type;
+     Parameters: in     Ada_Lib.Options.Argument_Array;
      Message   : in     String := "";   -- leave blank no error help
      Halt      : in     Boolean := True);
 

@@ -27,14 +27,19 @@ begin
          Multi_Test        => True,
          Options_Selection => Ada_Lib.Options.AUnit_Lib.
                                  Unit_Test_With_Database_And_Template);
+      Command_Parameters
+            : aliased constant Ada_Lib.Options.Argument_Array := (1 .. 0 => <>);
       Debug          : Boolean renames
                         Ada_Lib.Options.Unit_Test.Ada_Lib_AUnit.Tester_Debug;
+
       Nested_Program_Options
                      : aliased Ada_Lib.Options.Unit_Test.
                         Ada_Lib_Unit_Test_Nested_Options_Type (False);
    begin
 --Debug := True;
       Log_Here (Debug);
+      Ada_Lib.Options.Program.Set_Command_Parameters (
+         Command_Parameters'unchecked_access);
       Ada_Lib.Options.Verification.Set_Ada_Lib_Program_Options (
          Ada_Lib.Options.Verification.Verification_Program_Options_Type'class (
             Aunit_Options)'unchecked_access,
@@ -45,7 +50,7 @@ begin
          Log_Here (Debug);
          if Aunit_Options.Process (
                   Include_Options      => True,
-                  Include_Non_Options  => False,
+                  Include_Non_Options  => True,
                   Modifiers            => Ada_Lib.Help.Modifiers) then
             Log_Here (Debug);
             Aunit_Options.Post_Process;

@@ -412,6 +412,21 @@ package body Ada_Lib.Options is
       return Parameter_Parsing_Failed;
    end Parsing_Failed;
 
+   ------------------------------------------------------------
+   function Trace_Pre_Post (
+      Result         : in     Boolean;
+      Debug          : in     Boolean;
+      Expect_Result  : in     Boolean := True
+   ) return Boolean is
+   ------------------------------------------------------------
+
+begin
+      return Debug or else
+             Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or else
+             (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and then
+             not (Result = Expect_Result));
+   end Trace_Pre_Post;
+
 begin
    declare
       use Trace;
@@ -431,5 +446,6 @@ Trace.Include_Task := True;
 Trace.Include_Time := True;
       Option_Log (Debug_Trace or Elaborate or Trace_Options or Debug);
    end;
+
 end Ada_Lib.Options;
 

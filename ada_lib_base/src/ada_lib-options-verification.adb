@@ -20,8 +20,10 @@ package body Ada_Lib.Options.Verification is
    ----------------------------------------------------------------
    procedure Display_Help (
      Options   : in     Verification_Program_Options_Type;
+     Parameters                  : in     Ada_Lib.Options.Argument_Array;
      Message   : in     String := "";   -- leave blank no error help
      Halt      : in     Boolean := True) is
+   pragma Unreferenced (Parameters, Options, Message, Halt);
    ----------------------------------------------------------------
 
    begin
@@ -108,10 +110,10 @@ not_implemented;
                   Verification_Nested_Options /= Null;
 
    begin
-log_here ("result " & result'img);
       return Option_Log (Result,
-         Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or
-            (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and not Result));
+         Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or else
+            (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and
+             not Result));
    end Have_Ada_Lib_Nested_Verification_Options;
 
    ----------------------------------------------------------------------------
@@ -185,7 +187,6 @@ log_here ("result " & result'img);
          Tag_Name ("options", Options.all'tag) &
          Tag_Name (" nested options", Nested_Options.all'tag),
          Who & " " & Here);
---    Ada.Assertions.Assert (Options.Verification_Nested_Options /= Null);
       Modifialbe_Verification_Options := Options;
       Modifialbe_Verification_Options.Verification_Nested_Options :=
          Nested_Options;
@@ -300,12 +301,14 @@ log_here ("result " & result'img);
       ----------------------------------------------------------------
       procedure Display_Help (
         Options   : in     Verification_Options_Type;  -- only used for dispatch
+        Parameters: in     Ada_Lib.Options.Argument_Array;
         Message   : in     String := "";   -- leave blank no error help
         Halt      : in     Boolean := True) is
+      pragma Unreferenced (Parameters, Options, Message, Halt);
       ----------------------------------------------------------------
 
       begin
-   not_implemented;
+         Log_Here (Debug or Trace_Options);
       end Display_Help;
 
       ---------------------------------------------------------------
@@ -549,7 +552,7 @@ log_here ("result " & result'img);
          ) return Boolean;
 
          Log_It   : constant Boolean := Debug or Trace_Options or
-                     Trace_Pre_Post_Conditions;
+                     Trace_Pre_Post_Conditions or Trace_Pre_Post_False;
          Labels   : constant array (Initialization_Step_Type) of
                      Strings.String_Access := (
                         Initialized       => new String'("initialize"),
