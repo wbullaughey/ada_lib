@@ -5,7 +5,7 @@ with Ada.Text_IO;use Ada.Text_IO;
 with Ada_Lib.String_Quote; use Ada_Lib.String_Quote;
 with Ada_Lib.Strings.Unlimited;
 with Ada_Lib.Trace; use Ada_Lib.Trace;
---with Ada_Lib.Trace_Options_Package;
+with Ada_Lib.Trace_Options_Package;
 --with System;
 
 package body Ada_Lib.Options.Verification is
@@ -111,6 +111,8 @@ not_implemented;
 
    begin
       return Option_Log (Result, Trace_Pre_Post (Result, Debug));
+         Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or
+            (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and not Result));
    end Have_Ada_Lib_Nested_Verification_Options;
 
    ----------------------------------------------------------------------------
@@ -121,7 +123,10 @@ not_implemented;
       Result   : constant Boolean := Modifialbe_Verification_Options /= Null;
 
    begin
-      return Option_Log (Result, Trace_Pre_Post (Result, Debug),
+      return Option_Log (Result,
+         Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or else
+            (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and
+             not Result),
          " result " & Result'img);
    end Have_Ada_Lib_Verification_Options;
 
@@ -563,7 +568,7 @@ not_implemented;
          begin
             Tag_History (Log_It or else not Result, "options",
                Verification_Options_Type'class (Options)'tag, From);
-            return Log_Out (Result, Debug,
+            return Log_Out (Result, Log_It,
                Tag_Name (" options",
                   Verification_Options_Type'class (Options)'tag) &
                " at " & This_From & " from " & From & " who " & Who);
@@ -668,7 +673,10 @@ not_implemented;
          Tag_History (Debug or Trace_Options, "options",
             Verification_Options_Type'class (Options)'tag);
          return Log_Here (Options.Steps (Initialized),
-            Debug or else Trace_Options);
+            Debug or else
+            Trace_Options or else
+            Trace_Pre_Post_Conditions or else
+            not Options.Steps (Initialized));
       end Was_Initialized;
 
    end Verification_Package;

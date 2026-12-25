@@ -32,6 +32,9 @@ begin
       Debug : Boolean renames
                Ada_Lib.Options.Unit_Test.Ada_Lib_AUnit.Tester_Debug;
 
+      Nested_Program_Options
+                     : aliased Ada_Lib.Options.Unit_Test.
+                        Ada_Lib_Unit_Test_Nested_Options_Type (False);
    begin
 --Debug := True;
       Log_Here (Debug);
@@ -62,7 +65,6 @@ begin
                end if;
             else
                Log_Here (Debug);
---             if Camera.Lib.Unit_Test.Has_Camera_Specification then
                   Ada_Lib.Trace_Tasks.Start ("main");
                   Log_Here (Debug);
                   Ada_Lib.Test.Run_Suite (Aunit_Options);
@@ -75,10 +77,6 @@ begin
 
                   Ada_Lib.Trace_Tasks.Stop;
                   Ada_Lib.Trace_Tasks.Report;
---             else
---                Put_Line ("Missing camera specification");
---             end if;
-
             end if;
          else
             Put_Line ("Options.Process failed");

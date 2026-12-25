@@ -373,7 +373,7 @@ package body Ada_Lib.Options is
    -------------------------------------------------------------------
 
    begin
-      if Trace_Pre_Post (Result, Enable) then
+      if Enable or else Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False then
          Put_Line (Who & " result " & Result'img &
             " message '" & Message & "' from " & Where);
       end if;
@@ -421,7 +421,6 @@ package body Ada_Lib.Options is
    ------------------------------------------------------------
 
    begin
---Log_Here_Non_Locking ("result " & result'img & " debug " & debug'img & " Trace_Pre_Post_Conditions " & Trace_Pre_Post_Conditions'img & " Trace_Pre_Post_False " & Trace_Pre_Post_False'img);
       return Debug or else
              Ada_Lib.Trace_Options_Package.Trace_Pre_Post_Conditions or else
              (Ada_Lib.Trace_Options_Package.Trace_Pre_Post_False and then

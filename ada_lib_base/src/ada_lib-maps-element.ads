@@ -14,7 +14,6 @@ package Ada_Lib.Maps.Element is
       Left, Right          : in   Element_Type
    ) return Boolean;
 
--- overriding
    function "=" (
       Left, Right          : in   Limited_Element_Type
    ) return Boolean;
